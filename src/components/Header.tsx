@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { guides } from "@/data/guides";
 import Link from "next/link";
 import { useState, useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
@@ -154,6 +155,22 @@ export default function Header() {
           label: f.shortTitle,
           href: `/formats/${f.slug}`,
           detail: f.documentType,
+        })),
+      ],
+    },
+    {
+      label: "Guides",
+      href: "/guides",
+      children: [
+        {
+          label: "All guides",
+          href: "/guides",
+          detail: "Process guides, checklists and statutory timelines",
+        },
+        ...guides.slice(0, 7).map((g) => ({
+          label: g.shortTitle,
+          href: `/guides/${g.slug}`,
+          detail: g.standfirst,
         })),
       ],
     },

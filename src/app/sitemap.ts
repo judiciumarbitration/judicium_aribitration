@@ -1,4 +1,5 @@
 import { MetadataRoute } from "next";
+import { getAllGuideSlugs } from "@/data/guides";
 import { getAllPracticeAreaSlugs } from "@/data/practiceAreas";
 import { cityOffices } from "@/data/localBusinessSchemas";
 import { insightsData } from "@/data/insights";
@@ -267,6 +268,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...supportPages,
     // Service x city pages
     ...serviceCityPages,
+    // Information and guide pages — the plan's principal link target, so
+    // they carry a high priority relative to their newness.
+    {
+      url: `${BASE_URL}/guides`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.8,
+    },
+    ...getAllGuideSlugs().map((slug) => ({
+      url: `${BASE_URL}/guides/${slug}`,
+      lastModified: now,
+      changeFrequency: "monthly" as const,
+      priority: 0.75,
+    })),
     // Insight article detail pages
     ...insightPages,
     // All practice area detail pages (×20)

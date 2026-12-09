@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { getGuidesForService } from "@/data/guides";
 import { legislationIn, legislationCitations } from "@/data/legislation";
 import { pageProvenance } from "@/lib/schemaGraph";
 import Link from "next/link";
@@ -585,6 +586,48 @@ export default async function ServicePage({ params }: PageProps) {
           </div>
         </div>
       </Section>
+
+      {/* Reference guides for this service.
+
+          A contextual link down into the guide layer. Without it the guides
+          would be reachable only from the nav — the exact condition that
+          left 48 pages orphaned in W2-09. */}
+      {getGuidesForService(service.slug).length > 0 && (
+        <Section>
+          <div className="max-w-5xl mx-auto">
+            <div className="text-center mb-8">
+              <div className="inline-block px-4 py-2 bg-gold-primary/10 border border-gold-primary/20 rounded-full mb-4">
+                <span className="text-gold-secondary text-sm font-semibold uppercase tracking-wider">
+                  Reference
+                </span>
+              </div>
+              <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gold-primary">
+                Guides on this subject
+              </h2>
+              <p className="mt-3 text-foreground/65 max-w-2xl mx-auto">
+                The full process, the deadlines and the documents — written as
+                reference material, free to read.
+              </p>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              {getGuidesForService(service.slug).map((g) => (
+                <Link
+                  key={g.slug}
+                  href={`/guides/${g.slug}`}
+                  className="group rounded-xl border border-gold-primary/20 bg-gold-primary/5 p-5 hover:border-gold-primary/50 transition-colors"
+                >
+                  <span className="block text-white group-hover:text-gold-primary font-semibold mb-1.5 transition-colors">
+                    {g.shortTitle}
+                  </span>
+                  <span className="block text-sm text-foreground/65 leading-relaxed">
+                    {g.standfirst}
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </Section>
+      )}
 
       {/* Cross-links */}
       <Section variant="gradient">

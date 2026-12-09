@@ -16,6 +16,7 @@ export default function Footer() {
     { label: "Our Advocates", href: "/team" },
     { label: "Services", href: "/services" },
     { label: "Formats", href: "/formats" },
+    { label: "Guides", href: "/guides" },
     { label: "Practice Areas", href: "/practice-areas" },
     { label: "Locations", href: "/locations" },
     { label: "Insights", href: "/insights" },

@@ -191,3 +191,27 @@ Dedicated local landing pages combine each city's courts and forums with a speci
 
 - [Sitemap (XML)](https://www.judiciumarbitration.com/sitemap.xml)
 - [llms-full.txt (comprehensive content)](https://www.judiciumarbitration.com/llms-full.txt)
+
+## Guides and checklists
+
+Evergreen reference material: the complete process, the statutory
+deadlines, the documents required, and the mistakes that cost people
+their case. Written as reference rather than marketing.
+
+- [All guides](https://www.judiciumarbitration.com/guides): 16 reference guides across tax, company, employment, recovery and arbitration.
+- [Arbitration in India: From Clause to Award](https://www.judiciumarbitration.com/guides/arbitration-process-india-guide): The complete arbitration process in India — the clause, the notice, appointing the tribunal, interim relief, the award, and the limited grounds to challenge it.
+- [Section 138 Cheque Bounce: The Complete Timeline](https://www.judiciumarbitration.com/guides/cheque-bounce-case-timeline-india): Every deadline in a Section 138 cheque bounce case, from dishonour to judgment — the 30-day notice, the 15-day wait, and the one-month filing window.
+- [Termination of Employment: An Employee's Rights](https://www.judiciumarbitration.com/guides/employee-termination-rights-india): What an employer must do before terminating, what you are owed on exit, how long you have to challenge it, and where the claim is filed.
+- [Enforcing an Arbitral Award in India](https://www.judiciumarbitration.com/guides/enforcing-arbitral-award-india): You have an award and the other side has not paid. How enforcement works, what the debtor can still do, and how to find assets worth executing against.
+- [Gratuity, PF and ESI: What You Are Owed and How to Claim](https://www.judiciumarbitration.com/guides/gratuity-pf-esi-claim-guide): Who qualifies for gratuity, how it is calculated, what happens if an employer refuses, and how provident fund and ESI claims are pursued.
+- [How to Reply to a GST Notice](https://www.judiciumarbitration.com/guides/gst-notice-reply-complete-guide): Every GST notice, what it means, the statutory deadline it carries, and how to reply — DRC-01A, DRC-01, ASMT-10 and REG-17 explained in order.
+- [GST Registration Cancelled: How to Get It Back](https://www.judiciumarbitration.com/guides/gst-registration-cancellation-revocation-guide): Why GST registrations get cancelled, how to reply to a REG-17 notice before it happens, and how revocation works once cancellation has been ordered.
+- [How to Reply to a Legal Notice](https://www.judiciumarbitration.com/guides/how-to-reply-to-a-legal-notice): What a legal notice is, whether you must reply, what the reply should and should not contain, and what happens if you ignore it.
+- [Income Tax Notices: Which Section, What It Means](https://www.judiciumarbitration.com/guides/income-tax-notice-sections-explained): Section 143(2), 148, 148A(b), 139(9), 156, 245 and 271 explained — what each income tax notice means, what triggers it, and how long you have.
+- [Recovering Money from a Defaulting Customer: The Options Compared](https://www.judiciumarbitration.com/guides/money-recovery-options-compared): Summary suit, arbitration, MSME reference, Section 138 and insolvency — which recovery route fits which debt, and what each one costs in time.
+- [MSME Samadhaan: Recovering Delayed Payment](https://www.judiciumarbitration.com/guides/msme-samadhaan-delayed-payment-guide): How a registered micro or small enterprise recovers delayed payment with compound interest at three times the bank rate, and what the process requires.
+- [Insolvency as a Creditor: When It Works and When It Does Not](https://www.judiciumarbitration.com/guides/operational-creditor-insolvency-guide): How an operational creditor brings an insolvency petition, the demand notice that must precede it, and why a disputed debt will defeat the application.
+- [Private Limited Company Registration: The Document Checklist](https://www.judiciumarbitration.com/guides/private-limited-company-registration-checklist): Every document needed to register a private limited company in India, what each one must show, and the order the registration actually happens in.
+- [ROC Annual Compliance: The Calendar for a Private Limited Company](https://www.judiciumarbitration.com/guides/roc-annual-compliance-calendar): Every annual filing a private limited company must make, what each one covers, and what happens when a filing is missed or a company is struck off.
+- [Section 9 Interim Relief: Protecting Assets Before an Award](https://www.judiciumarbitration.com/guides/section-9-interim-relief-guide): How to obtain urgent interim relief under Section 9 of the Arbitration Act, what the court looks for, and how it differs from Section 17.
+- [Trade Licence in Delhi NCR: Which Licence, Which Authority](https://www.judiciumarbitration.com/guides/trade-licence-delhi-ncr-guide): Which registrations a business actually needs in Delhi NCR, which authority issues each, and why the answer changes between Delhi, Gurgaon and Noida.
