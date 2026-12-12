@@ -248,7 +248,7 @@ export const teamMembers: TeamMember[] = [
     // a name search is most likely to be looking for.
     titleShort: "Co-Founder & Advocate",
     role: "Co-Founder",
-    image: "",
+    image: "/Renu.jpeg",
     headline:
       "Co-founder of Judicium Arbitration, with ten years across civil, criminal, commercial and matrimonial disputes, arbitration and ADR.",
     bio: "Renu Choudhary is a co-founder of Judicium Arbitration, and an Advocate and Legal Consultant with 10 years of professional experience. Her practice encompasses civil, criminal and commercial litigation, matrimonial disputes, arbitration, dispute resolution and legal advisory services. Practising across India from a professional office in New Delhi, she advises individuals, businesses, corporate entities and other organisations on contentious and advisory matters.",
