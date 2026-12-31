@@ -133,7 +133,32 @@ function generateSchemas(article: InsightArticle) {
     inLanguage: "en-IN",
     isPartOf: { "@type": "WebSite", "@id": `${BASE_URL}/#website` },
     ...legislationCitations(legislationIn(article.relatedActs)),
-    ...pageProvenance({ layer: "phase1" }),
+    /**
+     * W6-04: the article's category and the firm, as `mentions`.
+     *
+     * An article is cited more readily when the graph says what subject it
+     * sits under and who stands behind it. The category comes from the
+     * article's own data, so nothing is asserted that the piece does not
+     * actually cover.
+     */
+    ...pageProvenance({
+      layer: "phase1",
+      about: `${pageUrl}#article`,
+      mentions: [
+        {
+          "@type": "Thing",
+          "@id": `${BASE_URL}/insights#${article.category
+            .toLowerCase()
+            .replace(/[^a-z0-9]+/g, "-")}`,
+          name: article.category,
+        },
+        {
+          "@type": "LegalService",
+          "@id": `${BASE_URL}/#organization`,
+          name: "Judicium Arbitration",
+        },
+      ],
+    }),
     speakable: {
       "@type": "SpeakableSpecification",
       cssSelector: ["h1", ".insight-tldr", ".faq-question", ".faq-answer"],

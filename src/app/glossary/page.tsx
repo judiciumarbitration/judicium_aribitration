@@ -9,6 +9,8 @@ import {
   GLOSSARY_CATEGORIES,
   getGlossaryByCategory,
 } from "@/data/glossary";
+import FaqSection from "@/components/FaqSection";
+import { glossaryHubFaqs } from "@/data/hubFaqs";
 
 const BASE_URL = "https://www.judiciumarbitration.com";
 const PAGE_URL = `${BASE_URL}/glossary`;
@@ -187,6 +189,16 @@ export default function GlossaryPage() {
           </Section>
         );
       })}
+
+      {/* W6-04: hub FAQ. FaqSection renders the Q&A and emits the
+          FAQPage schema from the same array, so the markup cannot
+          describe content the page does not show. */}
+      <FaqSection
+        qa={glossaryHubFaqs}
+        pageUrl={`${BASE_URL}/glossary`}
+        heading="Terms people ask about most"
+        eyebrow="Definitions in practice"
+      />
 
       {/* CTA */}
       <Section variant="gold">

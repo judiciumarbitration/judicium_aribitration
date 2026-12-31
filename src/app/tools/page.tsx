@@ -7,6 +7,8 @@ import { pageProvenance } from "@/lib/schemaGraph";
 import { noticeTypes } from "@/data/noticeTypes";
 import { serviceLines } from "@/data/serviceLines";
 import { deadlineRules } from "@/data/noticeDeadlines";
+import FaqSection from "@/components/FaqSection";
+import { toolsHubFaqs } from "@/data/hubFaqs";
 
 const BASE_URL = "https://www.judiciumarbitration.com";
 const PAGE = `${BASE_URL}/tools`;
@@ -270,6 +272,16 @@ export default function ToolsHubPage() {
           </div>
         </div>
       </Section>
+
+      {/* W6-04: hub FAQ. FaqSection renders the Q&A and emits the
+          FAQPage schema from the same array, so the markup cannot
+          describe content the page does not show. */}
+      <FaqSection
+        qa={toolsHubFaqs}
+        pageUrl={`${BASE_URL}/tools`}
+        heading="Questions about these tools"
+        eyebrow="Free, private, no sign-up"
+      />
 
       <Section variant="gold">
         <div className="max-w-3xl mx-auto text-center">

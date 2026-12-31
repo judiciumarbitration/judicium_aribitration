@@ -1,6 +1,7 @@
 import { Metadata } from "next";
 import { legislationIn, legislationCitations } from "@/data/legislation";
-import { pageProvenance } from "@/lib/schemaGraph";
+import { cityOffices } from "@/data/localBusinessSchemas";
+import { placeRef, pageProvenance } from "@/lib/schemaGraph";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
@@ -183,7 +184,17 @@ function generateStructuredData(practiceArea: PracticeArea, slug: string) {
     description: clampDescription(practiceArea.metaDescription),
     inLanguage: "en-IN",
     isPartOf: { "@type": "WebSite", "@id": `${BASE_URL}/#website` },
-    ...pageProvenance({ layer: "phase1" }),
+    /**
+     * W6-04: the cities this practice is offered from, as `mentions`.
+     *
+     * Each practice area has a page per city beneath it. Naming those places
+     * is what lets "arbitration lawyer in Jaipur" resolve through the graph
+     * rather than through string matching alone.
+     */
+    ...pageProvenance({
+      layer: "phase1",
+      mentions: cityOffices.map((o) => placeRef(o.slug, o.city)),
+    }),
     primaryImageOfPage: { "@type": "ImageObject", url: `${BASE_URL}/logo.jpeg` },
     speakable: {
       "@type": "SpeakableSpecification",

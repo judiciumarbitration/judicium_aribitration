@@ -1,5 +1,6 @@
 import { Metadata } from "next";
-import { pageProvenance } from "@/lib/schemaGraph";
+import { pageProvenance, placeRef } from "@/lib/schemaGraph";
+import { legislationIn, legislationCitations } from "@/data/legislation";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Section from "@/components/Section";
@@ -91,7 +92,31 @@ function generateSchemas(office: CityOffice) {
     url: pageUrl,
     mainEntityOfPage: { "@type": "WebPage", "@id": pageUrl },
     isPartOf: { "@type": "WebSite", "@id": `${BASE_URL}/#website` },
-    ...pageProvenance({ layer: "phase1" }),
+    /**
+     * W6-04: the 8 city hubs carried `about` but no `mentions` and no
+     * `citation`. The statutes are derived from the office's own prose —
+     * intro, local overview, expertise list and FAQ answers — so a hub can
+     * only cite an Act it actually discusses, and the Delhi page therefore
+     * cites the Arbitration and Conciliation Act while Panipat does not.
+     */
+    ...legislationCitations(
+      legislationIn(
+        office.intro,
+        office.localOverview,
+        office.localExpertise,
+        office.faqs.map((f) => f.answer)
+      )
+    ),
+    ...pageProvenance({
+      layer: "phase1",
+      mentions: [
+        placeRef(office.slug, office.city),
+        ...office.nearbyCourts.slice(0, 4).map((c) => ({
+          "@type": "GovernmentOrganization",
+          name: c,
+        })),
+      ],
+    }),
     about: { "@type": "City", name: office.city },
     keywords: `arbitration lawyers ${office.city}, ADR ${office.city}, commercial arbitration ${office.region}`,
     author: {

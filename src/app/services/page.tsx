@@ -5,6 +5,8 @@ import Section from "@/components/Section";
 import Button from "@/components/Button";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { getServiceLines } from "@/data/serviceLines";
+import FaqSection from "@/components/FaqSection";
+import { servicesHubFaqs } from "@/data/hubFaqs";
 
 const BASE_URL = "https://www.judiciumarbitration.com";
 
@@ -233,6 +235,16 @@ export default function ServicesPage() {
           </div>
         </div>
       </Section>
+
+      {/* W6-04: hub FAQ. FaqSection renders the Q&A and emits the
+          FAQPage schema from the same array, so the markup cannot
+          describe content the page does not show. */}
+      <FaqSection
+        qa={servicesHubFaqs}
+        pageUrl={`${BASE_URL}/services`}
+        heading="Choosing the right service"
+        eyebrow="Before you choose"
+      />
 
       {/* CTA */}
       <Section variant="gold">

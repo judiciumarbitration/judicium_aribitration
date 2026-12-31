@@ -1,6 +1,7 @@
 import { Metadata } from "next";
 import Link from "next/link";
 import Section from "@/components/Section";
+import { pageProvenance } from "@/lib/schemaGraph";
 
 export const metadata: Metadata = {
     // The root layout appends " | Judicium Arbitration". Writing the
@@ -27,8 +28,55 @@ export const metadata: Metadata = {
   },
 };
 
+
+const BASE_URL = "https://www.judiciumarbitration.com";
+const PAGE_URL = `${BASE_URL}/terms-of-service`;
+
+/**
+ * W6-04: these three legal pages carried no structured data at all.
+ *
+ * They are indexable and they are the pages a cautious reader — or an answer
+ * engine assessing whether a firm is a real one — checks before anything
+ * else, so leaving them outside the entity graph was the wrong default. A
+ * WebPage node ties them to the organisation and carries honest dates; the
+ * breadcrumb gives them a position in the hierarchy.
+ *
+ * No FAQPage here. Nobody arrives at a disclaimer with a question, and
+ * inventing one to satisfy a coverage count would be padding.
+ */
+const webPage = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": `${PAGE_URL}#webpage`,
+  url: PAGE_URL,
+  name: "Terms of Service",
+  description: "The terms on which Judicium Arbitration provides this website and its services.",
+  inLanguage: "en-IN",
+  isPartOf: { "@type": "WebSite", "@id": `${BASE_URL}/#website` },
+  ...pageProvenance({ layer: "phase1", modified: "2026-12-31" }),
+  breadcrumb: { "@id": `${PAGE_URL}#breadcrumb` },
+};
+
+const breadcrumb = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "@id": `${PAGE_URL}#breadcrumb`,
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: BASE_URL },
+    { "@type": "ListItem", position: 2, name: "Terms of Service", item: PAGE_URL },
+  ],
+};
+
 export default function TermsOfServicePage() {
   return (
+    <>
+      {[webPage, breadcrumb].map((x, i) => (
+        <script
+          key={i}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(x) }}
+        />
+      ))}
     <main className="min-h-screen pt-20 sm:pt-22 md:pt-24">
       {/* Hero Section */}
       <section className="relative bg-linear-to-br from-bg-dark via-bg-alt-dark to-bg-dark py-12 sm:py-16 overflow-hidden">
@@ -349,5 +397,6 @@ export default function TermsOfServicePage() {
         </div>
       </Section>
     </main>
+    </>
   );
 }

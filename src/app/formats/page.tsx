@@ -6,6 +6,8 @@ import Button from "@/components/Button";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { getFormatTemplates } from "@/data/formatTemplates";
 import { getServiceLineBySlug } from "@/data/serviceLines";
+import FaqSection from "@/components/FaqSection";
+import { formatsHubFaqs } from "@/data/hubFaqs";
 
 const BASE_URL = "https://www.judiciumarbitration.com";
 
@@ -194,6 +196,16 @@ export default function FormatsPage() {
           })}
         </div>
       </Section>
+
+      {/* W6-04: hub FAQ. FaqSection renders the Q&A and emits the
+          FAQPage schema from the same array, so the markup cannot
+          describe content the page does not show. */}
+      <FaqSection
+        qa={formatsHubFaqs}
+        pageUrl={`${BASE_URL}/formats`}
+        heading="Using these formats yourself"
+        eyebrow="Before you send one"
+      />
 
       <Section variant="gold">
         <div className="max-w-3xl mx-auto text-center">

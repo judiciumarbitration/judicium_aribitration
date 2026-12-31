@@ -153,7 +153,26 @@ function buildSchemas(g: Guide) {
     name: g.title,
     inLanguage: "en-IN",
     isPartOf: { "@type": "WebSite", "@id": `${BASE_URL}/#website` },
-    ...pageProvenance({ layer: "week4", about: `${pageUrl}#article` }),
+    /**
+     * W6-04: the HowTo and the firm, as `mentions`.
+     *
+     * Each guide carries a HowTo node describing the procedure it sets out.
+     * Naming it here, alongside the organisation, means the graph states the
+     * relationship the page is built around rather than leaving a reader of
+     * the markup to infer it.
+     */
+    ...pageProvenance({
+      layer: "week4",
+      about: `${pageUrl}#article`,
+      mentions: [
+        { "@type": "HowTo", "@id": `${pageUrl}#howto`, name: g.title },
+        {
+          "@type": "LegalService",
+          "@id": `${BASE_URL}/#organization`,
+          name: "Judicium Arbitration",
+        },
+      ],
+    }),
     breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
     mainEntity: { "@id": `${pageUrl}#howto` },
     speakable: {

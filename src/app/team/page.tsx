@@ -12,6 +12,8 @@ import {
   teamMembers,
 } from "@/data/teamMembers";
 import { practiceAreasData } from "@/data/practiceAreas";
+import FaqSection from "@/components/FaqSection";
+import { teamHubFaqs } from "@/data/hubFaqs";
 
 const BASE_URL = "https://www.judiciumarbitration.com";
 
@@ -228,6 +230,16 @@ export default function TeamPage() {
           </ul>
         </div>
       </Section>
+
+      {/* W6-04: hub FAQ. FaqSection renders the Q&A and emits the
+          FAQPage schema from the same array, so the markup cannot
+          describe content the page does not show. */}
+      <FaqSection
+        qa={teamHubFaqs}
+        pageUrl={`${BASE_URL}/team`}
+        heading="Instructing the firm"
+        eyebrow="Before you instruct"
+      />
 
       {/* CTA */}
       <Section variant="gold">

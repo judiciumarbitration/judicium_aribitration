@@ -2,6 +2,8 @@ import { Metadata } from "next";
 import { buildAllCitySchemas } from "@/data/localBusinessSchemas";
 import HomeContent from "@/components/HomeContent";
 import { insightsData } from "@/data/insights";
+import { serviceLines } from "@/data/serviceLines";
+import { pageProvenance } from "@/lib/schemaGraph";
 
 const BASE_URL = "https://www.judiciumarbitration.com";
 
@@ -17,6 +19,43 @@ const latestInsights = [...insightsData]
     category: a.category,
     readingTime: a.readingTime,
   }));
+
+
+/**
+ * W6-04: the homepage had no WebPage node of its own.
+ *
+ * It carried FAQPage, HowTo, QAPage, the service catalogue and eight
+ * LocalBusiness nodes, but nothing that said "this page, published by this
+ * organisation, on this date" — so the single most important URL on the site
+ * was the one with no provenance. An answer engine weighing whether to cite a
+ * claim looks for exactly that.
+ *
+ * No BreadcrumbList: the homepage is the root of the hierarchy and Google's
+ * guidance is not to mark one up here.
+ */
+const homeWebPage = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": `${BASE_URL}/#webpage`,
+  url: `${BASE_URL}/`,
+  name: "Judicium Arbitration",
+  description:
+    "Arbitration, ADR and commercial dispute resolution across North India, with notice reply practices in GST, income tax, cheque bounce, labour, company and licensing matters.",
+  inLanguage: "en-IN",
+  isPartOf: { "@type": "WebSite", "@id": `${BASE_URL}/#website` },
+  ...pageProvenance({
+    layer: "phase1",
+    modified: "2026-12-31",
+    about: `${BASE_URL}/#organization`,
+    mentions: serviceLines.slice(0, 8).map((sl) => ({
+      "@type": "Service",
+      "@id": `${BASE_URL}/services/${sl.slug}#service`,
+      name: sl.title,
+      url: `${BASE_URL}/services/${sl.slug}`,
+    })),
+  }),
+  primaryImageOfPage: { "@id": `${BASE_URL}/#logo` },
+};
 
 const homepageFaqs = [
   {
@@ -249,6 +288,10 @@ export default function Home() {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
         />
       ))}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(homeWebPage) }}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}

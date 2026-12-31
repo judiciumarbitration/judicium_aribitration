@@ -144,7 +144,33 @@ function buildSchemas(term: GlossaryTerm) {
     inLanguage: "en-IN",
     isPartOf: { "@type": "WebSite", "@id": `${BASE_URL}/#website` },
     ...legislationCitations(legislationIn(term.relatedActs)),
-    ...pageProvenance({ layer: "phase1", about: `${pageUrl}#definedterm` }),
+    /**
+     * W6-04: the term's own category set and its sibling terms, as `mentions`.
+     *
+     * A glossary entry is only useful in relation to the terms around it —
+     * "seat" means little without "venue" — and an answer engine resolving a
+     * definition benefits from knowing which set it belongs to.
+     */
+    ...pageProvenance({
+      layer: "phase1",
+      about: `${pageUrl}#definedterm`,
+      mentions: [
+        {
+          "@type": "DefinedTermSet",
+          "@id": `${BASE_URL}/glossary#termset`,
+          name: "Judicium Arbitration Legal Glossary",
+          url: `${BASE_URL}/glossary`,
+        },
+        ...getRelatedGlossaryTerms(term.slug)
+          .slice(0, 5)
+          .map((t: { slug: string; term: string }) => ({
+            "@type": "DefinedTerm",
+            "@id": `${BASE_URL}/glossary/${t.slug}#definedterm`,
+            name: t.term,
+            url: `${BASE_URL}/glossary/${t.slug}`,
+          })),
+      ],
+    }),
     speakable: {
       "@type": "SpeakableSpecification",
       cssSelector: ["h1", ".glossary-def", ".glossary-explanation"],

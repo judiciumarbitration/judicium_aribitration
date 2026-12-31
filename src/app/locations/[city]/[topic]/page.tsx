@@ -1,5 +1,6 @@
 import { Metadata } from "next";
-import { pageProvenance } from "@/lib/schemaGraph";
+import { pageProvenance, placeRef, practiceRef } from "@/lib/schemaGraph";
+import { legislationIn, legislationCitations } from "@/data/legislation";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Section from "@/components/Section";
@@ -240,7 +241,37 @@ function generateSchemas(
     name,
     inLanguage: "en-IN",
     isPartOf: { "@type": "WebSite", "@id": `${BASE_URL}/#website` },
-    ...pageProvenance({ layer: "phase1" }),
+
+    /**
+     * W6-04: the entity graph these 48 pages were missing.
+     *
+     * The audit found every practice-area x city page carrying author,
+     * publisher and dates but no `about`, no `mentions` and no `citation` —
+     * so nothing tied the page to the practice, the place, or the statutes it
+     * discusses. The sibling service x city pages had all three, which is why
+     * the gap showed up as exactly 48.
+     *
+     * `about` points at the Service node already on the page; `mentions`
+     * names the city and the parent practice as resolvable entities; and
+     * `citation` is derived by scanning the page's own prose for statutes, so
+     * it can only ever cite an Act the page actually discusses.
+     */
+    ...legislationCitations(
+      legislationIn(
+        entry.localAngle,
+        entry.metaAngle,
+        entry.faqs.map((f) => f.answer),
+        (area.content.faqs ?? []).map((f) => f.answer)
+      )
+    ),
+    ...pageProvenance({
+      layer: "phase1",
+      about: `${pageUrl}#service`,
+      mentions: [
+        placeRef(office.slug, office.city),
+        practiceRef(area.slug, area.shortTitle),
+      ],
+    }),
     speakable: {
       "@type": "SpeakableSpecification",
       cssSelector: ["h1", ".cp-tldr", ".faq-question", ".faq-answer"],

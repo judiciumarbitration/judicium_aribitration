@@ -168,7 +168,25 @@ function buildSchemas(service: ServiceLine) {
     inLanguage: "en-IN",
     isPartOf: { "@type": "WebSite", "@id": `${BASE_URL}/#website` },
     ...legislationCitations(legislationIn(service.statutes, service.intro)),
-    ...pageProvenance({ layer: "week1", about: `${pageUrl}#service` }),
+    /**
+     * W6-04: the notices beneath this pillar, as `mentions`.
+     *
+     * `about` already names the service itself. What was missing is the set
+     * of specific documents a reader of this page is likely to be holding —
+     * DRC-01, ASMT-10, STK-1 — each of which has its own page and its own
+     * @id. Naming them here connects the pillar to its children in the graph
+     * rather than leaving the relationship implicit in the HTML links.
+     */
+    ...pageProvenance({
+      layer: "week1",
+      about: `${pageUrl}#service`,
+      mentions: getNoticesForService(service.slug).map((n) => ({
+        "@type": "WebPage",
+        "@id": `${BASE_URL}/services/${service.slug}/${n.slug}#webpage`,
+        name: n.title,
+        url: `${BASE_URL}/services/${service.slug}/${n.slug}`,
+      })),
+    }),
     breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
     speakable: {
       "@type": "SpeakableSpecification",

@@ -1,5 +1,5 @@
 import { Metadata } from "next";
-import { pageProvenance } from "@/lib/schemaGraph";
+import { pageProvenance, placeRef } from "@/lib/schemaGraph";
 import { buildAllCitySchemas } from "@/data/localBusinessSchemas";
 import Link from "next/link";
 import Section from "@/components/Section";
@@ -48,7 +48,11 @@ const locationsCollectionPage = {
     "Judicium Arbitration offices across 8 North Indian cities — addresses, hours, and consultation booking for each.",
   inLanguage: "en-IN",
   isPartOf: { "@type": "WebSite", "@id": `${BASE_URL}/#website` },
-  ...pageProvenance({ layer: "phase1" }),
+  ...pageProvenance({
+    layer: "phase1",
+    modified: "2026-12-31",
+    mentions: cityOffices.map((o) => placeRef(o.slug, o.city)),
+  }),
   about: { "@type": "LegalService", "@id": `${BASE_URL}/#organization` },
 };
 

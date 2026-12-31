@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { pageProvenance } from "@/lib/schemaGraph";
 import Link from "next/link";
 import Section from "@/components/Section";
 import { LawIcons } from "@/components/Icons";
@@ -49,6 +50,7 @@ const insightsCollectionPage = {
     "Long-form analysis on Indian arbitration and dispute resolution by Judicium Arbitration's senior counsel.",
   inLanguage: "en-IN",
   isPartOf: { "@type": "WebSite", "@id": `${BASE_URL}/#website` },
+    ...pageProvenance({ layer: "phase1", modified: "2026-12-31" }),
   about: { "@type": "LegalService", "@id": `${BASE_URL}/#organization` },
 };
 
