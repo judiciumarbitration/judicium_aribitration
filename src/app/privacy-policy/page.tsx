@@ -1,6 +1,9 @@
+import { legislationIn, legislationCitations } from "@/data/legislation";
 import { Metadata } from "next";
 import Link from "next/link";
 import Section from "@/components/Section";
+import FaqSection from "@/components/FaqSection";
+import { privacyHubFaqs } from "@/data/hubFaqs";
 import { pageProvenance } from "@/lib/schemaGraph";
 
 export const metadata: Metadata = {
@@ -53,7 +56,15 @@ const webPage = {
   description: "How Judicium Arbitration collects, uses and protects personal information.",
   inLanguage: "en-IN",
   isPartOf: { "@type": "WebSite", "@id": `${BASE_URL}/#website` },
-  ...pageProvenance({ layer: "phase1", modified: "2026-12-31" }),
+  ...pageProvenance({
+    layer: "phase1",
+    modified: "2026-12-31",
+    about: { "@type": "LegalService", "@id": `${BASE_URL}/#organization` },
+    mentions: [{ "@type": "LegalService", "@id": `${BASE_URL}/#organization`, name: "Judicium Arbitration" }],
+  }),
+  ...legislationCitations(
+    legislationIn(privacyHubFaqs.map((f) => f.answer))
+  ),
   breadcrumb: { "@id": `${PAGE_URL}#breadcrumb` },
 };
 
@@ -343,6 +354,13 @@ export default function PrivacyPolicyPage() {
         </div>
       </Section>
     </main>
+      {/* W6-05 */}
+      <FaqSection
+        qa={privacyHubFaqs}
+        pageUrl={PAGE_URL}
+        heading="Questions about your data"
+        eyebrow="Data and privacy"
+      />
     </>
   );
 }

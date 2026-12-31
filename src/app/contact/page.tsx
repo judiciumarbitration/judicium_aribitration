@@ -1,3 +1,6 @@
+import { legislationIn, legislationCitations } from "@/data/legislation";
+import { cityOffices } from "@/data/localBusinessSchemas";
+import { placeRef } from "@/lib/schemaGraph";
 import { Metadata } from "next";
 import { pageProvenance } from "@/lib/schemaGraph";
 import { buildAllCitySchemas } from "@/data/localBusinessSchemas";
@@ -74,7 +77,12 @@ const contactFaqSchema = {
 const contactPointSchema = {
   "@context": "https://schema.org",
   "@type": "ContactPage",
-  ...pageProvenance({ layer: "phase1" }),
+  ...pageProvenance({
+    layer: "phase1",
+    about: { "@type": "LegalService", "@id": "https://www.judiciumarbitration.com/#organization" },
+    mentions: cityOffices.map((o) => placeRef(o.slug, o.city)),
+  }),
+  ...legislationCitations(legislationIn("Advocates Act, 1961")),
   "@id": "https://www.judiciumarbitration.com/contact#contactpage",
   name: "Contact Judicium Arbitration",
   description:

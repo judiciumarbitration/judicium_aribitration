@@ -1,9 +1,12 @@
+import { legislationIn, legislationCitations } from "@/data/legislation";
 import { Metadata } from "next";
 import { pageProvenance } from "@/lib/schemaGraph";
 import Link from "next/link";
 import Section from "@/components/Section";
 import { LawIcons } from "@/components/Icons";
 import { insightsData } from "@/data/insights";
+import FaqSection from "@/components/FaqSection";
+import { insightsHubFaqs } from "@/data/hubFaqs";
 
 const BASE_URL = "https://www.judiciumarbitration.com";
 
@@ -50,7 +53,24 @@ const insightsCollectionPage = {
     "Long-form analysis on Indian arbitration and dispute resolution by Judicium Arbitration's senior counsel.",
   inLanguage: "en-IN",
   isPartOf: { "@type": "WebSite", "@id": `${BASE_URL}/#website` },
-    ...pageProvenance({ layer: "phase1", modified: "2026-12-31" }),
+    ...pageProvenance({
+      layer: "phase1",
+      modified: "2026-12-31",
+      about: { "@type": "LegalService", "@id": `${BASE_URL}/#organization` },
+      mentions: insightsData.slice(0, 20).map((a) => ({
+        "@type": "BlogPosting",
+        "@id": `${BASE_URL}/insights/${a.slug}#article`,
+        headline: a.title,
+        url: `${BASE_URL}/insights/${a.slug}`,
+      })),
+    }),
+    ...legislationCitations(
+      legislationIn(
+        insightsData.map((a) => a.subtitle),
+        insightsData.map((a) => a.title),
+        insightsHubFaqs.map((f) => f.answer)
+      )
+    ),
   about: { "@type": "LegalService", "@id": `${BASE_URL}/#organization` },
 };
 
@@ -239,6 +259,14 @@ export default function InsightsPage() {
           </div>
         </div>
       </Section>
+      {/* W6-05: hub FAQ via FaqSection — renders and emits from one array. */}
+      <FaqSection
+        qa={insightsHubFaqs}
+        pageUrl={`${BASE_URL}/insights`}
+        heading="About these articles"
+        eyebrow="Authorship and reuse"
+      />
+
     </main>
   );
 }

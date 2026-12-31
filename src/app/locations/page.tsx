@@ -1,3 +1,4 @@
+import { legislationIn, legislationCitations } from "@/data/legislation";
 import { Metadata } from "next";
 import { pageProvenance, placeRef } from "@/lib/schemaGraph";
 import { buildAllCitySchemas } from "@/data/localBusinessSchemas";
@@ -53,6 +54,15 @@ const locationsCollectionPage = {
     modified: "2026-12-31",
     mentions: cityOffices.map((o) => placeRef(o.slug, o.city)),
   }),
+  ...legislationCitations(
+    legislationIn(
+      "Arbitration and Conciliation Act, 1996",
+      "Negotiable Instruments Act, 1881",
+      "Central Goods and Services Tax Act, 2017",
+      "Income Tax Act, 1961",
+      "Companies Act, 2013"
+    )
+  ),
   about: { "@type": "LegalService", "@id": `${BASE_URL}/#organization` },
 };
 

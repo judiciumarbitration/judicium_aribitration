@@ -1,3 +1,4 @@
+import { legislationIn, legislationCitations } from "@/data/legislation";
 import { Metadata } from "next";
 import Link from "next/link";
 import Section from "@/components/Section";
@@ -109,7 +110,17 @@ export default function ToolsHubPage() {
     name: "Free Legal Tools",
     inLanguage: "en-IN",
     isPartOf: { "@type": "WebSite", "@id": `${BASE_URL}/#website` },
-    ...pageProvenance({ layer: "week5", about: `${PAGE}#tools` }),
+    ...pageProvenance({
+      layer: "week5",
+      about: `${PAGE}#tools`,
+      mentions: noticeTypes.map((n) => ({
+        "@type": "WebPage",
+        "@id": `${BASE_URL}/services/${n.parentSlug}/${n.slug}#webpage`,
+        name: n.title,
+        url: `${BASE_URL}/services/${n.parentSlug}/${n.slug}`,
+      })),
+    }),
+    ...legislationCitations(legislationIn(noticeTypes.flatMap((n) => n.statutes))),
     breadcrumb: { "@id": `${PAGE}#breadcrumb` },
     mainEntity: { "@id": `${PAGE}#tools` },
   };

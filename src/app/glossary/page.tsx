@@ -1,3 +1,4 @@
+import { legislationIn, legislationCitations } from "@/data/legislation";
 import { Metadata } from "next";
 import { pageProvenance } from "@/lib/schemaGraph";
 import Link from "next/link";
@@ -73,7 +74,17 @@ function buildSchemas() {
     name: "Arbitration & Commercial Law Glossary (India)",
     inLanguage: "en-IN",
     isPartOf: { "@type": "WebSite", "@id": `${BASE_URL}/#website` },
-    ...pageProvenance({ layer: "phase1" }),
+    ...pageProvenance({
+      layer: "phase1",
+      about: `${PAGE_URL}#termset`,
+      mentions: glossaryTerms.slice(0, 20).map((t) => ({
+        "@type": "DefinedTerm",
+        "@id": `${BASE_URL}/glossary/${t.slug}#definedterm`,
+        name: t.term,
+        url: `${BASE_URL}/glossary/${t.slug}`,
+      })),
+    }),
+    ...legislationCitations(legislationIn(glossaryTerms.flatMap((t) => t.relatedActs))),
     speakable: {
       "@type": "SpeakableSpecification",
       cssSelector: ["h1", ".glossary-term", ".glossary-def"],

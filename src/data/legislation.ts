@@ -264,6 +264,175 @@ export const legislation: Legislation[] = [
     year: 1946,
     type: "Act",
   },
+
+  // ---------------------------------------------------------------- W6-05
+  //
+  // The audit found 35 pages with no `citation`, and the largest single
+  // cluster was the trade licence service line — 8 pages whose prose names
+  // the Food Safety Act, the Air Act, the Water Act and the municipal Act,
+  // none of which this registry knew. The pages were citing nothing not
+  // because they discussed no statute but because `legislationIn` could not
+  // recognise the ones they discussed.
+  //
+  // Added here rather than patched per page, so every page naming these Acts
+  // picks up the citation, including the six notice pages built in W6-01.
+  {
+    key: "food-safety-standards-act-2006",
+    name: "Food Safety and Standards Act, 2006",
+    alternateName: [
+      "Food Safety and Standards Act",
+      "Food Safety Act",
+      "FSS Act",
+      "FSSAI Act",
+    ],
+    year: 2006,
+    type: "Act",
+  },
+  {
+    key: "air-act-1981",
+    name: "Air (Prevention and Control of Pollution) Act, 1981",
+    alternateName: [
+      "Air (Prevention and Control of Pollution) Act",
+      "Air Act, 1981",
+      "Air Act",
+    ],
+    year: 1981,
+    type: "Act",
+  },
+  {
+    key: "water-act-1974",
+    name: "Water (Prevention and Control of Pollution) Act, 1974",
+    alternateName: [
+      "Water (Prevention and Control of Pollution) Act",
+      "Water Act, 1974",
+      "Water Act",
+    ],
+    year: 1974,
+    type: "Act",
+  },
+  {
+    key: "environment-protection-act-1986",
+    name: "Environment (Protection) Act, 1986",
+    alternateName: [
+      "Environment Protection Act",
+      "Environment (Protection) Act",
+      "EP Act",
+    ],
+    year: 1986,
+    type: "Act",
+  },
+  {
+    key: "delhi-municipal-corporation-act-1957",
+    name: "Delhi Municipal Corporation Act, 1957",
+    alternateName: ["DMC Act", "Delhi Municipal Corporation Act"],
+    year: 1957,
+    type: "Act",
+  },
+  {
+    key: "factories-act-1948",
+    name: "Factories Act, 1948",
+    alternateName: ["Factories Act"],
+    year: 1948,
+    type: "Act",
+  },
+  {
+    key: "advocates-act-1961",
+    name: "Advocates Act, 1961",
+    alternateName: ["Advocates Act"],
+    year: 1961,
+    type: "Act",
+  },
+  {
+    key: "customs-act-1962",
+    name: "Customs Act, 1962",
+    alternateName: ["Customs Act"],
+    year: 1962,
+    type: "Act",
+  },
+  {
+    key: "foreign-trade-development-regulation-act-1992",
+    name: "Foreign Trade (Development and Regulation) Act, 1992",
+    alternateName: [
+      "Foreign Trade (Development and Regulation) Act",
+      "FTDR Act",
+    ],
+    year: 1992,
+    type: "Act",
+  },
+  {
+    key: "aircraft-act-1934",
+    name: "Aircraft Act, 1934",
+    alternateName: ["Aircraft Act"],
+    year: 1934,
+    type: "Act",
+  },
+  {
+    key: "electricity-act-2003",
+    name: "Electricity Act, 2003",
+    alternateName: ["Electricity Act"],
+    year: 2003,
+    type: "Act",
+  },
+  {
+    key: "national-highways-act-1956",
+    name: "National Highways Act, 1956",
+    alternateName: ["National Highways Act"],
+    year: 1956,
+    type: "Act",
+  },
+  {
+    key: "trade-marks-act-1999",
+    name: "Trade Marks Act, 1999",
+    alternateName: ["Trade Marks Act", "Trademarks Act"],
+    year: 1999,
+    type: "Act",
+  },
+  {
+    key: "patents-act-1970",
+    name: "Patents Act, 1970",
+    alternateName: ["Patents Act"],
+    year: 1970,
+    type: "Act",
+  },
+  {
+    key: "employees-provident-funds-act-1952",
+    name: "Employees' Provident Funds and Miscellaneous Provisions Act, 1952",
+    alternateName: [
+      "Employees' Provident Funds and Miscellaneous Provisions Act",
+      "EPF Act",
+      "Provident Funds Act",
+    ],
+    year: 1952,
+    type: "Act",
+  },
+  {
+    key: "employees-state-insurance-act-1948",
+    name: "Employees' State Insurance Act, 1948",
+    alternateName: ["Employees' State Insurance Act", "ESI Act"],
+    year: 1948,
+    type: "Act",
+  },
+  {
+    key: "posh-act-2013",
+    name: "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+    alternateName: [
+      "Sexual Harassment of Women at Workplace Act",
+      "POSH Act",
+    ],
+    year: 2013,
+    type: "Act",
+  },
+  {
+    key: "shops-establishments-acts",
+    name: "Shops and Establishments Acts of the States",
+    alternateName: [
+      "Shops and Establishments Act",
+      "Shops and Establishment Act",
+      "shops and establishments legislation",
+    ],
+    year: 1954,
+    type: "Act",
+  },
 ];
 
 /** Longest names first, so "Income-tax Act, 1961" wins over "Income-tax Act". */

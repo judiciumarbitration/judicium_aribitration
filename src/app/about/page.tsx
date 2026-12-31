@@ -1,3 +1,6 @@
+import { pageProvenance, placeRef } from "@/lib/schemaGraph";
+import { legislationIn, legislationCitations } from "@/data/legislation";
+import { cityOffices } from "@/data/localBusinessSchemas";
 import { Metadata } from "next";
 import Link from "next/link";
 import Section from "@/components/Section";
@@ -90,6 +93,14 @@ const aboutPageSchema = {
     "@type": "WebSite",
     "@id": `${BASE_URL}/#website`,
   },
+  ...pageProvenance({
+    layer: "phase1",
+    modified: "2026-12-31",
+    mentions: cityOffices.map((o) => placeRef(o.slug, o.city)),
+  }),
+  ...legislationCitations(
+    legislationIn("Arbitration and Conciliation Act, 1996", "Advocates Act, 1961")
+  ),
   about: {
     "@type": "LegalService",
     "@id": `${BASE_URL}/#organization`,

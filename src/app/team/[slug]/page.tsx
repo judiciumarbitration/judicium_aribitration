@@ -1,3 +1,4 @@
+import { legislationIn, legislationCitations } from "@/data/legislation";
 import { Metadata } from "next";
 import { pageProvenance } from "@/lib/schemaGraph";
 import Link from "next/link";
@@ -188,7 +189,23 @@ function buildSchemas(member: TeamMember) {
     name: `${member.name} — ${member.title}`,
     inLanguage: "en-IN",
     isPartOf: { "@type": "WebSite", "@id": `${BASE_URL}/#website` },
-    ...pageProvenance({ layer: "week1", about: `${pageUrl}#person` }),
+    /**
+     * W6-05: the Advocates Act, as `citation`.
+     *
+     * An advocate profile asserts a professional qualification, and the
+     * statute that makes enrolment a precondition of appearing is the
+     * authority behind that assertion. It is the one citation a profile
+     * page genuinely has.
+     */
+    ...legislationCitations(legislationIn("Advocates Act, 1961")),
+    ...pageProvenance({
+      layer: "week1",
+      about: `${pageUrl}#person`,
+      mentions: member.specializations.slice(0, 6).map((sp) => ({
+        "@type": "Thing",
+        name: sp,
+      })),
+    }),
     mainEntity: { "@id": `${pageUrl}#person` },
     breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
     speakable: {

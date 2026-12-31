@@ -145,7 +145,9 @@ function buildSchemas(f: FormatTemplate, parentTitle: string) {
     name: f.h1,
     inLanguage: "en-IN",
     isPartOf: { "@type": "WebSite", "@id": `${BASE_URL}/#website` },
-    ...legislationCitations(legislationIn(f.provision, parentTitle)),
+    ...legislationCitations(
+      legislationIn(f.provision, parentTitle, f.statutes ?? [])
+    ),
     ...pageProvenance({ layer: "week2" }),
     breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
     about: { "@type": "Legislation", name: f.provision },

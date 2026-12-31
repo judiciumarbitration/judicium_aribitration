@@ -1,10 +1,11 @@
+import { legislationIn, legislationCitations } from "@/data/legislation";
 import { Metadata } from "next";
 import { pageProvenance } from "@/lib/schemaGraph";
 import Link from "next/link";
 import Section from "@/components/Section";
 import Button from "@/components/Button";
 import Breadcrumbs from "@/components/Breadcrumbs";
-import { getFormatTemplates } from "@/data/formatTemplates";
+import { getFormatTemplates, type FormatTemplate } from "@/data/formatTemplates";
 import { getServiceLineBySlug } from "@/data/serviceLines";
 import FaqSection from "@/components/FaqSection";
 import { formatsHubFaqs } from "@/data/hubFaqs";
@@ -83,7 +84,22 @@ function buildSchemas() {
       name: "Legal Notice & Reply Formats",
       inLanguage: "en-IN",
       isPartOf: { "@type": "WebSite", "@id": `${BASE_URL}/#website` },
-      ...pageProvenance({ layer: "week2" }),
+      ...pageProvenance({
+        layer: "week2",
+        about: `${BASE_URL}/formats#itemlist`,
+        mentions: getFormatTemplates().map((f: FormatTemplate) => ({
+          "@type": "WebPage",
+          "@id": `${BASE_URL}/formats/${f.slug}#webpage`,
+          name: f.title,
+          url: `${BASE_URL}/formats/${f.slug}`,
+        })),
+      }),
+      ...legislationCitations(
+        legislationIn(
+          getFormatTemplates().map((f: FormatTemplate) => f.provision),
+          getFormatTemplates().flatMap((f: FormatTemplate) => f.statutes ?? [])
+        )
+      ),
       breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
       mainEntity: { "@id": `${pageUrl}#formats` },
     },

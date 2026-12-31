@@ -1,3 +1,4 @@
+import { practiceRef } from "@/lib/schemaGraph";
 import { Metadata } from "next";
 import { legislationIn, legislationCitations } from "@/data/legislation";
 import { pageProvenance } from "@/lib/schemaGraph";
@@ -158,7 +159,18 @@ function buildSchemas(s: PracticeSupport, parentTitle: string) {
       inLanguage: "en-IN",
       isPartOf: { "@type": "WebSite", "@id": `${BASE_URL}/#website` },
       ...legislationCitations(legislationIn(s.provision, s.intro)),
-      ...pageProvenance({ layer: "week2", about: `${pageUrl}#service` }),
+      ...pageProvenance({
+        layer: "week2",
+        about: `${pageUrl}#service`,
+        mentions: [
+          practiceRef(s.parentSlug, parentTitle),
+          {
+            "@type": "LegalService",
+            "@id": `${BASE_URL}/#organization`,
+            name: "Judicium Arbitration",
+          },
+        ],
+      }),
       breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
       about: { "@type": "Legislation", name: s.provision },
       speakable: {

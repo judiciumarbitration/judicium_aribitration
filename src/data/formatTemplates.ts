@@ -53,6 +53,15 @@ export interface FormatTemplate {
   documentType: string;
   /** Statutory hook, where there is one. */
   provision: string;
+  /**
+   * Acts this format engages, for the page's `citation`.
+   *
+   * W6-05: optional, because not every format is made under a statute — a
+   * reply to a legal notice is pre-litigation correspondence with no
+   * governing Act. Where a format does engage one, naming it here is what
+   * lets the page cite it.
+   */
+  statutes?: string[];
   whatItIs: string;
   whoSends: string;
   sentTo: string;
@@ -1390,6 +1399,14 @@ export const formatTemplates: FormatTemplate[] = [
   },
   {
     slug: "reply-to-legal-notice-format",
+    // W6-05: a reply to a legal notice is made under no particular Act — the
+    // provision field says "pre-litigation correspondence" and that is right.
+    // It does bear on limitation, though: an admission in a reply can amount
+    // to an acknowledgment of liability under Section 18 of the Limitation Act
+    // and restart the period, which is the single most consequential thing
+    // about drafting one. That is an honest citation; a governing statute
+    // would not have been.
+    statutes: ["Limitation Act, 1963", "Indian Contract Act, 1872"],
     parentServiceSlug: "legal-notice-drafting-reply",
     relatedNoticeSlug: "reply-to-legal-notice",
     title: "Reply to a Legal Notice — Format",

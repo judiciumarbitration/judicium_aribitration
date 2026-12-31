@@ -8,13 +8,10 @@ import type { QA } from "@/components/FaqSection";
  * so the questions worth answering here are the orientation ones: which of
  * these applies to me, can I do it myself, what will it cost, is it current.
  *
- * Two hubs are deliberately absent from this file. `/insights` is a reverse
- * chronological article index and `/guides` largely likewise — the honest
- * question a reader has there is answered by the list itself, and inventing
- * "what is a guide?" to satisfy a coverage metric would be padding. The three
- * legal pages (privacy, terms, disclaimer) are boilerplate nobody arrives at
- * with a question. Leaving those without an FAQPage is the correct outcome,
- * not an outstanding gap.
+ * An earlier version of this comment argued that the article hubs and the
+ * three legal pages should stay without an FAQPage, on the ground that nobody
+ * arrives at a disclaimer with a question. That was wrong, and the sets at the
+ * foot of this file supersede it — see the W6-05 note there.
  */
 
 export const servicesHubFaqs: QA[] = [
@@ -129,5 +126,121 @@ export const toolsHubFaqs: QA[] = [
     question: "My notice is not in the list. What does that mean?",
     answer:
       "Only that we have not written a page for it yet — not that it is unimportant or that no deadline is running. The tools cover the notices that arrive most often. If yours is not among them, send a photograph of the first page and we will tell you what it is and how long you have.",
+  },
+];
+
+/* ------------------------------------------------------------------ W6-05 */
+/*
+ * On reflection, the three legal pages and the two article hubs were wrongly
+ * excluded above. The reasoning was that nobody arrives at a disclaimer with
+ * a question — but that is plainly false. "Does using this site make you my
+ * lawyer", "what data do you keep", "can I rely on this article" are among
+ * the most genuinely asked questions a law firm's site receives, and the
+ * DPDP Act has made the data ones live. These are real questions, so they
+ * belong here. Padding is inventing a question nobody asks; this is not that.
+ */
+
+export const privacyHubFaqs: QA[] = [
+  {
+    question: "What personal information does this website collect?",
+    answer:
+      "Only what you submit yourself through the enquiry form or by contacting us — your name, contact details and whatever you choose to tell us about your matter — together with standard server and analytics data such as pages visited and approximate location. The site does not collect payment details, and the two legal tools run entirely in your browser, so nothing entered into them is transmitted or stored.",
+  },
+  {
+    question: "How long is my information kept?",
+    answer:
+      "Enquiry correspondence is retained for as long as is needed to deal with the enquiry and, where a matter is taken on, for the period professional and statutory record-keeping obligations require. Where no instruction follows, enquiry data is not retained indefinitely. You can ask us at any time what is held.",
+  },
+  {
+    question: "How do I ask for my data to be corrected or deleted?",
+    answer:
+      "Write to Judiciumarbitration@gmail.com stating what you want corrected or erased. Under the Digital Personal Data Protection Act, 2023 you have rights of access, correction and erasure in respect of personal data held about you, subject to the exceptions the Act provides — which include information a lawyer must retain in connection with a matter.",
+  },
+  {
+    question: "Is an enquiry through this site confidential?",
+    answer:
+      "Correspondence with the firm is treated as confidential, but an enquiry is not the same as instructing the firm, and legal professional privilege attaches to communications with a lawyer you have retained. Avoid sending material you regard as highly sensitive in a first message until the firm has confirmed it can act and that there is no conflict.",
+  },
+];
+
+export const termsHubFaqs: QA[] = [
+  {
+    question: "Does using this website create a lawyer-client relationship?",
+    answer:
+      "No. Reading the site, using the tools or sending an enquiry does not retain the firm and does not create a lawyer-client relationship. That arises only when the firm has confirmed in writing that it can act for you, has checked for conflicts, and terms of engagement have been agreed.",
+  },
+  {
+    question: "Can I rely on the information published here?",
+    answer:
+      "It is written to be accurate and is kept current, but it describes the general position and cannot account for the facts of a particular matter, which is frequently what decides the outcome. Statutory periods in particular are stated as the general rule, and the notice or order in your own hands governs over anything on this site.",
+  },
+  {
+    question: "Can I reproduce or quote content from this site?",
+    answer:
+      "Short quotations with attribution and a link are welcome. Reproducing a page or a guide in full, or republishing the material as your own, is not permitted without written consent. The formats are an exception: they are provided for use in your own matters, and that includes adapting and sending them.",
+  },
+  {
+    question: "Which law governs these terms?",
+    answer:
+      "Indian law, with the courts at New Delhi having jurisdiction, which is where the firm's principal office is situated.",
+  },
+];
+
+export const disclaimerHubFaqs: QA[] = [
+  {
+    question: "Is anything on this website legal advice?",
+    answer:
+      "No. Everything here is general information about how a procedure or a statute works. Advice is something given on your facts, after the documents have been seen, by someone who has accepted instructions. The difference matters most on deadlines: a page can tell you the ordinary statutory period, but only your own notice tells you the date that binds you.",
+  },
+  {
+    question: "Why does an Indian law firm's website carry a disclaimer?",
+    answer:
+      "Because the Bar Council of India's rules restrict advertising and solicitation by advocates. A firm's website is permitted as information rather than as promotion, and the disclaimer records that the material is published for information, that the firm is not soliciting work through it, and that no lawyer-client relationship arises from reading it.",
+  },
+  {
+    question: "Can I act on a format or a calculator result without taking advice?",
+    answer:
+      "For a straightforward procedural step, often yes — there is no requirement that a reply or a notice be drafted by an advocate. Where a notice alleges something, where a characterisation is in issue, or where the sum at stake is material, the honest answer is that a template cannot know which of the department's figures is wrong, and a date field cannot know whether a period has been extended or a proceeding stayed.",
+  },
+  {
+    question: "How current is the information on this site?",
+    answer:
+      "Every page carries a publication date and a modification date in its structured data, and the modification date moves only when the words on the page actually change rather than each time the site is rebuilt. Where the law has moved since a page was written, the page is corrected rather than redated.",
+  },
+];
+
+export const guidesHubFaqs: QA[] = [
+  {
+    question: "Who are these guides written for?",
+    answer:
+      "People handling the procedure themselves, and people who want to understand what their lawyer is doing. Each sets out the steps in order, what has to be filed, what the period is, and where the step usually goes wrong — which is the part most accounts leave out.",
+  },
+  {
+    question: "Can I follow a guide without instructing a lawyer?",
+    answer:
+      "For the procedural guides, generally yes. Indian law does not require an advocate to file a reply on a tax portal, send a legal notice or make an RTI application, and the guides are written so that a reader can do the thing. Where a step genuinely needs a lawyer — appearing before a tribunal, drafting a Section 34 petition — the guide says so rather than implying otherwise.",
+  },
+  {
+    question: "How current are the guides?",
+    answer:
+      "Each carries a publication and modification date in its structured data, and those dates reflect when the text itself last changed. Procedure changes more often than statute, portal forms and filing routes in particular, so where a guide describes a portal step it also names the provision behind it, which moves far less.",
+  },
+];
+
+export const insightsHubFaqs: QA[] = [
+  {
+    question: "Who writes these articles?",
+    answer:
+      "Advocates at the firm, each named on the article with their profile linked. The articles are written about the matters the practice actually handles rather than commissioned on topics chosen for search volume, which is why the coverage follows the firm's practice areas.",
+  },
+  {
+    question: "How often is new material published?",
+    answer:
+      "Irregularly, and deliberately so. Articles go up when there is something to say — a judgment that changes a position, an amendment, a pattern in the notices arriving. Publishing to a calendar produces filler, and filler is worse than silence on a site people come to for a deadline.",
+  },
+  {
+    question: "Can I quote or republish an article?",
+    answer:
+      "Short quotations with attribution and a link to the article are welcome. Republishing a piece in full, or reproducing it without attribution, is not permitted. If you want to reproduce something substantial, write to us and we will usually agree.",
   },
 ];

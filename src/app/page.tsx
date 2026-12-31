@@ -1,3 +1,4 @@
+import { legislationIn, legislationCitations } from "@/data/legislation";
 import { Metadata } from "next";
 import { buildAllCitySchemas } from "@/data/localBusinessSchemas";
 import HomeContent from "@/components/HomeContent";
@@ -55,6 +56,23 @@ const homeWebPage = {
     })),
   }),
   primaryImageOfPage: { "@id": `${BASE_URL}/#logo` },
+  breadcrumb: { "@id": `${BASE_URL}/#breadcrumb` },
+  ...legislationCitations(
+    legislationIn(
+      "Arbitration and Conciliation Act, 1996",
+      "Commercial Courts Act, 2015",
+      "Insolvency and Bankruptcy Code, 2016"
+    )
+  ),
+};
+
+const homeBreadcrumb = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "@id": `${BASE_URL}/#breadcrumb`,
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: `${BASE_URL}/` },
+  ],
 };
 
 const homepageFaqs = [
@@ -291,6 +309,10 @@ export default function Home() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(homeWebPage) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(homeBreadcrumb) }}
       />
       <script
         type="application/ld+json"

@@ -1,10 +1,11 @@
+import { legislationIn, legislationCitations } from "@/data/legislation";
 import { Metadata } from "next";
 import { pageProvenance } from "@/lib/schemaGraph";
 import Link from "next/link";
 import Section from "@/components/Section";
 import Button from "@/components/Button";
 import Breadcrumbs from "@/components/Breadcrumbs";
-import { getServiceLines } from "@/data/serviceLines";
+import { getServiceLines, type ServiceLine } from "@/data/serviceLines";
 import FaqSection from "@/components/FaqSection";
 import { servicesHubFaqs } from "@/data/hubFaqs";
 
@@ -98,7 +99,19 @@ function buildSchemas() {
     name: "Legal Services — Judicium Arbitration",
     inLanguage: "en-IN",
     isPartOf: { "@type": "WebSite", "@id": `${BASE_URL}/#website` },
-    ...pageProvenance({ layer: "week1" }),
+    ...pageProvenance({
+      layer: "week1",
+      about: `${BASE_URL}/services#itemlist`,
+      mentions: getServiceLines().map((sl: ServiceLine) => ({
+        "@type": "Service",
+        "@id": `${BASE_URL}/services/${sl.slug}#service`,
+        name: sl.title,
+        url: `${BASE_URL}/services/${sl.slug}`,
+      })),
+    }),
+    ...legislationCitations(
+      legislationIn(getServiceLines().flatMap((sl: ServiceLine) => sl.statutes ?? []))
+    ),
     breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
     mainEntity: { "@id": `${pageUrl}#services` },
   };

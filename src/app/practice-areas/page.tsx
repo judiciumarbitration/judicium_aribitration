@@ -1,3 +1,5 @@
+import { practiceRef } from "@/lib/schemaGraph";
+import { legislationIn, legislationCitations } from "@/data/legislation";
 import { Metadata } from "next";
 import { pageProvenance } from "@/lib/schemaGraph";
 import Link from "next/link";
@@ -80,7 +82,14 @@ const practiceAreasCollectionPage = {
     "Comprehensive legal services across 20+ practice areas including arbitration, banking, corporate, IP, real estate, and more.",
   inLanguage: "en-IN",
   isPartOf: { "@type": "WebSite", "@id": `${BASE_URL}/#website` },
-  ...pageProvenance({ layer: "phase1" }),
+  ...pageProvenance({
+    layer: "phase1",
+    about: { "@type": "LegalService", "@id": `${BASE_URL}/#organization` },
+    mentions: practiceAreasData.map((a) => practiceRef(a.slug, a.shortTitle)),
+  }),
+  ...legislationCitations(
+    legislationIn(practiceAreasData.flatMap((a) => a.content?.relatedActs ?? []))
+  ),
   about: { "@type": "LegalService", "@id": `${BASE_URL}/#organization` },
   mainEntity: { "@id": `${BASE_URL}/practice-areas#itemlist` },
 };

@@ -189,7 +189,26 @@ function buildSchemas(n: NoticeType, parentTitle: string) {
     inLanguage: "en-IN",
     isPartOf: { "@type": "WebSite", "@id": `${BASE_URL}/#website` },
     ...legislationCitations(legislationIn(n.statutes, n.provision)),
-    ...pageProvenance({ layer: "week1" }),
+    /**
+     * W6-05: the parent pillar and the reply format, as `mentions`.
+     *
+     * A notice page's two nearest neighbours in the graph are the service it
+     * sits under and, where one exists, the format a reader uses to answer
+     * the notice. Both are what someone holding this document goes to next.
+     */
+    ...pageProvenance({
+      layer: "week1",
+      about: `${pageUrl}#webpage`,
+      mentions: [
+        {
+          "@type": "Service",
+          "@id": `${BASE_URL}/services/${n.parentSlug}#service`,
+          name: parentTitle,
+          url: `${BASE_URL}/services/${n.parentSlug}`,
+        },
+        ...n.statutes.map((st: string) => ({ "@type": "Thing", name: st })),
+      ],
+    }),
     breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
     speakable: {
       "@type": "SpeakableSpecification",

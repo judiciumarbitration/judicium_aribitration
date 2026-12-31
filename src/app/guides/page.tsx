@@ -1,3 +1,4 @@
+import { legislationIn, legislationCitations } from "@/data/legislation";
 import { Metadata } from "next";
 import Link from "next/link";
 import Section from "@/components/Section";
@@ -7,6 +8,8 @@ import { getGuides } from "@/data/guides";
 import { getServiceLineBySlug } from "@/data/serviceLines";
 import { getPracticeAreaBySlug } from "@/data/practiceAreas";
 import { pageProvenance } from "@/lib/schemaGraph";
+import FaqSection from "@/components/FaqSection";
+import { guidesHubFaqs } from "@/data/hubFaqs";
 
 const BASE_URL = "https://www.judiciumarbitration.com";
 
@@ -74,7 +77,24 @@ export default function GuidesHubPage() {
     name: "Legal Guides and Checklists",
     inLanguage: "en-IN",
     isPartOf: { "@type": "WebSite", "@id": `${BASE_URL}/#website` },
-    ...pageProvenance({ layer: "week4", about: `${pageUrl}#guides` }),
+    ...pageProvenance({
+      layer: "week4",
+      about: `${pageUrl}#guides`,
+      mentions: guides.map((g) => ({
+        "@type": "HowTo",
+        "@id": `${BASE_URL}/guides/${g.slug}#howto`,
+        name: g.title,
+        url: `${BASE_URL}/guides/${g.slug}`,
+      })),
+    }),
+    ...legislationCitations(
+      legislationIn(
+        guides.flatMap((g) => g.statutes ?? []),
+        guides.map((g) => g.standfirst),
+        guidesHubFaqs.map((f) => f.answer)
+      )
+    ),
+    ...legislationCitations(legislationIn(guides.map((g) => g.standfirst))),
     breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
     mainEntity: { "@id": `${pageUrl}#guides` },
   };
@@ -155,6 +175,14 @@ export default function GuidesHubPage() {
           </div>
         </div>
       </Section>
+
+      {/* W6-05: hub FAQ via FaqSection — renders and emits from one array. */}
+      <FaqSection
+        qa={guidesHubFaqs}
+        pageUrl={`${BASE_URL}/guides`}
+        heading="Using these guides"
+        eyebrow="Before you start"
+      />
 
       <Section variant="gold">
         <div className="max-w-3xl mx-auto text-center">

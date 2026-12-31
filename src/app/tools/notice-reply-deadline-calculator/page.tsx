@@ -187,7 +187,12 @@ export default function DeadlineCalculatorPage() {
     name: "Notice Reply Deadline Calculator",
     inLanguage: "en-IN",
     isPartOf: { "@type": "WebSite", "@id": `${BASE_URL}/#website` },
-    ...pageProvenance({ layer: "week5", about: `${PAGE}#app` }),
+    ...pageProvenance({
+      mentions: deadlineRules.map((r) => ({
+        "@type": "Thing",
+        name: r.startLabel,
+      })),
+      layer: "week5", about: `${PAGE}#app` }),
     ...legislationCitations(laws),
     breadcrumb: { "@id": `${PAGE}#breadcrumb` },
     mainEntity: { "@id": `${PAGE}#app` },

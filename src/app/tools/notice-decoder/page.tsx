@@ -131,7 +131,16 @@ export default function NoticeDecoderPage() {
     name: "Notice Decoder",
     inLanguage: "en-IN",
     isPartOf: { "@type": "WebSite", "@id": `${BASE_URL}/#website` },
-    ...pageProvenance({ layer: "week5", about: `${PAGE}#notices` }),
+    ...pageProvenance({
+      layer: "week5",
+      about: `${PAGE}#notices`,
+      mentions: noticeTypes.map((n) => ({
+        "@type": "WebPage",
+        "@id": `${BASE_URL}/services/${n.parentSlug}/${n.slug}#webpage`,
+        name: n.title,
+        url: `${BASE_URL}/services/${n.parentSlug}/${n.slug}`,
+      })),
+    }),
     ...legislationCitations(laws),
     breadcrumb: { "@id": `${PAGE}#breadcrumb` },
     mainEntity: { "@id": `${PAGE}#notices` },
