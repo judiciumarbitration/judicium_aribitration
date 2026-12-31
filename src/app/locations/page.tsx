@@ -83,6 +83,64 @@ const locationsBreadcrumb = {
   ],
 };
 
+/**
+ * W6-02: the jurisdiction questions, as FAQPage.
+ *
+ * "Do I need a lawyer in my own city" is asked constantly and answered badly
+ * everywhere, because the honest answer — usually not, and here is the rule
+ * that decides it — argues against the firm nearest the person asking. It is
+ * the strongest citation surface this hub has.
+ */
+const locationsFaq = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": `${BASE_URL}/locations#faq`,
+  isPartOf: { "@type": "WebSite", "@id": `${BASE_URL}/#website` },
+  ...pageProvenance({ layer: "week6" }),
+  mainEntity: [
+    {
+      "@type": "Question",
+      name: "Do I need a lawyer in my own city?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Usually not. The forum is fixed by the matter rather than by where you live. An arbitration is supervised by the High Court of the seat named in your contract; a cheque bounce complaint lies where the payee's bank branch that returned the cheque is situated; GST and income tax proceedings run electronically. Employment and municipal matters are the genuine exceptions, because they are decided by the authority for the workplace or the premises.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Which High Court supervises my arbitration?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "The High Court having jurisdiction over the seat of arbitration named in the agreement. The seat, not the venue of hearings and not the address of either party, determines which court hears a Section 9 application for interim relief, a Section 11 appointment application, and a Section 34 challenge to the award. Where the clause names Delhi as the seat, the Delhi High Court supervises even if both parties are elsewhere.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Where is a cheque bounce complaint filed?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Before the court within whose jurisdiction the branch of the payee's bank that returned the cheque is situated. Section 142(2) of the Negotiable Instruments Act was amended in 2015 to fix this, replacing the earlier position under which a complaint could be filed in several places. It is not decided by where the drawer lives or where the cheque changed hands.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "How many offices does Judicium Arbitration have?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: `${cityOffices.length} — New Delhi, which is the headquarters, together with Gurgaon, Noida, Chandigarh, Jaipur, Panipat, Prayagraj and Lucknow. The firm also acts regularly in a number of cities where it holds no premises, including Ghaziabad, Faridabad, Greater Noida, Sonipat, Meerut, Agra, Kanpur and Varanasi, and those are listed separately rather than presented as offices.`,
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Can a notice reply be handled without meeting in person?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Yes, and most are. A GST, income tax or ROC reply is filed on the respective portal, so what the matter needs is the notice and the supporting records rather than attendance. Sending a photograph of the notice is normally enough to establish the deadline and what the reply will involve. A personal hearing, where one is fixed, is attended by the office nearest the authority concerned.",
+      },
+    },
+  ],
+};
+
 export default function LocationsPage() {
   return (
     <main className="min-h-screen pt-20 sm:pt-22 md:pt-24 bg-bg-dark">
@@ -106,6 +164,10 @@ export default function LocationsPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(locationsBreadcrumb) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(locationsFaq) }}
       />
 
       {/* Hero */}
@@ -184,6 +246,28 @@ export default function LocationsPage() {
                   <p className="text-sm text-white/65 leading-relaxed mb-4">
                     {o.streetAddress} · {o.postalCode}
                   </p>
+
+                  {/* W6-02: the courts each office appears before were held in
+                      `nearbyCourts` but never rendered on the hub. This is the
+                      fact someone comparing offices actually wants, and it is
+                      already verified data — no new claims. */}
+                  <p className="text-[11px] uppercase tracking-widest text-gold-secondary/60 mb-1.5">
+                    Appears before
+                  </p>
+                  <ul className="text-sm text-white/60 leading-relaxed mb-4 space-y-1">
+                    {o.nearbyCourts.slice(0, 3).map((c) => (
+                      <li key={c} className="flex gap-2">
+                        <span className="text-gold-primary/60 shrink-0">·</span>
+                        <span>{c}</span>
+                      </li>
+                    ))}
+                    {o.nearbyCourts.length > 3 && (
+                      <li className="text-white/40 pl-3.5">
+                        and {o.nearbyCourts.length - 3} more
+                      </li>
+                    )}
+                  </ul>
+
                   <div className="flex items-center gap-2 text-gold-primary">
                     <span className="text-sm font-semibold">View office</span>
                     <svg
@@ -204,6 +288,153 @@ export default function LocationsPage() {
               </Link>
             ))}
           </div>
+        </div>
+      </Section>
+
+      {/* W6-02: the hub was a grid of eight cards and nothing else — 231 words,
+          the thinnest indexable page on the site. What it was missing is the
+          question people actually arrive with: whether they need a lawyer in
+          their own city at all. For most of these matters they do not, and the
+          rule that decides it differs by matter type. */}
+      <Section>
+        <div className="max-w-4xl mx-auto">
+          <h2 className="text-3xl sm:text-4xl font-bold text-gold-primary mb-5 tracking-tight">
+            Which office should handle your matter
+          </h2>
+          <p className="text-base sm:text-lg text-foreground/80 leading-relaxed mb-4">
+            Most people assume they need a lawyer in the city they live in. For
+            almost everything on this site that is not how it works — the forum
+            is fixed by the matter, not by the client&apos;s address, and
+            instructing in the wrong city costs time rather than money.
+          </p>
+          <p className="text-base sm:text-lg text-foreground/80 leading-relaxed mb-8">
+            These are the rules that decide it:
+          </p>
+
+          <div className="space-y-5">
+            {[
+              {
+                head: "Arbitration — the seat in your contract decides",
+                body: (
+                  <>
+                    The seat named in the arbitration clause fixes which High
+                    Court supervises the reference. A Delhi-seated arbitration
+                    is supervised by the Delhi High Court for Section 9 interim
+                    relief, Section 11 appointments and Section 34 challenges
+                    even where both parties sit in Jaipur. Read the clause
+                    before deciding anything else.
+                  </>
+                ),
+                href: "/practice-areas/arbitration-alternative-dispute-resolution",
+                label: "Arbitration",
+              },
+              {
+                head: "Cheque bounce — the payee's bank branch decides",
+                body: (
+                  <>
+                    Since the 2015 amendment, Section 142(2) of the Negotiable
+                    Instruments Act places the complaint before the court where
+                    the branch of the payee&apos;s bank that returned the cheque
+                    is situated. Not where the drawer lives, and not where the
+                    cheque was handed over.
+                  </>
+                ),
+                href: "/services/cheque-bounce-section-138",
+                label: "Cheque bounce",
+              },
+              {
+                head: "GST — your registration decides",
+                body: (
+                  <>
+                    The proper officer is fixed by the GSTIN, and an appeal goes
+                    to the appellate authority for that commissionerate. The
+                    reply itself is filed on the portal, so the question is who
+                    drafts it rather than who is nearest the office.
+                  </>
+                ),
+                href: "/services/gst-notice-reply",
+                label: "GST notices",
+              },
+              {
+                head: "Income tax — faceless, so location is largely irrelevant",
+                body: (
+                  <>
+                    Assessment and appeal are conducted without a physical
+                    hearing in most cases. The jurisdictional assessing officer
+                    follows the PAN, but since the proceedings run electronically
+                    the city of the officer and the city of the client have
+                    stopped mattering to either.
+                  </>
+                ),
+                href: "/services/income-tax-notice-reply",
+                label: "Income tax notices",
+              },
+              {
+                head: "Company and ROC — the registered office decides",
+                body: (
+                  <>
+                    The Registrar for the state of the registered office issues
+                    the notice, and the NCLT bench for that state hears any
+                    restoration or oppression proceeding. Moving the registered
+                    office does not move a proceeding already begun.
+                  </>
+                ),
+                href: "/services/company-registration-roc-compliance",
+                label: "Company and ROC",
+              },
+              {
+                head: "Employment and municipal — the workplace or the premises decides",
+                body: (
+                  <>
+                    A labour dispute goes to the conciliation officer and labour
+                    court for the place of employment. A trade licence, food
+                    safety or pollution notice is decided by the authority for
+                    the premises concerned. These two are genuinely local, and
+                    they are the matters for which the nearest office is the
+                    right office.
+                  </>
+                ),
+                href: "/services/labour-court-employment-disputes",
+                label: "Employment disputes",
+              },
+            ].map((r) => (
+              <div
+                key={r.head}
+                className="bg-bg-alt-dark rounded-2xl border border-gold-primary/20 p-6 sm:p-7"
+              >
+                <h3 className="text-lg sm:text-xl font-bold text-white mb-2.5">
+                  {r.head}
+                </h3>
+                <p className="text-sm sm:text-base text-white/70 leading-relaxed mb-3">
+                  {r.body}
+                </p>
+                <Link
+                  href={r.href}
+                  className="text-sm font-semibold text-gold-primary hover:text-gold-secondary transition-colors"
+                >
+                  {r.label} →
+                </Link>
+              </div>
+            ))}
+          </div>
+
+          <h2 className="text-3xl sm:text-4xl font-bold text-gold-primary mt-14 mb-5 tracking-tight">
+            Cities we act in without an office
+          </h2>
+          <p className="text-base sm:text-lg text-foreground/80 leading-relaxed mb-4">
+            The eight addresses above are the firm&apos;s own premises. The
+            practice also acts regularly in Ghaziabad, Faridabad, Greater Noida,
+            Sonipat, Karnal, Meerut, Agra, Kanpur, Varanasi, Jodhpur and Udaipur,
+            where matters are conducted from the nearest office or filed
+            electronically.
+          </p>
+          <p className="text-base sm:text-lg text-foreground/80 leading-relaxed">
+            We list these separately and deliberately. A firm that claims an
+            office in every city it appears in is easy to check and easy to
+            disbelieve, and for notice work and faceless proceedings the address
+            makes no difference to the outcome. Where a matter genuinely needs
+            someone in the room, we say which office will attend.
+          </p>
         </div>
       </Section>
     </main>

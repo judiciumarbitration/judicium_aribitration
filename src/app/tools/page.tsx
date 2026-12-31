@@ -4,6 +4,9 @@ import Section from "@/components/Section";
 import Button from "@/components/Button";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { pageProvenance } from "@/lib/schemaGraph";
+import { noticeTypes } from "@/data/noticeTypes";
+import { serviceLines } from "@/data/serviceLines";
+import { deadlineRules } from "@/data/noticeDeadlines";
 
 const BASE_URL = "https://www.judiciumarbitration.com";
 const PAGE = `${BASE_URL}/tools`;
@@ -34,6 +37,23 @@ const TOOLS = [
     answers: "How long do I actually have?",
   },
 ];
+
+/**
+ * Coverage grouped by service pillar, derived from the dataset.
+ *
+ * Hand-listing it would drift the moment a notice is added — which it just
+ * did, by six. Reading it from `noticeTypes` means the hub is correct by
+ * construction.
+ */
+const covered = serviceLines
+  .map((line) => ({
+    slug: line.slug,
+    name: line.title,
+    notices: noticeTypes
+      .filter((n) => n.parentSlug === line.slug)
+      .sort((a, b) => a.order - b.order),
+  }))
+  .filter((g) => g.notices.length > 0);
 
 export const metadata: Metadata = {
   title: "Free Legal Tools",
@@ -157,6 +177,96 @@ export default function ToolsHubPage() {
                 </span>
               </Link>
             ))}
+          </div>
+        </div>
+      </Section>
+
+      {/* W6-02: the hub listed two cards and nothing else — 274 words, and no
+          way to tell whether your notice was among the ones covered without
+          opening a tool and hunting. Naming the coverage is the whole point of
+          a hub page, and it gives the notice pages a route in from one place. */}
+      <Section>
+        <div className="max-w-5xl mx-auto">
+          <h2 className="font-display text-2xl sm:text-3xl font-semibold text-white mb-4">
+            What these tools cover
+          </h2>
+          <p className="text-base text-foreground/75 leading-relaxed mb-10 max-w-3xl">
+            {noticeTypes.length} notices across {covered.length} areas of
+            practice. The decoder knows all {noticeTypes.length}; the
+            calculator computes a date for the {deadlineRules.length} that
+            have a period capable of being computed at all. If the form number
+            on your document is in this list, both tools know it — and if it is
+            not, send a photograph and we will tell you what it is.
+          </p>
+
+          <div className="space-y-8">
+            {covered.map((group) => (
+              <div key={group.slug}>
+                <h3 className="text-xs uppercase tracking-widest text-gold-secondary/70 mb-3 pb-2 border-b border-gold-primary/15">
+                  {group.name}
+                </h3>
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-2.5">
+                  {group.notices.map((n) => (
+                    <li key={n.slug}>
+                      <Link
+                        href={`/services/${group.slug}/${n.slug}`}
+                        className="group flex items-baseline gap-2 text-sm"
+                      >
+                        <span className="text-gold-primary/50 shrink-0">·</span>
+                        <span className="text-foreground/75 group-hover:text-gold-primary transition-colors">
+                          {n.title}
+                        </span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </div>
+      </Section>
+
+      <Section>
+        <div className="max-w-3xl mx-auto">
+          <h2 className="font-display text-2xl sm:text-3xl font-semibold text-white mb-5">
+            What the calculator will not tell you
+          </h2>
+          <div className="space-y-4 text-base text-foreground/75 leading-relaxed">
+            <p>
+              <strong className="text-white">
+                It does not apply public holidays.
+              </strong>{" "}
+              Where a period is counted in working days the result skips
+              Saturdays and Sundays only. Gazetted and state holidays vary by
+              state and by year, and a calculator that guessed at them would
+              produce a confidently wrong date. Results from a working-day rule
+              are labelled so you know to check.
+            </p>
+            <p>
+              <strong className="text-white">
+                It does not override what your notice says.
+              </strong>{" "}
+              Several of these periods are set by the officer rather than by the
+              statute — a Section 454 notice may allow anything from fifteen to
+              thirty days, and a municipal show cause notice is often shorter
+              than either. Where that is the case the tool says so and computes
+              the earliest date the notice could lawfully require, which is the
+              safe direction to be wrong in.
+            </p>
+            <p>
+              <strong className="text-white">
+                It does not account for condonation, extension or stay.
+              </strong>{" "}
+              An appeal period may be extendable on sufficient cause; a
+              proceeding may be stayed. Those turn on facts a date field cannot
+              know.
+            </p>
+            <p>
+              <strong className="text-white">It is not advice.</strong> It
+              tells you when, not what to do. Nothing you type is transmitted
+              anywhere — both tools run entirely in your browser — which also
+              means nobody at this firm has seen your matter until you send it.
+            </p>
           </div>
         </div>
       </Section>

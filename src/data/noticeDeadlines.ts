@@ -281,6 +281,101 @@ export const deadlineRules: DeadlineRule[] = [
     caveat:
       "Commonly fifteen to thirty days, but unless the notice is one the law requires, that period is the sender's demand rather than a legal deadline. Replying within it is still almost always better than replying after proceedings have begun.",
   },
+
+  // ───────────────────────────────────────── Company / ROC compliance
+  {
+    slug: "stk-1-strike-off-notice",
+    startLabel: "Date on the STK-1 notice",
+    basis: "statutory",
+    stages: [
+      {
+        label: "Representation to the Registrar due",
+        days: 30,
+        note: "Thirty days from the date of the notice, not from the date you received it.",
+      },
+    ],
+    caveat:
+      "Thirty days from the notice date under Rule 3 of the 2016 Rules. The period runs from the date on the notice, which is why an STK-1 sent to an unattended registered office is often already half spent when it is read.",
+  },
+  {
+    slug: "section-454-adjudication-notice",
+    startLabel: "Date the adjudication notice was served on you",
+    basis: "stated",
+    stages: [
+      {
+        label: "Earliest the reply can be due",
+        days: 15,
+        note: "The Rules set a floor of fifteen days and a ceiling of thirty. Your notice fixes the actual date.",
+      },
+    ],
+    caveat:
+      "Shown on the statutory minimum of fifteen days, because that is the earliest your notice could lawfully require. The notice may allow up to thirty — read the date on it and work to that. An appeal against the resulting order runs sixty days from receipt of the order, which is a separate period.",
+  },
+  {
+    slug: "section-206-information-notice",
+    startLabel: "Date the Section 206 notice was served on you",
+    basis: "stated",
+    stages: [
+      {
+        label: "Earliest the information can be due",
+        days: 15,
+        note: "Section 206(1) requires a reasonable period; notices commonly allow fifteen to thirty days.",
+      },
+    ],
+    extension:
+      "An extension may be sought in writing before the period expires, stating what has been collected and what remains.",
+    caveat:
+      "The Act fixes no number here — it requires only that the officer allow a reasonable time, and the notice governs. Fifteen days is the shorter end of what is ordinarily allowed, so treat this as the earliest date rather than the real one.",
+  },
+
+  // ───────────────────────────────── Trade licence and registration
+  {
+    slug: "trade-licence-show-cause-notice",
+    startLabel: "Date on the municipal show cause notice",
+    basis: "stated",
+    stages: [
+      {
+        label: "Earliest cause may need to be shown",
+        days: 7,
+        note: "Municipal notices are short. Seven days is common; sealing matters can allow as little as three.",
+      },
+    ],
+    caveat:
+      "Trade licensing is governed by each corporation's own Act and bye-laws, so there is no single statutory period to compute. Seven days reflects the shorter end of common practice. Your notice is the only authority on the actual date, and where it also fixes a hearing date, that is not an extension of the reply period.",
+  },
+  {
+    slug: "fssai-improvement-notice",
+    startLabel: "Date the improvement notice was served on you",
+    basis: "statutory",
+    stages: [
+      {
+        label: "Earliest the compliance period can end",
+        days: 14,
+        note: "Section 32 requires the notice to allow at least fourteen days to remedy the matters stated.",
+      },
+      {
+        label: "Appeal to the Commissioner of Food Safety closes",
+        days: 1,
+        note: "Fifteen days from the notice. Filing an appeal does not remove the need to remedy what can be remedied.",
+      },
+    ],
+    caveat:
+      "Fourteen days is the statutory floor for compliance; your notice may allow longer, and the longer period governs. The appeal date shown runs fifteen days from the notice itself, not from the end of the compliance period.",
+  },
+  {
+    slug: "pollution-board-closure-notice",
+    startLabel: "Date on the show cause notice from the Board",
+    basis: "stated",
+    stages: [
+      {
+        label: "Earliest cause may need to be shown",
+        days: 7,
+        note: "Board show cause notices are short and a closure direction can issue immediately on expiry.",
+      },
+    ],
+    caveat:
+      "The Air and Water Acts prescribe no fixed reply period for a show cause notice, so the notice governs and seven days reflects the shorter end of practice. If a closure direction has already been issued, the period that matters is the thirty days to appeal to the Appellate Authority, counted from the direction and not from this notice.",
+  },
 ];
 
 export const getDeadlineRule = (slug: string): DeadlineRule | undefined =>

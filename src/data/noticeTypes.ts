@@ -1182,6 +1182,424 @@ export const noticeTypes: NoticeType[] = [
     ],
     order: 18,
   },
+
+  // ------------------------------------------- Company / ROC compliance (3)
+  {
+    slug: "stk-1-strike-off-notice",
+    parentSlug: "company-registration-roc-compliance",
+    title: "Form STK-1 Strike Off Notice",
+    seoTitle: "Form STK-1 Strike Off Notice Reply",
+    h1: "Reply to a Form STK-1 Strike Off Notice",
+    shortTitle: "STK-1",
+    metaDescription:
+      "Received Form STK-1 from the Registrar? Your company is being struck off under Section 248. Thirty days to reply, what to file and how. Call +91-9899686318.",
+    keywords: [
+      "STK-1 notice reply",
+      "Form STK-1 strike off",
+      "Section 248 Companies Act notice",
+      "company struck off ROC",
+      "representation against strike off",
+    ],
+    provision: "Form STK-1 · Section 248(1), Companies Act, 2013",
+    whatItIs:
+      "STK-1 is the notice the Registrar of Companies sends before removing a company's name from the register. It states the ground relied on and invites the company and every director to show why the name should not be struck off. It is not a penalty notice and not a demand — it is the last point at which the company can keep its own existence.",
+    issuedWhen:
+      "Where the company has not commenced business within one year of incorporation, or has not carried on any business for two immediately preceding financial years without applying for dormant status. In practice the trigger is almost always a run of unfiled annual returns and financial statements, which makes the company look dormant on the Registrar's records whether or not it is trading.",
+    deadline:
+      "Thirty days from the date of the notice to send a representation with supporting documents. The Registrar then publishes STK-5 for public objection and, hearing none, issues STK-7 striking the name off. Once struck off, restoration is only by appeal to the NCLT under Section 252 — within three years, and at considerably greater cost than a reply.",
+    ifIgnored:
+      "The name is struck off, the company is dissolved and its bank accounts become inoperable. Directors of a company struck off for non-filing face disqualification under Section 164(2) for five years, which bars them from every other board they sit on. Assets left in the dissolved company vest in the government until restoration.",
+    howToReply: [
+      "Check whether the company is in fact carrying on business — the answer decides the entire strategy",
+      "Where it is trading, file the pending AOC-4 and MGT-7 before replying so the record shows compliance",
+      "Where it is not, consider whether dormant status under Section 455 is the better outcome",
+      "Draft the representation on the specific ground stated, not on hardship generally",
+      "Annex bank statements, GST returns and invoices that evidence actual operations",
+      "Have every director sign, and file within the thirty days rather than after",
+    ],
+    documents: [
+      "The STK-1 notice and the master data extract for the company",
+      "Audited financial statements for the last three financial years",
+      "Bank statements showing operational transactions",
+      "GST returns and income tax returns filed",
+      "Board resolution authorising the representation",
+      "Details of pending AOC-4 and MGT-7 filings",
+    ],
+    statutes: [
+      "Companies Act, 2013 — Sections 248, 250, 252, 455, 164(2)",
+      "Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016 — Rules 3, 7, 8",
+    ],
+    faqs: [
+      {
+        question: "How long do I have to reply to an STK-1 notice?",
+        answer:
+          "Thirty days from the date of the notice. The period runs from the notice date and not from when the company happened to see it, which matters because STK-1 is often sent to a registered office address nobody checks.",
+      },
+      {
+        question: "Can a struck off company be restored?",
+        answer:
+          "Yes, by appeal to the National Company Law Tribunal under Section 252 within three years of the striking off order. The Tribunal restores the name where it is satisfied the company was carrying on business or that restoration is otherwise just. It is a contested proceeding with filings, a hearing and costs — all of which a timely reply to the STK-1 avoids.",
+      },
+      {
+        question: "Does a strike off wipe out the company's liabilities?",
+        answer:
+          "No. Section 250 preserves the liability of every director, officer and member, and it continues as if the company had not been dissolved. Creditors can still proceed, and the directors remain exposed. Striking off is not a way to close a company with debts in it.",
+      },
+      {
+        question: "Will I be disqualified as a director?",
+        answer:
+          "If the company is struck off for failing to file financial statements or annual returns for three continuous financial years, Section 164(2) disqualifies every director for five years, and that disqualification follows them to every other company. This is usually the most expensive consequence and the one clients do not anticipate.",
+      },
+    ],
+    order: 19,
+  },
+  {
+    slug: "section-454-adjudication-notice",
+    parentSlug: "company-registration-roc-compliance",
+    title: "Section 454 Adjudication Notice",
+    seoTitle: "Section 454 Adjudication Notice Reply",
+    h1: "Reply to a Section 454 Adjudication Notice",
+    shortTitle: "Section 454",
+    metaDescription:
+      "An adjudication notice under Section 454 proposes a penalty on the company and its officers in default. Reply window, mitigation and the appeal. Call +91-9899686318.",
+    keywords: [
+      "Section 454 adjudication notice",
+      "ROC penalty notice reply",
+      "adjudication of penalties Companies Act",
+      "officer in default penalty",
+      "appeal Regional Director penalty",
+    ],
+    provision: "Section 454, Companies Act, 2013 · Adjudication of Penalties Rules, 2014",
+    whatItIs:
+      "An adjudication notice is how a money penalty is imposed under the Companies Act without going to court. The Registrar, acting as adjudicating officer, names the default, the provision contravened and the penalty proposed, and asks why it should not be imposed on the company and on every officer in default.",
+    issuedWhen:
+      "On any default the Act makes punishable with penalty rather than fine — late or missing AOC-4 and MGT-7, failure to appoint a company secretary or auditor, not maintaining a registered office, unreported changes in directorship, or non-compliance with board and general meeting requirements. The shift from fines to penalties means these no longer go before a magistrate; the Registrar decides them directly.",
+    deadline:
+      "The notice specifies the reply period, which under Rule 3(2) must be not less than fifteen days and not more than thirty days from service. An appeal against the order lies to the Regional Director within sixty days of receipt.",
+    ifIgnored:
+      "The adjudicating officer decides on the record and imposes the penalty on the company and on each officer in default. Continuing defaults accrue a daily penalty up to the statutory cap, so the figure grows while the notice sits unanswered. Unpaid penalties obstruct later filings and are recoverable as arrears.",
+    howToReply: [
+      "Confirm the default actually occurred and on what dates — penalties are computed per day",
+      "Check who is correctly an officer in default; directors are frequently named without basis",
+      "Where the default is made good, file the pending return first and say so in the reply",
+      "Where it is disputed, meet the specific provision cited rather than pleading inadvertence",
+      "Put forward the mitigating circumstances the Rules require the officer to consider",
+      "Seek a hearing where the sum at stake justifies attending",
+    ],
+    documents: [
+      "The adjudication notice and the show cause preceding it",
+      "Filing history for the company from the MCA portal",
+      "Board minutes and resolutions for the period of default",
+      "Register of directors and key managerial personnel",
+      "Proof of any late filing already made, with the challan",
+      "Correspondence with the Registrar on the same default",
+    ],
+    statutes: [
+      "Companies Act, 2013 — Sections 454, 454A, 446B, 2(60)",
+      "Companies (Adjudication of Penalties) Rules, 2014 — Rules 3, 4",
+    ],
+    faqs: [
+      {
+        question: "How long do I have to reply to a Section 454 notice?",
+        answer:
+          "The notice itself sets the period, and the Rules require it to be between fifteen and thirty days from service. Read the date on your notice rather than assuming thirty.",
+      },
+      {
+        question: "Who is an officer in default?",
+        answer:
+          "Section 2(60) defines it, and it is narrower than the list of directors. It covers whole-time directors, key managerial personnel, and those directors who were aware of the contravention through board proceedings or who did not object to it. An independent or nominee director who was not aware and did not participate is frequently named in the notice without that basis, and saying so is often the most useful part of a reply.",
+      },
+      {
+        question: "Can the penalty be reduced?",
+        answer:
+          "The adjudicating officer must consider the size of the company, the nature of the default, whether it was repeated, and the disproportionate gain or loss involved. Section 446B further halves the penalty for a small company, one person company, start-up or producer company, subject to the stated cap. Putting those facts on record is how a penalty is brought down.",
+      },
+      {
+        question: "Is there an appeal?",
+        answer:
+          "Yes, to the Regional Director within sixty days of receiving the order, in Form ADJ, and the penalty must ordinarily be paid before the appeal is filed. The Regional Director may confirm, reduce or set aside the penalty.",
+      },
+    ],
+    order: 20,
+  },
+  {
+    slug: "section-206-information-notice",
+    parentSlug: "company-registration-roc-compliance",
+    title: "Section 206 Notice for Information",
+    seoTitle: "Section 206 ROC Notice Reply",
+    h1: "Reply to a Section 206 Notice for Information",
+    shortTitle: "Section 206",
+    metaDescription:
+      "The Registrar has called for information or explanation under Section 206. What it precedes, what to disclose, and the reply window. Call +91-9899686318.",
+    keywords: [
+      "Section 206 notice reply",
+      "ROC notice for information",
+      "Registrar calling for explanation",
+      "Section 206(4) inquiry company",
+      "ROC scrutiny of filings",
+    ],
+    provision: "Section 206, Companies Act, 2013",
+    whatItIs:
+      "A written requisition from the Registrar for information, explanation or documents about the company's filings or affairs. It is the first and mildest stage of the Act's inquiry machinery, and what the company says in reply determines whether the matter stops there or escalates to a formal inquiry, an inspection of books, or a referral for investigation.",
+    issuedWhen:
+      "On scrutiny of a document filed with the Registrar, or on information received, where the officer considers further information necessary. Common triggers are inconsistencies between the financial statements and the annual return, unexplained movements in share capital or loans, related party transactions, a registered office that cannot be verified, and complaints from shareholders or creditors.",
+    deadline:
+      "Within the time specified in the notice. Section 206(1) requires the officer to allow a reasonable period, and in practice notices allow between fifteen and thirty days. Where the reply is not furnished, or is found unsatisfactory, the officer may proceed to an inquiry under Section 206(4) after giving the company an opportunity to be heard.",
+    ifIgnored:
+      "The officer may order an inquiry under Section 206(4), which carries a power to call for books and papers and to examine officers on oath. Failure to furnish information attracts penalty under Section 206(7) on the company and every officer in default, and a persistent failure supports a recommendation for investigation under Section 210 — a far heavier proceeding.",
+    howToReply: [
+      "Identify precisely which filing or transaction is being questioned before drafting anything",
+      "Answer only what is asked, completely and with documents, rather than volunteering the company's wider affairs",
+      "Reconcile the figures the notice points to and explain the difference in the reply itself",
+      "Where a filing was wrong, correct it and say so — a disclosed error is treated differently from a defended one",
+      "Keep the reply consistent with what is already on the MCA portal, because both sit side by side",
+      "Have it signed by a director or company secretary with authority to bind the company",
+    ],
+    documents: [
+      "The Section 206 notice and the filing it refers to",
+      "Audited financial statements and annual return for the years in question",
+      "Board and general meeting minutes relevant to the transactions queried",
+      "Statutory registers — members, directors, charges, related party contracts",
+      "Bank statements and ledgers for the transactions identified",
+      "Proof of the registered office, where that is in issue",
+    ],
+    statutes: [
+      "Companies Act, 2013 — Sections 206, 207, 210, 212",
+      "Companies (Inspection, Investigation and Inquiry) Rules, 2014",
+    ],
+    faqs: [
+      {
+        question: "How long do I have to reply to a Section 206 notice?",
+        answer:
+          "The period stated in the notice, which the Act requires to be reasonable and which is commonly between fifteen and thirty days. If the documents genuinely cannot be assembled in that time, ask for an extension in writing before the period runs out, stating what has been collected and what remains.",
+      },
+      {
+        question: "Is a Section 206 notice serious?",
+        answer:
+          "By itself it is a request for information, not an allegation, and most are closed on a complete reply. It matters because of what sits behind it: an unsatisfactory or absent reply opens an inquiry under Section 206(4), and from there inspection under Section 207 and investigation under Section 210. The notice is best treated as the cheapest point at which the matter can be ended.",
+      },
+      {
+        question: "Can the Registrar inspect our books?",
+        answer:
+          "Not under Section 206(1), which is only a requisition for information. The power to require production of books and papers, and to examine officers on oath, arises once an inquiry is ordered under Section 206(4) or an inspection is carried out under Section 207. An officer who seeks books at the first stage should be asked which provision is being invoked.",
+      },
+    ],
+    order: 21,
+  },
+
+  // ------------------------------------- Trade licence and registration (3)
+  {
+    slug: "trade-licence-show-cause-notice",
+    parentSlug: "trade-licence-business-registration",
+    title: "Trade Licence Show Cause Notice",
+    seoTitle: "Trade Licence Show Cause Notice Reply",
+    h1: "Reply to a Trade Licence Show Cause Notice",
+    shortTitle: "Trade licence",
+    metaDescription:
+      "A municipal show cause notice can suspend your trade licence and seal the premises. Reply window, the grounds, and how we respond. Call +91-9899686318.",
+    keywords: [
+      "trade licence show cause notice reply",
+      "trade licence cancellation notice",
+      "MCD trade licence notice",
+      "municipal sealing notice reply",
+      "health trade licence suspension",
+    ],
+    provision: "Municipal show cause · suspension or cancellation of licence",
+    whatItIs:
+      "A notice from the municipal corporation asking why the trade licence should not be suspended or cancelled, and frequently why the premises should not be sealed. It names the condition said to be breached and fixes a date by which cause must be shown. Unlike a tax notice, the sanction here stops the business trading at all.",
+    issuedWhen:
+      "On a complaint or inspection finding a breach of licence conditions — trading beyond the licensed activity or hours, an expired licence, unauthorised construction or change of land use at the premises, failure to meet fire or sanitary requirements, nuisance complaints from neighbours, or unpaid licence fees and property tax. For food and health trades the inspection is often joint with the food safety authority.",
+    deadline:
+      "The period stated in the notice, commonly between seven and fifteen days, and in sealing matters sometimes as little as three. Municipal statutes and bye-laws differ between corporations, so the notice itself governs; where it fixes a date for personal hearing, attendance on that date matters as much as the written reply.",
+    ifIgnored:
+      "The licence may be suspended or cancelled and the premises sealed, which ends trading immediately. De-sealing requires an application and, commonly, an order from the corporation or a court — weeks during which the business is closed, staff are idle and rent continues. Recovery of arrears and prosecution under the municipal Act may follow separately.",
+    howToReply: [
+      "Read the notice for the exact condition alleged to be breached and the provision cited",
+      "Check whether the licence is current and whether any renewal application is pending on record",
+      "Where the breach is curable, cure it before replying and annex the proof",
+      "Where the premises are said to be unauthorised, separate the licence question from the building question — they are decided under different provisions",
+      "Attend the personal hearing, with the licence holder present rather than a representative alone",
+      "Where sealing is threatened, consider interim relief before the date and not after",
+    ],
+    documents: [
+      "The show cause notice and any earlier inspection report",
+      "The trade licence and all renewal receipts",
+      "Proof of ownership or the registered lease for the premises",
+      "Property tax receipts and licence fee challans",
+      "Fire safety certificate and any no objection certificates",
+      "Photographs of the premises as they currently stand",
+      "GST registration and the shops and establishments certificate",
+    ],
+    statutes: [
+      "Delhi Municipal Corporation Act, 1957 — licensing and sealing provisions",
+      "The municipal Act and licensing bye-laws of the corporation concerned",
+      "Food Safety and Standards Act, 2006 — where a food trade is involved",
+    ],
+    faqs: [
+      {
+        question: "How long do I have to reply to a trade licence show cause notice?",
+        answer:
+          "The notice fixes the period, and it is usually between seven and fifteen days. These periods are shorter than tax notices and are often missed for that reason. Where a hearing date is also given, note that the hearing date is not an extension of the reply period.",
+      },
+      {
+        question: "Can the corporation seal my premises without a hearing?",
+        answer:
+          "Sealing requires the statutory procedure to be followed, which ordinarily includes notice and an opportunity to be heard. In practice sealing drives are carried out on short notice and on the strength of an inspection report, and the remedy for a breach of procedure is an application or a writ after the fact. Replying within the stated period and attending the hearing is a far better protection than relying on the procedural objection later.",
+      },
+      {
+        question: "The licence expired and I applied for renewal. Does the notice still stand?",
+        answer:
+          "A pending renewal application does not by itself answer a notice alleging that trading continued without a current licence, but it materially changes the reply, particularly where the delay in deciding the application lies with the corporation. File the acknowledgement of the renewal application with the reply and address the gap period expressly.",
+      },
+      {
+        question: "Are the rules the same in every city?",
+        answer:
+          "No. Trade licensing sits with each municipal corporation under its own Act and bye-laws, so the licensable activities, the fee, the renewal cycle and the notice periods differ between Delhi, Gurugram, Noida, Jaipur and Prayagraj. The provision cited on your notice is what governs, and it is the first thing to read.",
+      },
+    ],
+    order: 22,
+  },
+  {
+    slug: "fssai-improvement-notice",
+    parentSlug: "trade-licence-business-registration",
+    title: "FSSAI Improvement Notice",
+    seoTitle: "FSSAI Improvement Notice Reply",
+    h1: "Reply to an FSSAI Improvement Notice",
+    shortTitle: "FSSAI notice",
+    metaDescription:
+      "An improvement notice under Section 32 gives a fixed period to remedy the breach or the food licence is suspended. What to do, and the appeal. Call +91-9899686318.",
+    keywords: [
+      "FSSAI improvement notice reply",
+      "Section 32 Food Safety Act notice",
+      "food licence suspension notice",
+      "FSSAI designated officer notice",
+      "appeal Commissioner of Food Safety",
+    ],
+    provision: "Improvement notice · Section 32, Food Safety and Standards Act, 2006",
+    whatItIs:
+      "An improvement notice is issued by the Designated Officer where a food business is not complying with the regulations. It states the grounds, specifies the matters to be remedied and fixes a period in which to do it. It is corrective rather than punitive — but a failure to comply within the period is itself the ground on which the licence is suspended.",
+    issuedWhen:
+      "After an inspection or a sample report shows non-compliance — hygiene and sanitary conditions below the Schedule 4 requirement, an unlicensed or expired registration, labelling and display breaches, unsafe storage temperatures, absent medical fitness certificates for food handlers, or water testing not carried out. A sample found substandard or misbranded is commonly dealt with by improvement notice first.",
+    deadline:
+      "The period stated in the notice, which Section 32 requires to be not less than fourteen days from service. An appeal against the notice lies to the Commissioner of Food Safety within fifteen days, and against that decision to the Food Safety Appellate Tribunal within thirty days.",
+    ifIgnored:
+      "The Designated Officer may suspend the licence under Section 32(3), and on a continuing failure cancel it, which stops the business trading. Non-compliance with an improvement notice is separately punishable with penalty under Section 55 read with Section 32. Where the food was unsafe, prosecution under the offence provisions runs independently of the notice.",
+    howToReply: [
+      "Separate the two questions — what must be remedied, and by when",
+      "Remedy first and reply with evidence, because compliance within the period ends the notice",
+      "Photograph the premises before and after the corrective work and date the images",
+      "Where the ground is a sample report, consider the referral to the referral laboratory within the statutory window",
+      "Where the ground is factually wrong, appeal to the Commissioner within fifteen days rather than only writing to the Designated Officer",
+      "Record the corrective action in the food safety management plan, which is what the re-inspection will ask for",
+    ],
+    documents: [
+      "The improvement notice and the inspection report or sample analysis",
+      "FSSAI licence or registration certificate",
+      "Food safety management system plan and records",
+      "Medical fitness certificates for all food handlers",
+      "Water testing reports and pest control records",
+      "Purchase invoices establishing the source of the food",
+      "Photographs evidencing the corrective action taken",
+    ],
+    statutes: [
+      "Food Safety and Standards Act, 2006 — Sections 32, 51, 55, 59",
+      "Food Safety and Standards (Licensing and Registration of Food Businesses) Regulations, 2011 — Schedule 4",
+    ],
+    faqs: [
+      {
+        question: "How long do I have to comply with an FSSAI improvement notice?",
+        answer:
+          "The notice specifies the period and Section 32 requires it to be at least fourteen days from service. Compliance within that period is the point of the notice; if the work genuinely needs longer, say so in writing before the period expires and state what has been done so far.",
+      },
+      {
+        question: "Can I appeal against an improvement notice?",
+        answer:
+          "Yes. Section 32 provides an appeal to the Commissioner of Food Safety within fifteen days of the notice, and a further appeal to the Food Safety Appellate Tribunal within thirty days of that decision. An appeal is worth filing where the grounds are factually wrong or the period allowed is unworkable, but it is not a substitute for remedying what can be remedied.",
+      },
+      {
+        question: "Will my licence be suspended?",
+        answer:
+          "Not by the notice itself. Suspension under Section 32(3) follows a failure to comply within the stated period, and cancellation follows a continuing failure after that. This is why the date on the notice matters more than the allegations in it.",
+      },
+      {
+        question: "The sample report says my product is substandard. What now?",
+        answer:
+          "A substandard finding is distinct from unsafe food and is ordinarily dealt with by penalty under Section 51 rather than prosecution. If you dispute the analysis, the Act allows the sample to be sent to the referral laboratory, and that right is exercised within a short statutory window from receipt of the report. Missing the window leaves the first report as the only evidence on record.",
+      },
+    ],
+    order: 23,
+  },
+  {
+    slug: "pollution-board-closure-notice",
+    parentSlug: "trade-licence-business-registration",
+    title: "Pollution Board Closure Notice",
+    seoTitle: "Pollution Board Closure Notice Reply",
+    h1: "Reply to a Pollution Board Closure Notice",
+    shortTitle: "Closure notice",
+    metaDescription:
+      "A direction under Section 31A can close the unit and disconnect power and water. Reply window, the thirty-day appeal, and what we file. Call +91-9899686318.",
+    keywords: [
+      "pollution board closure notice reply",
+      "Section 31A Air Act direction",
+      "consent to operate revoked",
+      "DPCC show cause notice reply",
+      "appeal against closure direction",
+    ],
+    provision: "Directions under Section 31A, Air Act, 1981 · Section 33A, Water Act, 1974",
+    whatItIs:
+      "A direction from the State Pollution Control Board requiring a unit to stop operating, and commonly directing the electricity and water utilities to disconnect supply. It is usually preceded by a show cause notice, and it is the Board's most immediate power — it takes effect without going to court.",
+    issuedWhen:
+      "On operating without a valid consent to establish or consent to operate, on exceeding the consented effluent or emission limits, on a non-functioning or bypassed treatment plant, on failure to comply with earlier directions or conditions, on unauthorised handling of hazardous waste, or following a public complaint and a confirming inspection. An expired consent that has not been renewed is a frequent and avoidable trigger.",
+    deadline:
+      "The show cause notice states its own period, commonly between seven and fifteen days. An appeal against a direction lies to the Appellate Authority within thirty days under Section 31 of the Air Act and Section 28 of the Water Act, and proceedings may also be taken before the National Green Tribunal within the period that Act allows.",
+    ifIgnored:
+      "The unit is closed and power and water are disconnected, which halts production immediately and is slow to reverse — restoration requires compliance to be demonstrated, a fresh inspection and a revocation order. Failure to comply with a direction is itself an offence carrying imprisonment under the Air and Water Acts, and the Board may also forfeit the bank guarantee furnished with the consent.",
+    howToReply: [
+      "Establish first whether a valid consent subsists and whether any renewal is pending on the Board's portal",
+      "Address the specific parameter or condition alleged to be breached, with your own monitoring data",
+      "Where the breach is real, complete the corrective work before replying and annex commissioning evidence",
+      "Where the sampling is disputed, raise the method and chain of custody at the show cause stage rather than on appeal",
+      "Seek a personal hearing and produce the treatment plant records at it",
+      "Where a closure direction has already issued, assess the appeal within the thirty days alongside any application for interim stay",
+    ],
+    documents: [
+      "The show cause notice or closure direction and the inspection report",
+      "Consent to establish and consent to operate, with renewal applications",
+      "Effluent and emission monitoring reports for the period",
+      "Treatment plant design, commissioning and maintenance records",
+      "Hazardous waste authorisation and manifests",
+      "Electricity and water connection papers",
+      "Photographs and logs evidencing corrective work",
+    ],
+    statutes: [
+      "Air (Prevention and Control of Pollution) Act, 1981 — Sections 21, 31, 31A, 37",
+      "Water (Prevention and Control of Pollution) Act, 1974 — Sections 25, 28, 33A, 44",
+      "Environment (Protection) Act, 1986 — Section 5",
+    ],
+    faqs: [
+      {
+        question: "How long do I have to reply to a pollution board show cause notice?",
+        answer:
+          "The notice states the period, usually between seven and fifteen days. These are short, and a closure direction can issue immediately on expiry, so the reply is prepared against the date rather than at leisure.",
+      },
+      {
+        question: "Can the Board cut my electricity?",
+        answer:
+          "Yes. Section 31A of the Air Act and Section 33A of the Water Act expressly allow a direction for stoppage or regulation of electricity, water or any other service, and the Board issues it to the utility directly. This is what makes a closure direction effective without any court order, and it is why the show cause stage is the stage that matters.",
+      },
+      {
+        question: "Is there an appeal against a closure direction?",
+        answer:
+          "An appeal lies to the Appellate Authority constituted under the relevant Act within thirty days, and matters may also be taken to the National Green Tribunal. An appeal does not by itself stay the direction, so an application for interim relief is ordinarily filed with it.",
+      },
+      {
+        question: "My consent to operate expired. Is that the whole problem?",
+        answer:
+          "Often it is. Operating without a subsisting consent is a standalone breach regardless of whether anything is actually being discharged beyond limits, and it is the ground on which a large share of closure directions rest. Where a renewal application was filed in time and is undecided, that fact belongs at the front of the reply.",
+      },
+    ],
+    order: 24,
+  },
 ];
 
 export const getNoticeTypes = (): NoticeType[] =>
