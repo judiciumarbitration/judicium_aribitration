@@ -42,11 +42,33 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   // The layout appends " | Judicium Arbitration" — including it here
   // rendered it twice on all nine city hubs. See W4-10.
   const title = `Arbitration Lawyers in ${office.city}`;
-  // W1-08: was 216-220 chars. Lead with the demand term and the city, keep
-  // the address only if it fits.
+
+  /**
+   * W7-02: the description now names the breadth and the forum.
+   *
+   * Search Console for the three months to 31 December 2026 shows these city
+   * hubs ranking on page one for queries this page was not describing —
+   * "corporate law firms in lucknow" at 8.1, "corporate law firms in gurgaon"
+   * at 8.0, "litigation law firm in delhi" at 12.5, "rera advocate in jaipur"
+   * at 11.2 — and taking no clicks from any of them.
+   *
+   * The reason is a mismatch rather than weak copy. Someone searching for a
+   * corporate firm saw a snippet about arbitration under the Arbitration and
+   * Conciliation Act, 1996, decided the page was not what they asked for, and
+   * moved on. The page itself covers all of these areas; only its description
+   * said otherwise.
+   *
+   * The title is left alone — at 39 usable characters before the brand suffix
+   * there is no room for breadth, and the arbitration term is what the page
+   * already ranks on. The description is where the snippet is read, so that
+   * is where the breadth goes, together with the court the reader will
+   * actually be appearing before. A named forum is concrete and checkable;
+   * "20+ years" and a statute citation earn nothing in a snippet.
+   */
+  const primaryCourt = office.nearbyCourts[0];
   const description = composeDescription([
-    `Arbitration & ADR lawyers in ${office.city}, ${office.region}.`,
-    "20+ years in commercial dispute resolution under the Arbitration and Conciliation Act, 1996.",
+    `Arbitration, commercial, corporate and employment disputes from our ${office.city} office.`,
+    primaryCourt ? `We appear before the ${primaryCourt}.` : "",
     "Call +91-9899686318.",
   ]);
 

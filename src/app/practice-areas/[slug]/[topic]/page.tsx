@@ -1,7 +1,6 @@
-import { practiceRef } from "@/lib/schemaGraph";
+import { practiceRef, pageProvenance } from "@/lib/schemaGraph";
 import { Metadata } from "next";
 import { legislationIn, legislationCitations } from "@/data/legislation";
-import { pageProvenance } from "@/lib/schemaGraph";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Section from "@/components/Section";

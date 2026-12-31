@@ -1,11 +1,10 @@
 import { legislationIn, legislationCitations } from "@/data/legislation";
 import { Metadata } from "next";
 import { pageProvenance, placeRef } from "@/lib/schemaGraph";
-import { buildAllCitySchemas } from "@/data/localBusinessSchemas";
+import { buildAllCitySchemas, cityOffices } from "@/data/localBusinessSchemas";
 import Link from "next/link";
 import Section from "@/components/Section";
 import { LawIcons } from "@/components/Icons";
-import { cityOffices } from "@/data/localBusinessSchemas";
 
 const BASE_URL = "https://www.judiciumarbitration.com";
 

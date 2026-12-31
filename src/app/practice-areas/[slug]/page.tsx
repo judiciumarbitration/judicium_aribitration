@@ -1,6 +1,6 @@
 import { Metadata } from "next";
 import { legislationIn, legislationCitations } from "@/data/legislation";
-import { cityOffices } from "@/data/localBusinessSchemas";
+import { cityOffices, getCityBySlug } from "@/data/localBusinessSchemas";
 import { placeRef, pageProvenance } from "@/lib/schemaGraph";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -16,7 +16,6 @@ import {
   InsightCategory,
 } from "@/data/insights";
 import { getCitiesForPractice } from "@/data/cityPracticeContent";
-import { getCityBySlug } from "@/data/localBusinessSchemas";
 import Section from "@/components/Section";
 import Button from "@/components/Button";
 import Breadcrumbs from "@/components/Breadcrumbs";

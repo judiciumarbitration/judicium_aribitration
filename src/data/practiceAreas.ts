@@ -41,7 +41,7 @@ export const practiceAreasData: PracticeArea[] = [
     seoShortTitle: "Arbitration & ADR",
     shortTitle: "Arbitration & ADR",
     description: "Expert arbitration and ADR services in India, specializing in domestic and international commercial disputes under the Arbitration and Conciliation Act, 1996.",
-    metaDescription: "Leading arbitration & ADR services in Delhi, NCR & Chandigarh. Expert resolution of commercial disputes under Indian arbitration laws with 20+ years experience.",
+    metaDescription: "DIAC and ad-hoc references, Section 9 asset freezes, Section 11 appointments and Section 34 challenges, before the Delhi High Court. Call +91-9899686318.",
     keywords: [
       // Tier 1 — head terms
       "arbitration India",
@@ -130,7 +130,7 @@ export const practiceAreasData: PracticeArea[] = [
     seoShortTitle: "Banking & Finance",
     shortTitle: "Banking & Finance",
     description: "Comprehensive banking and finance legal services covering regulatory compliance, NPA resolution, loan recovery, and financial transactions under RBI guidelines.",
-    metaDescription: "Expert banking & finance lawyers in Delhi NCR. Specializing in NPA resolution, SARFAESI, DRT proceedings, loan restructuring & RBI compliance.",
+    metaDescription: "SARFAESI Section 13 possession and Section 17 securitisation applications before the DRT, for lenders and borrowers. Call +91-9899686318.",
     keywords: [
       // Tier 1
       "banking lawyers India",
@@ -221,7 +221,7 @@ export const practiceAreasData: PracticeArea[] = [
     seoShortTitle: "SEBI & Capital Markets",
     shortTitle: "Capital Markets",
     description: "Capital markets advisory covering securities laws, SEBI regulations, IPOs, private placements, and corporate governance compliance.",
-    metaDescription: "Capital markets lawyers in Delhi NCR. Expert advice on SEBI regulations, IPOs, securities compliance, takeovers & corporate governance.",
+    metaDescription: "SEBI listing and disclosure obligations, takeover code compliance, and securities enforcement proceedings. Delhi NCR. Call +91-9899686318.",
     keywords: [
       // Tier 1
       "capital markets India",
@@ -390,7 +390,7 @@ export const practiceAreasData: PracticeArea[] = [
     seoShortTitle: "M&A",
     shortTitle: "M&A",
     description: "End-to-end M&A advisory including deal structuring, due diligence, regulatory approvals, and transaction documentation.",
-    metaDescription: "M&A lawyers in Delhi NCR. Expert advisory on mergers, acquisitions, deal structuring, due diligence & regulatory approvals in India.",
+    metaDescription: "Deal structuring, due diligence, share purchase and shareholders' agreements, and the approvals a transaction needs. Call +91-9899686318.",
     keywords: [
       // Tier 1
       "M&A lawyers India",
@@ -992,7 +992,7 @@ export const practiceAreasData: PracticeArea[] = [
     seoShortTitle: "Litigation",
     shortTitle: "Litigation",
     description: "Comprehensive litigation services across civil, commercial, constitutional, and regulatory matters before all courts and tribunals in India.",
-    metaDescription: "Litigation lawyers in Delhi NCR. Expert representation in Supreme Court, High Courts & tribunals. Commercial, civil & constitutional litigation.",
+    metaDescription: "Commercial suits under the Commercial Courts Act, Order 39 injunctions, and writs before the Delhi High Court. Call +91-9899686318.",
     keywords: [
       // Tier 1
       "litigation lawyers Delhi",

@@ -1,9 +1,7 @@
 import { legislationIn, legislationCitations } from "@/data/legislation";
-import { cityOffices } from "@/data/localBusinessSchemas";
-import { placeRef } from "@/lib/schemaGraph";
+import { cityOffices, buildAllCitySchemas } from "@/data/localBusinessSchemas";
+import { placeRef, pageProvenance } from "@/lib/schemaGraph";
 import { Metadata } from "next";
-import { pageProvenance } from "@/lib/schemaGraph";
-import { buildAllCitySchemas } from "@/data/localBusinessSchemas";
 import Link from "next/link";
 import Section from "@/components/Section";
 import Button from "@/components/Button";

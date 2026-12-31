@@ -42,7 +42,11 @@ export const cityOffices: CityOffice[] = [
     region: "Delhi",
     regionCode: "IN-DL",
     postalCode: "110001",
-    streetAddress: "Connaught Place, New Delhi",
+    // Supplied by the firm, 31 December 2026 — the Week 5 and Week 6 reports
+    // both recorded that this was outstanding. Street only: every consumer of
+    // this field appends `city` and `postalCode`, so including "New Delhi"
+    // here rendered "Connaught Place, New Delhi, New Delhi 110001".
+    streetAddress: "LGF 80, World Trade Center, Barakhamba Avenue, Connaught Place",
     latitude: 28.6328,
     longitude: 77.2197,
     telephone: "+91-9899686318",
@@ -56,7 +60,7 @@ export const cityOffices: CityOffice[] = [
       "National Company Law Tribunal (NCLT) — Delhi Bench",
     ],
     intro:
-      "Judicium Arbitration's New Delhi headquarters sits at Connaught Place, minutes from the Supreme Court of India, Delhi High Court, and the Delhi International Arbitration Centre (DIAC). As the firm's flagship office, the Delhi practice handles the highest-stakes commercial arbitration matters in India, including DIAC institutional proceedings, Section 9 and Section 17 interim relief at the Delhi High Court, and enforcement applications.",
+      "Judicium Arbitration's New Delhi headquarters sits at the World Trade Center on Barakhamba Avenue, Connaught Place, minutes from the Supreme Court of India, the Delhi High Court, and the Delhi International Arbitration Centre (DIAC). As the firm's flagship office, the Delhi practice handles the highest-stakes commercial arbitration matters in India, including DIAC institutional proceedings, Section 9 and Section 17 interim relief at the Delhi High Court, and enforcement applications.",
     localOverview:
       "Delhi is the centre of gravity for Indian commercial arbitration, with the Delhi High Court running a dedicated Arbitration Court on its Original Side and the Delhi International Arbitration Centre (DIAC) administering institutional references. The capital concentrates disputes from infrastructure and construction (NHAI, DMRC and PSU contracts), telecom, power, banking and large corporate joint ventures. The Delhi High Court hears Section 9 interim-relief petitions, Section 11 arbitrator-appointment applications, Section 34 set-aside challenges and Section 37 appeals, while the Supreme Court sits at Tilak Marg for SLPs and constitutional questions on arbitration. From Connaught Place, Judicium Arbitration drafts arbitration clauses, runs institutional and ad-hoc references, secures urgent interim protection, and enforces both domestic awards and foreign awards under Part II of the Arbitration and Conciliation Act, 1996.",
     localExpertise: [
@@ -71,7 +75,7 @@ export const cityOffices: CityOffice[] = [
       {
         question: "Where is Judicium Arbitration's Delhi office located?",
         answer:
-          "Judicium Arbitration's Delhi headquarters is at Connaught Place, New Delhi 110001 — within easy reach of the Supreme Court of India, Delhi High Court, and the Delhi International Arbitration Centre (DIAC). Office hours are Monday–Friday, 9:00 AM – 6:00 PM. Call us to schedule a consultation.",
+          "Judicium Arbitration's Delhi headquarters is at LGF 80, World Trade Center, Barakhamba Avenue, Connaught Place, New Delhi 110001 — within easy reach of the Supreme Court of India, the Delhi High Court, and the Delhi International Arbitration Centre (DIAC). Office hours are Monday to Friday, 9:00 AM to 6:00 PM. Call us to schedule a consultation.",
       },
       {
         question: "Which courts does the Delhi office regularly appear before?",

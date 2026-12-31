@@ -5,6 +5,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import Section from "@/components/Section";
 import Button from "@/components/Button";
+import { nextStepsFor } from "@/data/glossaryRoutes";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { practiceSupport } from "@/data/practiceSupport";
 import { getPracticeAreaBySlug } from "@/data/practiceAreas";
@@ -207,6 +208,21 @@ export default async function GlossaryTermPage({ params }: PageProps) {
     )
     .slice(0, 3);
 
+  /**
+   * W7-01: routes de-duplicated against `relatedSupport`.
+   *
+   * The statute-derived "Where this comes up" section below already links to
+   * matching practice-support pages, and it fires on 33 of the 42 terms. The
+   * first version of this block repeated those links under an identical "In
+   * practice" eyebrow, which is duplication rather than a next step. Anything
+   * already shown there is dropped here.
+   */
+  const supportHrefs = new Set(
+    relatedSupport.map((sp) => `/practice-areas/${sp.parentSlug}/${sp.slug}`)
+  );
+  const nextSteps = nextStepsFor(term.category);
+  const nextRoutes = nextSteps.routes.filter((r) => !supportHrefs.has(r.href));
+
   return (
     <main className="min-h-screen pt-20 sm:pt-22 md:pt-24 bg-bg-dark">
       {schemas.map((schema, idx) => (
@@ -379,6 +395,52 @@ export default async function GlossaryTermPage({ params }: PageProps) {
         </Section>
       )}
 
+      {/* W7-01: where this term leads in practice.
+
+          The glossary draws the largest share of the site's impressions and
+          converted almost none of it, because every entry ended on the same
+          generic invitation to book a consultation. Someone who has just
+          looked up "cirp full form" is not ready for that — they wanted the
+          definition. These are the pieces of work the term actually implies,
+          named specifically, so there is a step between reading and
+          instructing. */}
+      {nextRoutes.length > 0 && (
+      <Section>
+        <div className="max-w-4xl mx-auto">
+          <div className="mb-7">
+            <span className="block text-[11px] font-semibold uppercase tracking-[0.2em] text-gold-secondary/70 mb-2">
+              Next step
+            </span>
+            <h2 className="font-display text-2xl sm:text-3xl font-semibold text-gold-primary tracking-tight">
+              If this applies to you
+            </h2>
+            <div className="mt-4 h-px w-24 bg-linear-to-r from-gold-primary to-transparent" />
+          </div>
+
+          <p className="text-base text-foreground/75 leading-relaxed mb-7 max-w-3xl">
+            {nextSteps.intro}
+          </p>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            {nextRoutes.map((r) => (
+              <Link
+                key={r.href}
+                href={r.href}
+                className="group rounded-xl border border-gold-primary/20 bg-bg-alt-dark px-5 py-4 hover:border-gold-primary/50 transition-colors"
+              >
+                <span className="block text-sm font-semibold text-white group-hover:text-gold-primary transition-colors mb-1">
+                  {r.label}
+                </span>
+                <span className="block text-xs text-foreground/60 leading-relaxed">
+                  {r.blurb}
+                </span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </Section>
+      )}
+
       {/* CTA */}
       <Section variant="gold">
         <div className="relative z-10 max-w-4xl mx-auto text-center">
@@ -387,8 +449,9 @@ export default async function GlossaryTermPage({ params }: PageProps) {
               Facing a {term.category.toLowerCase()} matter?
             </h2>
             <p className="text-base sm:text-lg text-white/70 mb-6">
-              Speak with senior counsel about how {term.term} applies to your
-              dispute. Initial consultations are complimentary.
+              If a notice or an order has already arrived, send a photograph of
+              the first page. We will confirm what it is and how long you have
+              before you decide anything.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button variant="primary" size="lg" href="/contact">
