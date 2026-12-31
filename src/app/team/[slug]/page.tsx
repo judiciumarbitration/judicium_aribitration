@@ -87,6 +87,35 @@ export async function generateMetadata({
   };
 }
 
+/**
+ * The three questions an answer engine resolves about an advocate.
+ *
+ * W6-03: previously inlined into the FAQPage schema and rendered nowhere, so
+ * all 8 profiles published 24 answers that existed only in JSON-LD. Google's
+ * structured data policy requires markup to describe content visible on the
+ * page; this is now the single source for both.
+ */
+function memberFaqs(member: TeamMember): { question: string; answer: string }[] {
+  return [
+    {
+      question: `Who is ${member.name}?`,
+      answer: `${member.name} is a ${member.title} at Judicium Arbitration. ${member.headline} ${member.bio}`,
+    },
+    {
+      question: `What does ${member.name} specialise in?`,
+      answer: `${member.name} practises in ${member.specializations
+        .slice(0, 6)
+        .join(", ")}, with ${member.yearsExperience}+ years of experience across ${
+        member.jurisdiction
+      }.`,
+    },
+    {
+      question: `Which courts does ${member.name} appear before?`,
+      answer: `${member.name} appears before ${member.courtsAndTribunals.join(", ")}.`,
+    },
+  ];
+}
+
 function buildSchemas(member: TeamMember) {
   const pageUrl = `${BASE_URL}/team/${member.slug}`;
 
@@ -169,44 +198,20 @@ function buildSchemas(member: TeamMember) {
   };
 
   // The "who is X / what do they do" question an answer engine resolves.
+  //
+  // W6-03: these three pairs were schema-only on all 8 advocate pages — 24
+  // answers no reader could see. `memberFaqs` is now exported so the page
+  // renders the same array the schema is built from.
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "@id": `${pageUrl}#faq`,
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: `Who is ${member.name}?`,
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: `${member.name} is a ${member.title} at Judicium Arbitration. ${member.headline} ${member.bio}`,
-        },
-      },
-      {
-        "@type": "Question",
-        name: `What does ${member.name} specialise in?`,
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: `${member.name} practises in ${member.specializations
-            .slice(0, 6)
-            .join(", ")}, with ${
-            member.yearsExperience
-          }+ years of experience across ${member.jurisdiction}.`,
-        },
-      },
-      {
-        "@type": "Question",
-        name: `Which courts does ${member.name} appear before?`,
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: `${member.name} appears before ${member.courtsAndTribunals.join(
-            ", "
-          )}.`,
-        },
-      },
-    ],
+    mainEntity: memberFaqs(member).map((f) => ({
+      "@type": "Question",
+      name: f.question,
+      acceptedAnswer: { "@type": "Answer", text: f.answer },
+    })),
   };
-
   return [personSchema, breadcrumbSchema, profilePageSchema, faqSchema];
 }
 
@@ -601,6 +606,31 @@ export default async function AdvocateProfilePage({ params }: PageProps) {
                 ))}
               </div>
             </div>
+          </div>
+        </div>
+      </Section>
+
+      {/* ---------------------------------------------------------------- */}
+      {/* Questions                                                         */}
+      {/* ---------------------------------------------------------------- */}
+      {/* W6-03: memberFaqs() rendered, so the FAQPage schema on this page
+          describes content a reader can actually see. */}
+      <Section>
+        <div className="max-w-3xl mx-auto">
+          <ProfileHeading eyebrow="Questions">
+            About {member.name}
+          </ProfileHeading>
+          <div className="divide-y divide-gold-primary/15 border-t border-gold-primary/15">
+            {memberFaqs(member).map((f) => (
+              <div key={f.question} className="py-6">
+                <h3 className="font-display text-lg sm:text-xl font-semibold text-white mb-3 leading-snug">
+                  {f.question}
+                </h3>
+                <p className="text-sm sm:text-base text-foreground/75 leading-relaxed">
+                  {f.answer}
+                </p>
+              </div>
+            ))}
           </div>
         </div>
       </Section>

@@ -45,6 +45,42 @@ export const metadata: Metadata = {
   },
 };
 
+/**
+ * W6-03: the calculator's Q&A, declared once.
+ *
+ * These five answers existed only inside the FAQPage schema and were
+ * rendered nowhere, so the markup described content no reader could see.
+ * The array now feeds both the schema and the section at the foot of the
+ * page.
+ */
+const CALC_QA: { question: string; answer: string }[] = [
+  {
+    question: "How long do I have to reply to a GST notice?",
+    answer:
+      "It depends on the notice. An ASMT-10 allows thirty days from service under the rules. A REG-17 cancellation notice allows seven working days. A DRC-01 states its own period, usually thirty days. The date on your notice governs in every case.",
+  },
+  {
+    question: "Does the deadline run from the date on the notice or the date I received it?",
+    answer:
+      "From the date of service — when it reached you. Notices are frequently dated days before they are served, and using the printed date will give you less time than you actually have, or more than you think.",
+  },
+  {
+    question: "What happens if I miss the deadline to reply?",
+    answer:
+      "The officer may proceed on the material already on record and pass an order without hearing you. Your remedy then becomes an appeal, which for GST requires a pre-deposit and must itself be filed within three months of the order.",
+  },
+  {
+    question: "Are cheque bounce deadlines different?",
+    answer:
+      "Yes, and they are the strictest. Three periods run in sequence under Section 138 of the Negotiable Instruments Act, 1881: thirty days from the bank's return memo to issue the demand notice, fifteen days for the drawer to pay, then one month to file the complaint. Missing any of them extinguishes the right to prosecute on that dishonour.",
+  },
+  {
+    question: "Is this calculator legal advice?",
+    answer:
+      "No. It sets out the general statutory periods and indicates which are fixed and which are set by the notice itself. The date on your notice governs, and the facts of a particular matter can change the position.",
+  },
+];
+
 export default function DeadlineCalculatorPage() {
   const options = deadlineRules.map((r) => {
     const n = noticeTypes.find((x) => x.slug === r.slug);
@@ -120,48 +156,11 @@ export default function DeadlineCalculatorPage() {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "@id": `${PAGE}#faq`,
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "How long do I have to reply to a GST notice?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "It depends on the notice. An ASMT-10 allows thirty days from service under the rules. A REG-17 cancellation notice allows seven working days. A DRC-01 states its own period, usually thirty days. The date on your notice governs in every case.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Does the deadline run from the date on the notice or the date I received it?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "From the date of service — when it reached you. Notices are frequently dated days before they are served, and using the printed date will give you less time than you actually have, or more than you think.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "What happens if I miss the deadline to reply?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "The officer may proceed on the material already on record and pass an order without hearing you. Your remedy then becomes an appeal, which for GST requires a pre-deposit and must itself be filed within three months of the order.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Are cheque bounce deadlines different?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Yes, and they are the strictest. Three periods run in sequence under Section 138 of the Negotiable Instruments Act, 1881: thirty days from the bank's return memo to issue the demand notice, fifteen days for the drawer to pay, then one month to file the complaint. Missing any of them extinguishes the right to prosecute on that dishonour.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Is this calculator legal advice?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "No. It sets out the general statutory periods and indicates which are fixed and which are set by the notice itself. The date on your notice governs, and the facts of a particular matter can change the position.",
-        },
-      },
-    ],
+    mainEntity: CALC_QA.map((f) => ({
+      "@type": "Question",
+      name: f.question,
+      acceptedAnswer: { "@type": "Answer", text: f.answer },
+    })),
   };
 
   const breadcrumb = {
@@ -281,6 +280,27 @@ export default function DeadlineCalculatorPage() {
               for GST requires a pre-deposit of part of the disputed tax, and
               has its own limitation period running from the order.
             </p>
+          </div>
+        </div>
+      </Section>
+
+      {/* W6-03: CALC_QA rendered, so the FAQPage describes visible content. */}
+      <Section>
+        <div className="max-w-3xl mx-auto">
+          <h2 className="font-display text-2xl sm:text-3xl font-semibold text-gold-primary mb-8">
+            Common questions about reply deadlines
+          </h2>
+          <div className="divide-y divide-gold-primary/15 border-t border-gold-primary/15">
+            {CALC_QA.map((f) => (
+              <div key={f.question} className="py-6">
+                <h3 className="font-display text-lg sm:text-xl font-semibold text-white mb-3 leading-snug">
+                  {f.question}
+                </h3>
+                <p className="text-sm sm:text-base text-foreground/75 leading-relaxed">
+                  {f.answer}
+                </p>
+              </div>
+            ))}
           </div>
         </div>
       </Section>

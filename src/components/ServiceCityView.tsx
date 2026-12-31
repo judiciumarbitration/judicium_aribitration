@@ -68,6 +68,31 @@ export default function ServiceCityView({
   const angle = getServiceCityAngle(office.slug, service.slug) ?? service.intro;
   const forums = authoritiesForService(service.slug, authorities);
   const notices = getNoticesForService(service.slug).slice(0, 6);
+
+  /**
+   * W6-03: the FAQs, declared once and used twice.
+   *
+   * These four Q&A pairs were previously built inline inside the FAQPage
+   * schema and rendered nowhere. 48 pages were therefore publishing 192
+   * question-and-answer pairs in JSON-LD whose text did not appear anywhere
+   * in the visible HTML.
+   *
+   * That is wrong twice over. Google's structured data policy requires markup
+   * to describe content that is visible on the page, so schema-only answers
+   * are a guidelines violation and not merely a wasted opportunity. And an
+   * answer engine reading rendered text — which is increasingly how extraction
+   * works — found nothing here to quote.
+   *
+   * Declaring them here and feeding both the schema and the rendered section
+   * from the same array means the two cannot drift apart again.
+   */
+  const faqs: { question: string; answer: string }[] = [
+    {
+      question: `Which authority handles ${service.shortTitle.toLowerCase()} matters in ${authorities.city}?`,
+      answer: forums.map((f) => `${f.label}: ${f.value}.`).join(" "),
+    },
+    ...service.faqs.slice(0, 3),
+  ];
   const subs = getSubServicesFor(service.slug).slice(0, 6);
   const h1 = `${service.cityLabel} Lawyers in ${authorities.city}`;
 
@@ -109,21 +134,11 @@ export default function ServiceCityView({
       "@context": "https://schema.org",
       "@type": "FAQPage",
       "@id": `${pageUrl}#faq`,
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: `Which authority handles ${service.shortTitle.toLowerCase()} matters in ${authorities.city}?`,
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: forums.map((f) => `${f.label}: ${f.value}.`).join(" "),
-          },
-        },
-        ...service.faqs.slice(0, 3).map((f) => ({
-          "@type": "Question",
-          name: f.question,
-          acceptedAnswer: { "@type": "Answer", text: f.answer },
-        })),
-      ],
+      mainEntity: faqs.map((f) => ({
+        "@type": "Question",
+        name: f.question,
+        acceptedAnswer: { "@type": "Answer", text: f.answer },
+      })),
     },
     {
       "@context": "https://schema.org",
@@ -382,6 +397,34 @@ export default function ServiceCityView({
                   </span>
                 </Link>
               ))}
+          </div>
+        </div>
+      </Section>
+
+      {/* W6-03: the FAQs, now actually on the page.
+
+          Rendered from the same `faqs` array the FAQPage schema above is
+          built from, so the markup describes visible content as Google's
+          policy requires. The question is an <h3> so it reads as a heading
+          to a crawler, and the answer follows immediately underneath with no
+          intervening preamble — which is what an answer engine needs in order
+          to lift it cleanly. */}
+      <Section>
+        <div className="max-w-3xl mx-auto">
+          <Heading eyebrow="Questions">
+            {service.shortTitle} in {authorities.city} — common questions
+          </Heading>
+          <div className="divide-y divide-gold-primary/15 border-t border-gold-primary/15">
+            {faqs.map((f) => (
+              <div key={f.question} className="py-6">
+                <h3 className="font-display text-lg sm:text-xl font-semibold text-white mb-3 leading-snug">
+                  {f.question}
+                </h3>
+                <p className="text-sm sm:text-base text-foreground/75 leading-relaxed">
+                  {f.answer}
+                </p>
+              </div>
+            ))}
           </div>
         </div>
       </Section>

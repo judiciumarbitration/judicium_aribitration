@@ -91,54 +91,48 @@ const locationsBreadcrumb = {
  * that decides it — argues against the firm nearest the person asking. It is
  * the strongest citation surface this hub has.
  */
+const LOCATION_QA: { question: string; answer: string }[] = [
+  {
+    question: "Do I need a lawyer in my own city?",
+    answer: "Usually not. The forum is fixed by the matter rather than by where you live. An arbitration is supervised by the High Court of the seat named in your contract; a cheque bounce complaint lies where the payee's bank branch that returned the cheque is situated; GST and income tax proceedings run electronically. Employment and municipal matters are the genuine exceptions, because they are decided by the authority for the workplace or the premises.",
+  },
+  {
+    question: "Which High Court supervises my arbitration?",
+    answer: "The High Court having jurisdiction over the seat of arbitration named in the agreement. The seat, not the venue of hearings and not the address of either party, determines which court hears a Section 9 application for interim relief, a Section 11 appointment application, and a Section 34 challenge to the award. Where the clause names Delhi as the seat, the Delhi High Court supervises even if both parties are elsewhere.",
+  },
+  {
+    question: "Where is a cheque bounce complaint filed?",
+    answer: "Before the court within whose jurisdiction the branch of the payee's bank that returned the cheque is situated. Section 142(2) of the Negotiable Instruments Act was amended in 2015 to fix this, replacing the earlier position under which a complaint could be filed in several places. It is not decided by where the drawer lives or where the cheque changed hands.",
+  },
+  {
+    question: "How many offices does Judicium Arbitration have?",
+    answer: `${cityOffices.length} — New Delhi, which is the headquarters, together with Gurgaon, Noida, Chandigarh, Jaipur, Panipat, Prayagraj and Lucknow. The firm also acts regularly in a number of cities where it holds no premises, including Ghaziabad, Faridabad, Greater Noida, Sonipat, Meerut, Agra, Kanpur and Varanasi, and those are listed separately rather than presented as offices.`,
+  },
+  {
+    question: "Can a notice reply be handled without meeting in person?",
+    answer: "Yes, and most are. A GST, income tax or ROC reply is filed on the respective portal, so what the matter needs is the notice and the supporting records rather than attendance. Sending a photograph of the notice is normally enough to establish the deadline and what the reply will involve. A personal hearing, where one is fixed, is attended by the office nearest the authority concerned.",
+  },
+];
+
+/**
+ * W6-03: built from LOCATION_QA, which the page also renders.
+ *
+ * The first version of this (W6-02, earlier the same day) emitted the schema
+ * and rendered nothing — the exact defect the audit then found on 48 other
+ * pages. Google's structured data policy requires markup to describe content
+ * visible on the page, so one array now feeds both and they cannot diverge.
+ */
 const locationsFaq = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "@id": `${BASE_URL}/locations#faq`,
   isPartOf: { "@type": "WebSite", "@id": `${BASE_URL}/#website` },
   ...pageProvenance({ layer: "week6" }),
-  mainEntity: [
-    {
-      "@type": "Question",
-      name: "Do I need a lawyer in my own city?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Usually not. The forum is fixed by the matter rather than by where you live. An arbitration is supervised by the High Court of the seat named in your contract; a cheque bounce complaint lies where the payee's bank branch that returned the cheque is situated; GST and income tax proceedings run electronically. Employment and municipal matters are the genuine exceptions, because they are decided by the authority for the workplace or the premises.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Which High Court supervises my arbitration?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "The High Court having jurisdiction over the seat of arbitration named in the agreement. The seat, not the venue of hearings and not the address of either party, determines which court hears a Section 9 application for interim relief, a Section 11 appointment application, and a Section 34 challenge to the award. Where the clause names Delhi as the seat, the Delhi High Court supervises even if both parties are elsewhere.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Where is a cheque bounce complaint filed?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Before the court within whose jurisdiction the branch of the payee's bank that returned the cheque is situated. Section 142(2) of the Negotiable Instruments Act was amended in 2015 to fix this, replacing the earlier position under which a complaint could be filed in several places. It is not decided by where the drawer lives or where the cheque changed hands.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "How many offices does Judicium Arbitration have?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: `${cityOffices.length} — New Delhi, which is the headquarters, together with Gurgaon, Noida, Chandigarh, Jaipur, Panipat, Prayagraj and Lucknow. The firm also acts regularly in a number of cities where it holds no premises, including Ghaziabad, Faridabad, Greater Noida, Sonipat, Meerut, Agra, Kanpur and Varanasi, and those are listed separately rather than presented as offices.`,
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Can a notice reply be handled without meeting in person?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Yes, and most are. A GST, income tax or ROC reply is filed on the respective portal, so what the matter needs is the notice and the supporting records rather than attendance. Sending a photograph of the notice is normally enough to establish the deadline and what the reply will involve. A personal hearing, where one is fixed, is attended by the office nearest the authority concerned.",
-      },
-    },
-  ],
+  mainEntity: LOCATION_QA.map((f) => ({
+    "@type": "Question",
+    name: f.question,
+    acceptedAnswer: { "@type": "Answer", text: f.answer },
+  })),
 };
 
 export default function LocationsPage() {
@@ -435,6 +429,24 @@ export default function LocationsPage() {
             makes no difference to the outcome. Where a matter genuinely needs
             someone in the room, we say which office will attend.
           </p>
+
+          {/* W6-03: LOCATION_QA rendered, so the FAQPage above describes
+              content a reader can actually see. */}
+          <h2 className="text-3xl sm:text-4xl font-bold text-gold-primary mt-14 mb-8 tracking-tight">
+            Common questions
+          </h2>
+          <div className="divide-y divide-gold-primary/15 border-t border-gold-primary/15">
+            {LOCATION_QA.map((f) => (
+              <div key={f.question} className="py-6">
+                <h3 className="text-lg sm:text-xl font-bold text-white mb-3 leading-snug">
+                  {f.question}
+                </h3>
+                <p className="text-sm sm:text-base text-foreground/75 leading-relaxed">
+                  {f.answer}
+                </p>
+              </div>
+            ))}
+          </div>
         </div>
       </Section>
     </main>
