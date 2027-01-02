@@ -436,6 +436,105 @@ export const formatTemplates: FormatTemplate[] = [
     ],
     documentType: "Reply you file",
     provision: "Section 29, CGST Act — filed in Form REG-18",
+    draft: `REPLY TO SHOW CAUSE NOTICE FOR CANCELLATION OF REGISTRATION
+[Filed in Form GST REG-18 on the common portal, within seven working days of
+service of Form GST REG-17]
+
+Reference No. of the notice: [ARN / REFERENCE NUMBER ON THE REG-17]
+Date of the notice: [DATE OF REG-17]
+GSTIN: [GSTIN]
+Legal name: [LEGAL NAME AS PER REGISTRATION]
+Trade name: [TRADE NAME]
+
+To,
+The Proper Officer
+[WARD / CIRCLE / RANGE], [COMMISSIONERATE]
+
+Sir / Madam,
+
+With reference to the show cause notice in Form GST REG-17 bearing the
+reference number stated above, the undersigned submits this reply under
+Rule 22(2) of the Central Goods and Services Tax Rules, 2017 and respectfully
+states as follows.
+
+GROUND ALLEGED IN THE NOTICE
+
+The notice proposes cancellation of the registration on the ground that
+[REPRODUCE THE GROUND EXACTLY AS STATED IN THE REG-17].
+
+REPLY
+
+[RETAIN ONLY THE PARAGRAPHS THAT APPLY AND DELETE THE REST]
+
+1. NON-FILING OF RETURNS. That the returns for the period(s) [PERIOD] have
+   since been filed, as follows:
+
+   GSTR-3B for [PERIOD]   filed on [DATE]   ARN [ARN]
+   GSTR-1  for [PERIOD]   filed on [DATE]   ARN [ARN]
+   [ADD FURTHER ROWS AS REQUIRED]
+
+   The applicable late fee of Rs. [AMOUNT] and interest of Rs. [AMOUNT] have
+   been discharged vide challan(s) [CIN / CHALLAN NUMBER] dated [DATE]. The
+   default stood occasioned by [STATE THE REASON — the illness of the
+   authorised signatory / a change in the accountant / a technical error on
+   the portal for which the ticket reference is [NO]], and has been made good
+   in full.
+
+2. NO BUSINESS AT THE PRINCIPAL PLACE OF BUSINESS. That the taxpayer does
+   carry on business from the registered principal place of business at
+   [ADDRESS]. In support, the following are enclosed: [the registered rent
+   agreement / ownership document] dated [DATE], the electricity bill for
+   [MONTH], photographs of the premises with signage, and [NUMBER] recent
+   inward and outward invoices bearing that address.
+
+   [WHERE THE PREMISES HAVE CHANGED:] That the principal place of business
+   was shifted to [NEW ADDRESS] with effect from [DATE], and an amendment
+   application in Form GST REG-14 was filed on [DATE] vide ARN [ARN]. The
+   inspection, if any, appears to have been carried out at the former address.
+
+3. WRONGFUL AVAILMENT OF INPUT TAX CREDIT. That the input tax credit availed
+   is supported by tax invoices issued by registered suppliers, the goods or
+   services were actually received, the tax has been paid to the suppliers,
+   and the conditions of Section 16(2) of the Central Goods and Services Tax
+   Act, 2017 are satisfied in each case. A reconciliation of the credit
+   availed against GSTR-2B for the period is enclosed, together with the
+   invoices, e-way bills and proof of payment for the transactions questioned.
+
+4. REGISTRATION OBTAINED BY FRAUD OR MISSTATEMENT. That the allegation is
+   denied. The particulars furnished at the time of registration were true
+   and were supported by the documents then uploaded, namely [LIST]. No fact
+   was suppressed and no document was fabricated.
+
+5. That the taxpayer is a compliant registered person with a filing history
+   of [NUMBER] years, has discharged tax of Rs. [AMOUNT] in the current
+   financial year, and employs [NUMBER] persons. Cancellation of the
+   registration would bring the business to a halt, deny the taxpayer's
+   customers the credit lawfully due to them, and serve no revenue interest
+   now that the default has been cured.
+
+PRAYER
+
+It is accordingly prayed that the show cause notice in Form GST REG-17 dated
+[DATE] be dropped and the registration be allowed to continue. The undersigned
+requests an opportunity of personal hearing before any adverse order is passed,
+and undertakes to furnish any further document or information required.
+
+Place: [PLACE]
+Date: [DATE]
+
+                                        [SIGNATURE]
+                                        [NAME OF THE AUTHORISED SIGNATORY]
+                                        [DESIGNATION]
+                                        For [LEGAL NAME]
+                                        GSTIN [GSTIN]
+
+ENCLOSURES
+1. Copy of Form GST REG-17 dated [DATE]
+2. Return filing acknowledgements and challans
+3. Proof of the principal place of business
+4. Reconciliation of input tax credit with GSTR-2B, where in issue
+5. [Any other document relied upon]
+`,
     whatItIs:
       "A reply to Form REG-17 is filed in Form REG-18. The window is short — seven working days — and the reply must answer the specific ground stated rather than make a general case for the business.",
     whoSends: "The registered person whose registration is proposed for cancellation",
@@ -980,6 +1079,89 @@ LETTERS, WHERE RELIED UPON]
     ],
     documentType: "Notice you send",
     provision: "Payment of Wages Act, 1936; Payment of Gratuity Act, 1972",
+    draft: `[ON THE LETTERHEAD OF THE ADVOCATE, OR OF THE EMPLOYEE]
+
+By Registered Post A.D. and by Email
+
+Date: [DATE OF THIS NOTICE]
+
+To,
+[NAME OF THE EMPLOYER COMPANY]
+[REGISTERED OFFICE ADDRESS]
+Kind attention: [NAME AND DESIGNATION — the authorised signatory or HR head]
+
+Subject: Notice demanding payment of unpaid salary, gratuity and other
+terminal dues amounting to Rs. [TOTAL IN FIGURES] (Rupees [TOTAL IN WORDS]
+only)
+
+Sir / Madam,
+
+Under instructions from and on behalf of my client, [FULL NAME AND ADDRESS OF
+THE EMPLOYEE], I serve upon you the following notice:
+
+1. That my client was employed with you as [DESIGNATION], employee code
+   [CODE], from [DATE OF JOINING] until [DATE OF CESSATION], on a last drawn
+   monthly salary of Rs. [LAST DRAWN SALARY] (basic Rs. [BASIC] plus dearness
+   allowance Rs. [DA]).
+
+2. That my client's employment came to an end by [resignation tendered on
+   [DATE] and accepted / termination communicated by your letter dated [DATE]
+   / superannuation on [DATE]], and my client [served the notice period
+   expiring on [DATE] / was relieved on [DATE]].
+
+3. That the following amounts remain due and payable to my client:
+
+   Unpaid salary for [MONTH(S)]                        Rs. [AMOUNT]
+   Salary in lieu of notice / leave encashment         Rs. [AMOUNT]
+   Gratuity under the Payment of Gratuity Act, 1972    Rs. [AMOUNT]
+   Reimbursement of [EXPENSE HEAD], claimed on [DATE]  Rs. [AMOUNT]
+   [Bonus / incentive for [PERIOD], as per [BASIS]]    Rs. [AMOUNT]
+                                                       -------------
+   Total                                               Rs. [TOTAL]
+
+4. That as regards gratuity, my client completed [NUMBER] years and [NUMBER]
+   months of continuous service, and gratuity is computed in accordance with
+   Section 4 of the Payment of Gratuity Act, 1972 at fifteen days' wages for
+   every completed year of service. Under Section 7(3) the amount became
+   payable within thirty days of it becoming due, that is by [DATE], and
+   under Section 7(3A) simple interest is payable on the delayed amount.
+
+5. That my client applied for the said dues by [Form I dated [DATE] / email
+   dated [DATE] / letter dated [DATE]], and [received no response / received
+   your reply dated [DATE], which does not dispute the entitlement].
+
+6. [WHERE APPLICABLE:] That you have withheld the said amounts on the ground
+   that [STATE THE GROUND ALLEGED]. That ground is denied. Gratuity may be
+   forfeited only to the extent permitted by Section 4(6) of the said Act,
+   and only on the grounds and after the procedure there specified, none of
+   which applies here.
+
+7. You are hereby called upon to pay to my client the said sum of
+   Rs. [TOTAL IN FIGURES], together with interest, and to issue my client's
+   [relieving letter / experience certificate / Form 16 / full and final
+   settlement statement], within [FIFTEEN] days of the receipt of this notice.
+
+8. Take notice that on your failure to comply, my client shall be constrained
+   to move the Controlling Authority under Section 7 of the Payment of
+   Gratuity Act, 1972 in respect of gratuity, the authority under the Payment
+   of Wages Act, 1936 in respect of the unpaid wages, and such further
+   proceedings as are available in law, entirely at your risk as to costs and
+   consequences.
+
+Yours faithfully,
+
+[SIGNATURE]
+[NAME OF THE ADVOCATE]
+Advocate
+Enrolment No. [BAR COUNCIL ENROLMENT NUMBER]
+[OFFICE ADDRESS]
+
+Encl:
+1. Copy of the appointment letter dated [DATE]
+2. Salary slips for [PERIOD]
+3. Copy of the [resignation / termination] letter dated [DATE]
+4. Copy of Form I / the earlier demand dated [DATE]
+`,
     whatItIs:
       "A demand for wages, gratuity or settlement dues that have not been paid. It is usually the step that produces payment, and where it does not, it establishes the record for the claim that follows.",
     whoSends: "The employee or former employee, usually through an advocate",
@@ -1086,6 +1268,123 @@ LETTERS, WHERE RELIED UPON]
     ],
     documentType: "Application you file",
     provision: "Section 8, Arbitration and Conciliation Act, 1996",
+    draft: `IN THE COURT OF [THE LEARNED DISTRICT JUDGE / THE HIGH COURT OF [STATE] /
+AS THE CASE MAY BE] AT [PLACE]
+
+[SUIT / COMMERCIAL SUIT] NO. [NUMBER] OF [YEAR]
+
+IN THE MATTER OF:
+
+[NAME OF THE PLAINTIFF]                                  ... Plaintiff
+
+                              VERSUS
+
+[NAME OF THE DEFENDANT]                                  ... Defendant
+
+APPLICATION UNDER SECTION 8 OF THE ARBITRATION AND CONCILIATION ACT, 1996
+FOR REFERRING THE PARTIES TO ARBITRATION
+
+MOST RESPECTFULLY SHOWETH:
+
+1. That the present suit has been filed by the Plaintiff against the
+   Defendant seeking [STATE THE RELIEFS CLAIMED IN THE SUIT], and summons was
+   served on the Defendant on [DATE OF SERVICE].
+
+2. That the disputes raised in the plaint arise out of and in connection with
+   [the Agreement dated [DATE] / the purchase order no. [NO] dated [DATE] /
+   the work order dated [DATE]] entered into between the parties, which is
+   the very document relied upon by the Plaintiff in paragraph [NO] of the
+   plaint.
+
+3. That clause [CLAUSE NO] of the said Agreement contains a valid and
+   subsisting arbitration agreement in the following terms:
+
+   "[REPRODUCE THE ARBITRATION CLAUSE VERBATIM]"
+
+4. That the said clause is a binding arbitration agreement within the meaning
+   of Section 7 of the Arbitration and Conciliation Act, 1996. It is in
+   writing, it is contained in a document signed by both parties, and it
+   records the parties' agreement to submit to arbitration the disputes that
+   form the subject matter of the present suit.
+
+5. That the disputes raised in the suit fall squarely within the scope of the
+   said arbitration clause, and are arbitrable in law. The Plaintiff has not
+   at any time contended that the Agreement or the arbitration clause is void,
+   inoperative or incapable of being performed.
+
+6. That the Defendant has not submitted its first statement on the substance
+   of the dispute, and the present application is filed before and without
+   filing any written statement, as required by Section 8(1) of the said Act.
+   The Defendant expressly reserves the right to file a written statement in
+   the event this application is not allowed, and nothing herein is to be
+   treated as a submission to the jurisdiction of this Hon'ble Court on the
+   merits.
+
+7. That in terms of Section 8(2) of the said Act, the [original Agreement
+   dated [DATE] containing the arbitration clause / a duly certified copy
+   thereof] is filed herewith.
+
+8. That it is settled that where a valid arbitration agreement exists and the
+   application is made in time, the judicial authority is obliged to refer the
+   parties to arbitration, the scope of examination being confined to whether
+   an arbitration agreement exists.
+
+9. That no prejudice will be caused to the Plaintiff by a reference to
+   arbitration, whereas grave prejudice will be caused to the Defendant if it
+   is compelled to litigate in breach of the bargain it struck.
+
+10. That this application is made bona fide and in the interest of justice.
+
+PRAYER
+
+It is therefore most respectfully prayed that this Hon'ble Court may be
+pleased to:
+
+(a) refer the parties to arbitration in terms of clause [CLAUSE NO] of the
+    Agreement dated [DATE], under Section 8 of the Arbitration and
+    Conciliation Act, 1996;
+
+(b) stay all further proceedings in the present suit pending the said
+    reference; and
+
+(c) pass such further or other orders as this Hon'ble Court may deem fit and
+    proper in the facts and circumstances of the case.
+
+AND FOR THIS ACT OF KINDNESS THE APPLICANT / DEFENDANT SHALL EVER PRAY.
+
+Place: [PLACE]
+Date: [DATE]
+
+                                   [SIGNATURE]
+                                   Defendant / Applicant
+                              Through
+                                   [NAME OF THE ADVOCATE]
+                                   Advocate for the Defendant
+                                   Enrolment No. [NUMBER]
+                                   [OFFICE ADDRESS]
+
+AFFIDAVIT
+
+I, [NAME], [AGE], [DESIGNATION] of the Defendant, do hereby solemnly affirm
+and declare as under:
+
+1. That I am the [DESIGNATION] of the Defendant and am duly authorised to
+   swear this affidavit, and am conversant with the facts of the case.
+
+2. That the contents of the accompanying application are true to my knowledge
+   on the basis of the records of the Defendant, and nothing material has been
+   concealed therefrom.
+
+                                                          DEPONENT
+
+VERIFICATION
+
+Verified at [PLACE] on this [DAY] day of [MONTH], [YEAR] that the contents of
+the above affidavit are true and correct to my knowledge, no part of it is
+false and nothing material has been concealed therefrom.
+
+                                                          DEPONENT
+`,
     whatItIs:
       "An application asking a court to refer the parties to arbitration because the dispute is covered by an arbitration agreement. Timing is everything: the right is lost once you file your first statement on the substance of the dispute.",
     whoSends: "A party to the arbitration agreement who has been sued in court",
@@ -1876,6 +2175,98 @@ Copy to: my client, for record.
     ],
     documentType: "Notice you send",
     provision: "Real Estate (Regulation and Development) Act, 2016 — Sections 18, 19",
+    draft: `[ON THE LETTERHEAD OF THE ADVOCATE, OR OF THE ALLOTTEE]
+
+By Registered Post A.D. and by Email
+
+Date: [DATE OF THIS NOTICE]
+
+To,
+1. [NAME OF THE PROMOTER / DEVELOPER COMPANY]
+   [REGISTERED OFFICE ADDRESS]
+
+2. [NAME OF THE PROMOTER]
+   Site office: [PROJECT SITE ADDRESS]
+
+Subject: Notice under Sections 18 and 19 of the Real Estate (Regulation and
+Development) Act, 2016 in respect of Unit No. [UNIT NO], [PROJECT NAME],
+RERA Registration No. [RERA REGISTRATION NUMBER]
+
+Sir / Madam,
+
+Under instructions from and on behalf of my client, [FULL NAME AND ADDRESS OF
+THE ALLOTTEE], I serve upon you the following notice:
+
+1. That by an Agreement for Sale dated [DATE], registered as document no.
+   [NO] [WHERE REGISTERED], my client was allotted Unit No. [UNIT NO],
+   admeasuring [AREA] sq. ft., on the [FLOOR] floor of [TOWER / BLOCK] in the
+   project known as "[PROJECT NAME]" situated at [ADDRESS], registered with
+   the [STATE] Real Estate Regulatory Authority under registration no.
+   [RERA REGISTRATION NUMBER].
+
+2. That the total consideration agreed was Rs. [TOTAL CONSIDERATION], of which
+   my client has paid Rs. [AMOUNT PAID], being [PERCENTAGE]% of the
+   consideration, as set out below:
+
+   [DATE]   Rs. [AMOUNT]   by [MODE AND REFERENCE]
+   [DATE]   Rs. [AMOUNT]   by [MODE AND REFERENCE]
+   [ADD FURTHER ROWS AS REQUIRED]
+
+3. That clause [CLAUSE NO] of the said Agreement required you to hand over
+   possession of the said Unit on or before [AGREED DATE OF POSSESSION],
+   [WHERE APPLICABLE: together with a grace period of [PERIOD] expiring on
+   [DATE]].
+
+4. That the said date has long since expired. As on the date of this notice
+   the delay stands at [NUMBER] months, and [possession has still not been
+   offered / the offer of possession dated [DATE] is not a valid offer, the
+   occupation certificate not having been obtained / the Unit not being in a
+   habitable condition as required].
+
+5. That no event contemplated by the Agreement or by law excuses the delay,
+   and the reasons communicated by you on [DATE] do not constitute force
+   majeure within the meaning of the Agreement or of the said Act.
+
+6. That my client is accordingly entitled, at my client's election under
+   Section 18(1) of the said Act, to the relief claimed in paragraph 7 below.
+   My client has elected to:
+
+   [DELETE WHICHEVER DOES NOT APPLY]
+
+   (a) WITHDRAW from the project, and claim a refund of the entire amount of
+       Rs. [AMOUNT PAID] together with interest at the rate prescribed under
+       the [STATE] Real Estate (Regulation and Development) Rules from the
+       respective dates of payment until realisation, and compensation; OR
+
+   (b) CONTINUE in the project, and claim interest under the proviso to
+       Section 18(1) for every month of delay from [AGREED DATE OF
+       POSSESSION] until possession is actually handed over, without
+       prejudice to my client's right to compensation.
+
+7. You are hereby called upon to [refund the said sum of Rs. [AMOUNT PAID]
+   with interest as aforesaid / pay interest for the period of delay computed
+   to date at Rs. [AMOUNT], and to hand over possession], within [THIRTY] days
+   of the receipt of this notice.
+
+8. Take notice that on your failure to comply, my client shall be constrained
+   to file a complaint before the [STATE] Real Estate Regulatory Authority
+   under Section 31 of the said Act, and to pursue such further remedies as
+   are available, entirely at your risk as to costs and consequences.
+
+Yours faithfully,
+
+[SIGNATURE]
+[NAME OF THE ADVOCATE]
+Advocate
+Enrolment No. [BAR COUNCIL ENROLMENT NUMBER]
+[OFFICE ADDRESS]
+
+Encl:
+1. Copy of the Agreement for Sale dated [DATE]
+2. Copies of the payment receipts and bank statements
+3. Copy of the allotment letter dated [DATE]
+4. [Copy of the purported offer of possession dated [DATE], where applicable]
+`,
     whatItIs:
       "A demand to a developer who has failed to hand over possession by the date committed in the agreement. Section 18 gives the allottee a choice: withdraw and claim a refund with interest, or stay in the project and claim interest for every month of delay.",
     whoSends: "The allottee or homebuyer",
@@ -1983,6 +2374,113 @@ Copy to: my client, for record.
     ],
     documentType: "Application you file",
     provision: "Section 18, MSMED Act, 2006",
+    draft: `BEFORE THE MICRO AND SMALL ENTERPRISES FACILITATION COUNCIL, [STATE]
+[Filed through the MSME Samadhaan portal, samadhaan.msme.gov.in]
+
+REFERENCE UNDER SECTION 18 OF THE MICRO, SMALL AND MEDIUM ENTERPRISES
+DEVELOPMENT ACT, 2006
+
+Reference No.: [LEFT BLANK — ALLOTTED BY THE PORTAL]
+
+IN THE MATTER OF:
+
+[NAME OF THE SUPPLIER ENTERPRISE]
+[ADDRESS]
+Udyam Registration No. [UDYAM NUMBER]
+Classification: [MICRO / SMALL] enterprise
+                                                          ... Applicant
+
+                              VERSUS
+
+[NAME OF THE BUYER]
+[REGISTERED OFFICE ADDRESS]
+[GSTIN / CIN, where known]
+                                                          ... Respondent
+
+MOST RESPECTFULLY SHOWETH:
+
+1. That the Applicant is a [micro / small] enterprise registered under the
+   Udyam Registration portal vide registration no. [UDYAM NUMBER] dated
+   [DATE OF REGISTRATION], engaged in the business of [NATURE OF BUSINESS].
+   A copy of the Udyam Registration Certificate is annexed as Annexure A-1.
+
+2. That the Applicant supplied [goods / services] to the Respondent pursuant
+   to [purchase order no. [NO] dated [DATE] / the agreement dated [DATE] /
+   the orders placed from time to time], particulars of which are as follows:
+
+   Invoice No.   Invoice date   Amount (Rs.)   Date of acceptance / deemed
+                                               acceptance   Appointed day
+   [NO]          [DATE]         [AMOUNT]       [DATE]        [DATE]
+   [NO]          [DATE]         [AMOUNT]       [DATE]        [DATE]
+   [ADD FURTHER ROWS AS REQUIRED]
+
+   Principal amount outstanding: Rs. [PRINCIPAL IN FIGURES]
+   (Rupees [PRINCIPAL IN WORDS] only)
+
+3. That the goods were delivered and accepted by the Respondent without any
+   objection as to quantity or quality being raised within fifteen days of
+   delivery, and no notice of objection was at any time received by the
+   Applicant. The delivery challans bearing the Respondent's acknowledgement
+   are annexed as Annexure A-2 (colly).
+
+4. That under Section 2(b) read with Section 15 of the said Act, the appointed
+   day in respect of each invoice is as stated in the table above, the
+   Respondent having failed to make payment within [the period agreed in
+   writing, namely [NUMBER] days / forty-five days from the day of
+   acceptance], and in no event may that period exceed forty-five days.
+
+5. That the Respondent is liable under Section 16 of the said Act to pay
+   compound interest, with monthly rests, at three times the bank rate
+   notified by the Reserve Bank of India, from the appointed day in respect
+   of each invoice. Interest computed to [DATE] amounts to
+   Rs. [INTEREST IN FIGURES], the computation being annexed as Annexure A-3.
+
+6. That the Applicant has repeatedly called upon the Respondent to pay, by
+   [reminders dated [DATES] / legal notice dated [DATE]], and the Respondent
+   has [failed to respond / responded on [DATE] without disputing the
+   liability / made a part payment of Rs. [AMOUNT] on [DATE], which is
+   appropriated first towards interest].
+
+7. That the claim is within limitation, the earliest cause of action having
+   arisen on [DATE].
+
+8. That no other proceeding in respect of the same claim is pending before
+   any court, tribunal or arbitral forum.
+
+PRAYER
+
+It is therefore most respectfully prayed that this Hon'ble Council may be
+pleased to:
+
+(a) direct the Respondent to pay the principal sum of Rs. [PRINCIPAL] to the
+    Applicant;
+
+(b) direct the Respondent to pay compound interest with monthly rests at three
+    times the bank rate notified by the Reserve Bank of India under Section 16
+    of the said Act, from the appointed day until actual realisation,
+    quantified at Rs. [INTEREST] as on [DATE];
+
+(c) award the costs of this reference; and
+
+(d) pass such further order as this Hon'ble Council may deem fit in the facts
+    and circumstances of the case.
+
+AND FOR THIS ACT OF KINDNESS THE APPLICANT SHALL EVER PRAY.
+
+Place: [PLACE]
+Date: [DATE]
+
+                                        [SIGNATURE]
+                                        [NAME AND DESIGNATION]
+                                        For [NAME OF THE APPLICANT ENTERPRISE]
+
+ANNEXURES
+A-1  Udyam Registration Certificate
+A-2  Invoices and delivery challans (colly)
+A-3  Computation of interest under Section 16
+A-4  Reminders and legal notice dated [DATES]
+A-5  Statement of account
+`,
     whatItIs:
       "An online reference to the Micro and Small Enterprises Facilitation Council for a payment overdue beyond the statutory period. The Council first attempts conciliation and, failing that, arbitrates — a faster and cheaper route than a civil suit.",
     whoSends: "A supplier holding Udyam registration as a micro or small enterprise",
