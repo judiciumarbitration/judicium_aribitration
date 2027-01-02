@@ -2167,6 +2167,906 @@ export const subServices: SubService[] = [
     ],
     order: 31,
   },
+
+  // ------------------------------------------------- W7-06: Month 4 tranche
+  //
+  // Twelve sub-services, placed on the three thinnest commercial lines rather
+  // than spread evenly. Money recovery and legal notice drafting carried one
+  // page each against six on GST and ROC, and both are transactional lines
+  // where the reader is deciding whether to instruct rather than reading to
+  // understand. Search Console shows definitional pages earn nothing, so the
+  // tranche is weighted away from explanation and towards work.
+  {
+    slug: "recovery-suit-civil-court",
+    parentSlug: "money-recovery-msme-samadhaan",
+    title: "Money Recovery Suit in the Civil Court",
+    seoTitle: "Money Recovery Suit Lawyers Delhi",
+    h1: "Filing a Money Recovery Suit",
+    shortTitle: "Recovery suit",
+    metaDescription:
+      "When the debt is admitted in writing, Order XXXVII is faster. Where it is disputed, an ordinary suit is the route. Which applies, and why. Call +91-9899686318.",
+    keywords: [
+      "money recovery suit lawyer",
+      "recovery suit Delhi",
+      "civil suit for recovery of money",
+      "Order XXXVII summary suit",
+      "commercial suit recovery",
+    ],
+    intro:
+      "The choice between a summary suit and an ordinary suit is made before anything is filed, and it decides how long the matter takes. A summary suit under Order XXXVII denies the defendant the right to defend unless leave is granted, which can produce a decree in months. It is only available on written contracts, bills of exchange and a few other categories.",
+    whoFor: [
+      "Suppliers holding signed invoices or a written acknowledgement of debt",
+      "Lenders under a written loan agreement or promissory note",
+      "Businesses whose customer disputes quality rather than the amount",
+      "Parties whose contract has no arbitration clause",
+    ],
+    whatWeDo: [
+      "Assess whether Order XXXVII is available on the documents you hold",
+      "Draft and file the plaint with the statement of accounts and limitation computed",
+      "Apply for attachment before judgment where assets are being moved",
+      "Resist or support applications for leave to defend",
+      "Take the matter into execution once a decree is obtained",
+    ],
+    process: [
+      {
+        title: "Establish the category",
+        detail:
+          "Order XXXVII applies to suits on written contracts, bills of exchange, hundis and promissory notes, and to debts arising from a written enactment. A claim resting on an oral arrangement does not qualify, however clear the evidence.",
+      },
+      {
+        title: "Check the value and the forum",
+        detail:
+          "Where the claim crosses the specified value, the Commercial Courts Act applies, pre-institution mediation becomes mandatory unless urgent interim relief is sought, and the timelines tighten.",
+      },
+      {
+        title: "File, and meet the leave application",
+        detail:
+          "In a summary suit the defendant must apply for leave to defend within ten days of service. Whether leave is granted unconditionally, conditionally on deposit, or refused is usually the whole case.",
+      },
+    ],
+    statutes: [
+      "Code of Civil Procedure, 1908 — Order XXXVII, Order XXXVIII Rule 5",
+      "Commercial Courts Act, 2015 — Sections 2(1)(c), 12A",
+      "Limitation Act, 1963 — Articles 14, 18, 113",
+    ],
+    timeline:
+      "A summary suit can reach decree in eight to eighteen months where leave is refused. An ordinary suit on a disputed claim runs considerably longer. Limitation is three years from when the debt fell due, and an acknowledgement in writing restarts it.",
+    faqs: [
+      {
+        question: "What is the difference between a summary suit and an ordinary suit?",
+        answer:
+          "In a summary suit under Order XXXVII the defendant has no right to defend. They must apply for leave within ten days of service, and the court grants it only where a triable issue is disclosed — often on condition that the disputed amount is deposited. In an ordinary suit the defendant files a written statement as of right and the matter proceeds to full trial. The summary route is materially faster but is available only on the categories Order XXXVII specifies.",
+      },
+      {
+        question: "Can I recover interest on the unpaid amount?",
+        answer:
+          "Yes. Interest is claimed for the period before the suit at the contractual rate or, absent a contract, at a reasonable rate; pendente lite and future interest are awarded under Section 34 of the Code of Civil Procedure at the court's discretion. Where the supplier is a registered micro or small enterprise, Section 16 of the MSMED Act provides a considerably higher statutory rate.",
+      },
+      {
+        question: "What if the defendant has started moving assets?",
+        answer:
+          "Apply under Order XXXVIII Rule 5 for attachment before judgment. It requires showing that the defendant is about to dispose of property with intent to obstruct execution, which is a real evidentiary burden — but a decree against a debtor who has already emptied the company is worth nothing, so the application is frequently the most important step in the case.",
+      },
+    ],
+    order: 32,
+  },
+  {
+    slug: "msme-delayed-payment-recovery",
+    parentSlug: "money-recovery-msme-samadhaan",
+    title: "MSME Delayed Payment Recovery",
+    seoTitle: "MSME Delayed Payment Recovery",
+    h1: "Recovering Delayed Payments as an MSME",
+    shortTitle: "MSME delayed payment",
+    metaDescription:
+      "A registered micro or small enterprise is owed payment within 45 days and compound interest at three times the RBI bank rate after that. Call +91-9899686318.",
+    keywords: [
+      "MSME delayed payment",
+      "MSME Samadhaan lawyer",
+      "Section 16 MSMED interest",
+      "45 day payment rule MSME",
+      "Facilitation Council reference",
+    ],
+    intro:
+      "The MSMED Act gives a registered micro or small enterprise a materially better position than an ordinary creditor, and most suppliers who are entitled to it never use it. Payment is due within the agreed period or forty-five days, whichever is shorter, and after that the buyer owes compound interest at three times the Reserve Bank of India bank rate, with monthly rests.",
+    whoFor: [
+      "Suppliers holding Udyam registration as a micro or small enterprise",
+      "Enterprises whose buyers routinely pay at ninety or a hundred and twenty days",
+      "Suppliers whose invoices are accepted without objection and then ignored",
+      "Buyers who have received a Facilitation Council notice and need to respond",
+    ],
+    whatWeDo: [
+      "Confirm eligibility and the Udyam registration position at the time of supply",
+      "Compute the appointed day for each invoice and the interest that follows",
+      "File the reference before the Facilitation Council through the Samadhaan portal",
+      "Represent the supplier through conciliation and the arbitration that follows",
+      "Defend buyers against references, including on eligibility and deemed acceptance",
+    ],
+    process: [
+      {
+        title: "Fix the appointed day",
+        detail:
+          "Payment falls due on the date agreed in writing, or fifteen days from acceptance where nothing is agreed, and the agreed period can never exceed forty-five days. The appointed day is computed invoice by invoice, not for the account as a whole.",
+      },
+      {
+        title: "Reference to the Council",
+        detail:
+          "The Council first attempts conciliation. Where that fails it either arbitrates itself or refers the dispute to an institution, and the proceeding is then an arbitration under the Arbitration and Conciliation Act.",
+      },
+      {
+        title: "The deposit that protects the award",
+        detail:
+          "A buyer challenging the award must deposit seventy-five per cent of the amount before the court will entertain the application under Section 19. That requirement is the practical reason this route recovers money.",
+      },
+    ],
+    statutes: [
+      "Micro, Small and Medium Enterprises Development Act, 2006 — Sections 15, 16, 18, 19",
+      "Arbitration and Conciliation Act, 1996 — Sections 18, 34",
+      "Limitation Act, 1963 — Article 113",
+    ],
+    timeline:
+      "The Council is required to conclude within ninety days of the reference. In practice references take longer, but the proceeding is still materially faster than a civil suit, and there is no court fee on the amount claimed.",
+    faqs: [
+      {
+        question: "Do I have to be registered before the supply to claim MSME interest?",
+        answer:
+          "The entitlement turns on being a supplier within the meaning of the Act at the relevant time, and the safest position by far is to hold Udyam registration before the supply is made. Registration obtained after the transaction has been the subject of conflicting decisions and is the first point a buyer will take. If you are supplying on credit and are eligible, register now rather than when a payment goes bad.",
+      },
+      {
+        question: "How much interest can I actually claim?",
+        answer:
+          "Compound interest with monthly rests at three times the bank rate notified by the Reserve Bank of India, running from the appointed day. That is substantially above any contractual rate and it cannot be contracted out of — Section 16 applies notwithstanding anything in the agreement. On a long-overdue invoice the interest frequently approaches the principal.",
+      },
+      {
+        question: "Can the buyer say it rejected the goods?",
+        answer:
+          "Only if it did so in writing within fifteen days of delivery. Section 2(b) treats goods as accepted where no objection is raised in that window, and a rejection first asserted after a reference is filed carries very little weight. This is why delivery challans bearing the buyer's acknowledgement matter so much.",
+      },
+    ],
+    order: 33,
+  },
+  {
+    slug: "arbitration-for-debt-recovery",
+    parentSlug: "money-recovery-msme-samadhaan",
+    title: "Debt Recovery through Arbitration",
+    seoTitle: "Debt Recovery by Arbitration",
+    h1: "Recovering a Debt through Arbitration",
+    shortTitle: "Recovery by arbitration",
+    metaDescription:
+      "Where the contract has an arbitration clause, the civil court is closed to you. How a recovery claim runs as a reference, and what it costs. Call +91-9899686318.",
+    keywords: [
+      "debt recovery arbitration",
+      "recovery claim arbitration clause",
+      "Section 11 appointment recovery",
+      "arbitral award money decree",
+      "recovery arbitration Delhi",
+    ],
+    intro:
+      "If the contract the debt arises from contains an arbitration clause, a recovery suit will be met with an application under Section 8 and the parties will be referred to arbitration anyway. Reading the clause first avoids paying court fee on a plaint that cannot survive.",
+    whoFor: [
+      "Creditors whose supply or service agreement contains an arbitration clause",
+      "Parties whose suit has been met with a Section 8 application",
+      "Claimants whose counterparty will not appoint an arbitrator",
+      "Award holders who now need to enforce",
+    ],
+    whatWeDo: [
+      "Read the clause and advise whether the claim must go to arbitration",
+      "Issue the notice invoking arbitration under Section 21",
+      "Apply under Section 11 where the other side does not appoint",
+      "Conduct the reference, including applications for interim protection",
+      "Enforce the award as a decree under Section 36",
+    ],
+    process: [
+      {
+        title: "Invoke, properly",
+        detail:
+          "A Section 21 notice starts the arbitration and stops limitation running. It must identify the disputes and, where the clause requires it, propose an arbitrator. A defective invocation is the commonest way the reference is delayed by months.",
+      },
+      {
+        title: "Secure the money early",
+        detail:
+          "Section 9 allows an application to court for interim measures before the tribunal is constituted — security for the claim, or an injunction against disposal. On a recovery claim this is often more valuable than the award.",
+      },
+      {
+        title: "Award, then execution",
+        detail:
+          "An award is enforced as if it were a decree under Section 36. A challenge under Section 34 does not automatically stay enforcement; a separate application and usually a deposit are required.",
+      },
+    ],
+    statutes: [
+      "Arbitration and Conciliation Act, 1996 — Sections 8, 9, 11, 21, 34, 36",
+      "Limitation Act, 1963 — Article 137",
+      "Code of Civil Procedure, 1908 — Order XXI",
+    ],
+    timeline:
+      "The tribunal must make the award within twelve months of the completion of pleadings, extendable by six months with consent. A Section 11 application to get the tribunal constituted can itself take several months where it is contested.",
+    faqs: [
+      {
+        question: "The contract has an arbitration clause. Can I still file a civil suit?",
+        answer:
+          "You can file one, but the defendant may apply under Section 8 before filing its first statement on the substance of the dispute, and where a valid arbitration agreement exists the court is obliged to refer the parties to arbitration. The practical result is a lost court fee and several wasted months. Read the clause before deciding the forum.",
+      },
+      {
+        question: "Is arbitration cheaper than a recovery suit?",
+        answer:
+          "Usually not on fees. The tribunal's fees and the venue are paid by the parties, where a court charges ad valorem court fee but nothing for the judge. Arbitration is chosen for speed, for confidentiality, and because the clause leaves no choice — not because it is cheaper. On a small claim the arbitrator's fee can be disproportionate, which is worth knowing before invoking.",
+      },
+      {
+        question: "What if the other side simply does not participate?",
+        answer:
+          "The tribunal may proceed ex parte and make an award on the claimant's material, which remains enforceable. Non-participation is not a defence and it does not delay the reference beyond the notice requirements, though the award must still be reasoned and supported by evidence rather than granted by default.",
+      },
+    ],
+    order: 34,
+  },
+  {
+    slug: "insolvency-route-operational-creditor",
+    parentSlug: "money-recovery-msme-samadhaan",
+    title: "Recovery through the Insolvency Route",
+    seoTitle: "Operational Creditor IBC Recovery",
+    h1: "Using the Insolvency Route to Recover a Debt",
+    shortTitle: "IBC recovery route",
+    metaDescription:
+      "A Section 8 demand notice concentrates the mind of a solvent debtor. When the IBC route is right for recovery, and when it is the wrong tool. Call +91-9899686318.",
+    keywords: [
+      "operational creditor Section 9",
+      "IBC demand notice Section 8",
+      "insolvency for debt recovery",
+      "NCLT operational creditor petition",
+      "Form 3 demand notice IBC",
+    ],
+    intro:
+      "The Insolvency and Bankruptcy Code is not a recovery mechanism, and the Supreme Court has said so repeatedly. In practice a Section 8 demand notice on a solvent company that simply will not pay produces payment more often than any other single step, because the consequence of admission is that the directors lose control of the company.",
+    whoFor: [
+      "Suppliers owed more than the threshold by a solvent but unwilling company",
+      "Creditors whose debt is undisputed and documented",
+      "Companies that have received a Section 8 notice and must reply within ten days",
+      "Creditors deciding between the IBC, a suit and arbitration",
+    ],
+    whatWeDo: [
+      "Advise whether the debt qualifies and whether a pre-existing dispute will defeat the petition",
+      "Issue the demand notice in Form 3 or Form 4 under Section 8",
+      "File and argue the Section 9 petition before the NCLT",
+      "Reply to a Section 8 notice for a corporate debtor, raising dispute where it genuinely exists",
+      "Advise on settlement and withdrawal under Section 12A after admission",
+    ],
+    process: [
+      {
+        title: "Test the debt first",
+        detail:
+          "The debt must cross the statutory threshold, must be an operational debt, and must not be met by a pre-existing dispute. A single email raising a quality complaint before the notice is frequently enough to defeat the petition entirely.",
+      },
+      {
+        title: "The demand notice and the ten days",
+        detail:
+          "Form 3 or Form 4 under Section 8 gives the corporate debtor ten days to pay or to bring an existing dispute to notice. Most of the commercial effect of this route happens in those ten days.",
+      },
+      {
+        title: "Petition, and what admission means",
+        detail:
+          "On admission a moratorium takes effect, the board is suspended and an interim resolution professional takes over. A creditor that wanted its money rather than the company's insolvency should think carefully before reaching this point.",
+      },
+    ],
+    statutes: [
+      "Insolvency and Bankruptcy Code, 2016 — Sections 5(20), 5(21), 8, 9, 12A",
+      "Insolvency and Bankruptcy (Application to Adjudicating Authority) Rules, 2016 — Rules 5, 6",
+      "Limitation Act, 1963 — Article 137",
+    ],
+    timeline:
+      "Ten days from the demand notice before a petition may be filed. Admission can take a few months. The resolution process itself runs to a statutory outer limit of three hundred and thirty days.",
+    faqs: [
+      {
+        question: "Is the IBC a good way to recover money?",
+        answer:
+          "It is a very effective way to get paid before admission and a poor way to get paid after it. Before admission the threat is severe enough that solvent companies pay. After admission the creditor joins a class, the claim is dealt with in a resolution plan, and operational creditors frequently recover a fraction. The Supreme Court has repeatedly said the Code is not a recovery forum, and petitions filed purely for recovery attract costs.",
+      },
+      {
+        question: "What defeats a Section 9 petition?",
+        answer:
+          "A pre-existing dispute, meaning a real dispute raised before the demand notice — not one invented in reply to it. The Adjudicating Authority does not decide who is right; it only asks whether a plausible contention exists requiring adjudication elsewhere. That is a low bar, which is why documenting the absence of any complaint matters more than the strength of the debt.",
+      },
+      {
+        question: "The company has paid after my notice. What happens to the petition?",
+        answer:
+          "If payment arrives before filing, no petition is filed. If it arrives after filing but before admission, the petition is withdrawn. After admission, withdrawal requires an application under Section 12A with the approval of ninety per cent of the committee of creditors, which is a far harder thing to obtain — another reason to treat admission as the point of no return.",
+      },
+    ],
+    order: 35,
+  },
+
+  {
+    slug: "legal-notice-defamation",
+    parentSlug: "legal-notice-drafting-reply",
+    title: "Legal Notice for Defamation",
+    seoTitle: "Defamation Legal Notice Lawyers",
+    h1: "Sending a Legal Notice for Defamation",
+    shortTitle: "Defamation notice",
+    metaDescription:
+      "A defamation notice demanding takedown and apology, and what it must avoid. Truth is a complete defence, which shapes everything. Call +91-9899686318.",
+    keywords: [
+      "defamation legal notice",
+      "defamation notice format India",
+      "online defamation takedown notice",
+      "Section 356 BNS defamation",
+      "reputation damage notice",
+    ],
+    intro:
+      "A defamation notice is read by the other side's lawyer looking for one thing: whether the statement complained of is true. Truth published for the public good is a complete defence, so a notice that overstates, or that complains about an opinion rather than a statement of fact, invites a reply that strengthens the publisher.",
+    whoFor: [
+      "Businesses facing false claims in reviews, posts or competitor messaging",
+      "Professionals whose reputation is the practice",
+      "Individuals targeted in WhatsApp or social media circulation",
+      "Publishers and platforms that have received such a notice",
+    ],
+    whatWeDo: [
+      "Assess whether the statement is defamatory in law rather than merely damaging",
+      "Identify the publisher, the platform and the right addressee",
+      "Draft the notice demanding takedown, retraction and apology within a stated period",
+      "Pursue takedown with the intermediary under the IT Rules where the publisher is anonymous",
+      "Advise on, and conduct, civil and criminal proceedings where the notice is ignored",
+    ],
+    process: [
+      {
+        title: "Separate fact from opinion",
+        detail:
+          "An allegation of fact can be defamatory. An expression of opinion, however hostile, generally cannot. The distinction decides whether the notice is worth sending and is the first thing the reply will test.",
+      },
+      {
+        title: "Preserve the evidence before writing",
+        detail:
+          "Screenshots with visible URL and timestamp, archive captures, and the identity of the account. Material routinely disappears the day after a notice arrives, and a claim about a deleted post is hard to prove.",
+      },
+      {
+        title: "Demand what is actually useful",
+        detail:
+          "Takedown and a retraction in the same place and of the same prominence. A damages figure in a notice is easy to characterise as the real motive; it is often better pursued separately.",
+      },
+    ],
+    statutes: [
+      "Bharatiya Nyaya Sanhita, 2023 — Sections 356, and the exceptions thereto",
+      "Information Technology Act, 2000 — Section 79 and the Intermediary Guidelines",
+      "Code of Civil Procedure, 1908 — Order XXXIX Rules 1 and 2",
+    ],
+    timeline:
+      "Notices ordinarily allow seven to fifteen days for takedown. An interim injunction application can be moved within days where publication is continuing. Criminal complaints are subject to the limitation period for the offence.",
+    faqs: [
+      {
+        question: "Can I send a defamation notice over a Google review?",
+        answer:
+          "Yes, and it is frequently the right first step, but the review must assert a false fact rather than express dissatisfaction. \"They are thieves\" is an allegation of fact. \"Terrible service, would not recommend\" is an opinion and is not actionable however unfair it feels. Where the reviewer is anonymous, the more effective route is usually a takedown request to the platform rather than a notice nobody can serve.",
+      },
+      {
+        question: "Should the notice claim a damages figure?",
+        answer:
+          "Often not. A large figure in a pre-litigation notice is easily presented as an attempt to silence criticism, and it can make a publisher dig in rather than take the post down. Where the objective is removal and correction, demand removal and correction. Damages can be claimed in the suit if one becomes necessary.",
+      },
+      {
+        question: "What if the statement is true?",
+        answer:
+          "Then do not send the notice. Truth published for the public good is a complete defence under the exceptions to Section 356, and a notice over a true statement invites a reply putting the proof on record — which frequently results in wider publication of the very thing complained of. The honest advice in that situation is to address the underlying facts instead.",
+      },
+    ],
+    order: 36,
+  },
+  {
+    slug: "legal-notice-property-possession",
+    parentSlug: "legal-notice-drafting-reply",
+    title: "Legal Notice for Property and Possession",
+    seoTitle: "Property Possession Legal Notice",
+    h1: "Legal Notice in a Property or Possession Dispute",
+    shortTitle: "Property notice",
+    metaDescription:
+      "Notice to vacate, to restore possession, or to complete a sale. What each must contain, and why self-help eviction is unlawful. Call +91-9899686318.",
+    keywords: [
+      "legal notice to vacate property",
+      "possession legal notice format",
+      "notice to tenant India",
+      "illegal possession notice",
+      "specific performance notice",
+    ],
+    intro:
+      "Property notices fail most often on two points: they are addressed to the wrong person, and they demand something the sender is not entitled to demand. A landlord cannot change the locks, and an owner dispossessed otherwise than by due process has a remedy under Section 6 of the Specific Relief Act that does not depend on proving title at all.",
+    whoFor: [
+      "Landlords whose tenant has held over after the term or stopped paying",
+      "Owners whose property has been occupied without authority",
+      "Buyers whose seller will not execute the sale deed",
+      "Occupants who have received a notice to vacate",
+    ],
+    whatWeDo: [
+      "Identify the correct addressee, including legal heirs and sub-tenants",
+      "Draft notice to quit, notice to pay or quit, or notice demanding restoration",
+      "Notice calling upon a seller to complete, preserving the claim for specific performance",
+      "Police complaint and Section 6 proceedings where possession has been taken forcibly",
+      "Reply to a notice to vacate, raising tenancy protection where it applies",
+    ],
+    process: [
+      {
+        title: "Establish the relationship",
+        detail:
+          "Tenant, licensee, trespasser or co-owner — each attracts a different notice and a different forum. A licensee is not a tenant and a co-owner in possession cannot simply be served with a notice to vacate.",
+      },
+      {
+        title: "Give the period the instrument requires",
+        detail:
+          "Where the Transfer of Property Act governs, a lease of immovable property for agricultural or manufacturing purposes requires six months' notice and any other lease fifteen days, unless the contract says otherwise. A short notice restarts the clock rather than shortening it.",
+      },
+      {
+        title: "Never take possession yourself",
+        detail:
+          "Changing locks, removing belongings or cutting utilities exposes the owner to a Section 6 suit in which title is irrelevant, and possession is restored to the person evicted. The only lawful route is through the court.",
+      },
+    ],
+    statutes: [
+      "Transfer of Property Act, 1882 — Sections 106, 111",
+      "Specific Relief Act, 1963 — Sections 6, 10, 16",
+      "Registration Act, 1908 — Section 17",
+    ],
+    timeline:
+      "Notice periods run from fifteen days to six months depending on the lease and the purpose. A suit for possession is subject to a twelve-year limitation; a Section 6 suit must be brought within six months of dispossession.",
+    faqs: [
+      {
+        question: "How much notice must I give a tenant to vacate?",
+        answer:
+          "It depends first on the agreement and then on the statute. Where the Transfer of Property Act applies, Section 106 requires six months' notice for a lease for agricultural or manufacturing purposes and fifteen days for any other lease, expiring with the end of the tenancy period. Many states have rent legislation that overrides this and protects the tenant further. The agreement is read first, the state Act second.",
+      },
+      {
+        question: "The occupant has no agreement at all. Can I just remove them?",
+        answer:
+          "No. A person in settled possession cannot be dispossessed except by due process, and Section 6 of the Specific Relief Act allows them to recover possession within six months without proving any title — the only question is whether they were in possession and were dispossessed otherwise than in accordance with law. Self-help turns a strong case into a losing one.",
+      },
+      {
+        question: "The seller is refusing to execute the sale deed. What does the notice do?",
+        answer:
+          "It records that you are ready and willing to perform your part, which is the statutory requirement under Section 16(c) of the Specific Relief Act for a decree of specific performance. A buyer who never called upon the seller to complete, and never demonstrated readiness, struggles to satisfy that requirement later. The notice is evidence as much as demand.",
+      },
+    ],
+    order: 37,
+  },
+  {
+    slug: "legal-notice-consumer-deficiency",
+    parentSlug: "legal-notice-drafting-reply",
+    title: "Legal Notice for Deficiency in Service",
+    seoTitle: "Consumer Legal Notice Drafting",
+    h1: "Legal Notice for Deficiency in Service or Defective Goods",
+    shortTitle: "Consumer notice",
+    metaDescription:
+      "The notice that precedes a consumer complaint — deficiency, unfair trade practice, and the pecuniary limits that decide the forum. Call +91-9899686318.",
+    keywords: [
+      "consumer legal notice format",
+      "deficiency in service notice",
+      "consumer complaint notice India",
+      "Consumer Protection Act 2019 notice",
+      "defective product legal notice",
+    ],
+    intro:
+      "A consumer notice is not strictly required before a complaint, but it is worth sending, because a great many disputes settle on receipt and because the reply tells you what defence you will face. It also fixes the date from which the opposite party was on notice of the defect.",
+    whoFor: [
+      "Purchasers of defective goods where the warranty has been refused",
+      "Customers of a service that was not delivered as promised",
+      "Homebuyers and insurance policyholders, both of whom are consumers",
+      "Businesses that have received a consumer notice and must respond",
+    ],
+    whatWeDo: [
+      "Assess whether the complainant is a consumer within the meaning of the Act",
+      "Identify the correct forum by reference to the value of the consideration paid",
+      "Draft the notice setting out the deficiency, the loss and the relief sought",
+      "File and argue the complaint before the District, State or National Commission",
+      "Defend manufacturers and service providers against complaints",
+    ],
+    process: [
+      {
+        title: "Confirm consumer status",
+        detail:
+          "Goods or services bought for a commercial purpose take the buyer outside the Act, subject to the self-employment exception. This is the first objection a well-advised opposite party will take.",
+      },
+      {
+        title: "Fix the forum by consideration paid",
+        detail:
+          "Jurisdiction under the 2019 Act is determined by the value of the consideration paid, not by the compensation claimed — a change from the earlier position that still trips up complaints.",
+      },
+      {
+        title: "Quantify the loss properly",
+        detail:
+          "Refund, replacement, or compensation for loss and for mental agony. An inflated figure for harassment invites scrutiny and rarely improves the award.",
+      },
+    ],
+    statutes: [
+      "Consumer Protection Act, 2019 — Sections 2(7), 2(11), 2(47), 34, 35",
+      "Consumer Protection (E-Commerce) Rules, 2020",
+      "Sale of Goods Act, 1930 — Sections 14 to 17",
+    ],
+    timeline:
+      "A complaint must be filed within two years of the cause of action, with condonation available on sufficient cause. Notices ordinarily allow fifteen to thirty days. The Act contemplates disposal within three to five months.",
+    faqs: [
+      {
+        question: "Do I have to send a legal notice before filing a consumer complaint?",
+        answer:
+          "No. The Consumer Protection Act does not require it, and a complaint filed without one is perfectly maintainable. It is usually still worth sending, because many disputes settle when a notice arrives, because the reply discloses the defence, and because it establishes the date from which the other side knew of the defect.",
+      },
+      {
+        question: "Which Commission do I file in?",
+        answer:
+          "Under the 2019 Act, jurisdiction follows the value of the consideration paid for the goods or services, not the amount of compensation claimed. The thresholds have been revised since the Act came into force, so the current notification should be checked rather than assumed — filing in the wrong Commission costs months.",
+      },
+      {
+        question: "I bought the goods for my business. Am I still a consumer?",
+        answer:
+          "Generally not. Section 2(7) excludes goods or services obtained for a commercial purpose, which keeps most business-to-business disputes outside the Act. The exception is where the goods are used exclusively for earning a livelihood by means of self-employment. Where the exclusion applies, the remedy lies in a civil suit or arbitration instead.",
+      },
+    ],
+    order: 38,
+  },
+  {
+    slug: "legal-notice-partnership-dispute",
+    parentSlug: "legal-notice-drafting-reply",
+    title: "Legal Notice in a Partnership Dispute",
+    seoTitle: "Partnership Dispute Legal Notice",
+    h1: "Legal Notice for Dissolution or Accounts of a Partnership",
+    shortTitle: "Partnership notice",
+    metaDescription:
+      "Notice of dissolution, or demanding accounts and the exclusion to stop. Why an unregistered firm cannot sue, and what that changes. Call +91-9899686318.",
+    keywords: [
+      "partnership dissolution notice",
+      "legal notice partner dispute",
+      "suit for accounts partnership",
+      "unregistered firm Section 69",
+      "LLP partner dispute notice",
+    ],
+    intro:
+      "Partnership disputes turn on one procedural point more than any other. Section 69 of the Partnership Act bars an unregistered firm, and a partner of one, from suing to enforce a contractual right — but it expressly preserves the suit for dissolution and for accounts of a dissolved firm. That exception shapes what the notice should ask for.",
+    whoFor: [
+      "Partners excluded from the business, the premises or the accounts",
+      "Partners wishing to dissolve a partnership at will",
+      "Retiring partners whose capital and share have not been settled",
+      "LLP partners in dispute over contribution, profits or management",
+    ],
+    whatWeDo: [
+      "Advise on the registration position and what it permits you to claim",
+      "Draft notice of dissolution of a partnership at will under Section 43",
+      "Notice demanding accounts, inspection of books and the retiring partner's share",
+      "Injunction applications to restrain operation of accounts or disposal of firm property",
+      "Proceedings before the NCLT where the vehicle is an LLP",
+    ],
+    process: [
+      {
+        title: "Check the deed and the registration",
+        detail:
+          "Whether the firm is registered, whether the partnership is at will, and what the deed says about retirement, notice and valuation. Each answer changes the notice substantially.",
+      },
+      {
+        title: "Secure the books and the bank",
+        detail:
+          "A partner excluded from the business is usually excluded from the records at the same time. Notice should demand inspection, and where accounts are being operated unilaterally an injunction should follow quickly.",
+      },
+      {
+        title: "Dissolution and accounts together",
+        detail:
+          "Where registration is in doubt, a notice and suit framed as dissolution and accounts falls within the Section 69(3) exception, where a claim framed as breach of the deed may not.",
+      },
+    ],
+    statutes: [
+      "Indian Partnership Act, 1932 — Sections 43, 48, 69",
+      "Limited Liability Partnership Act, 2008 — Sections 23, 43, 63",
+      "Specific Relief Act, 1963 — Sections 37, 38",
+    ],
+    timeline:
+      "A partnership at will dissolves from the date stated in the notice. A suit for accounts is subject to a three-year limitation from dissolution. Contested accounts proceedings commonly run for years, which is why interim protection matters.",
+    faqs: [
+      {
+        question: "Our firm is not registered. Can I sue my partner?",
+        answer:
+          "Not to enforce a right arising from the partnership contract — Section 69 bars that. But Section 69(3) expressly preserves a suit for dissolution of the firm and for accounts of a dissolved firm, and the realisation of the property of a dissolved firm. In practice that means an unregistered firm's partner frames the claim as dissolution and accounts rather than as breach of the deed.",
+      },
+      {
+        question: "How do I dissolve a partnership at will?",
+        answer:
+          "By written notice to all the other partners under Section 43, stating the intention to dissolve. The firm dissolves from the date mentioned in the notice, or from the date of its communication if no date is given. There is no court order required and no ground needs to be shown — the right is absolute, which is precisely why so many deeds convert a partnership at will into one for a fixed term.",
+      },
+      {
+        question: "My partner has locked me out and is operating the bank account alone. What first?",
+        answer:
+          "An injunction, before anything else. A notice demanding accounts is necessary but slow, and the money in the firm's account can be gone within a week. An application to restrain unilateral operation of the account and disposal of firm property, supported by the bank mandate and the deed, is the step that preserves something to take accounts of.",
+      },
+    ],
+    order: 39,
+  },
+
+  {
+    slug: "cheque-bounce-compounding-settlement",
+    parentSlug: "cheque-bounce-section-138",
+    title: "Compounding and Settlement in a Cheque Bounce Case",
+    seoTitle: "Cheque Bounce Settlement Lawyers",
+    h1: "Compounding and Settling a Section 138 Case",
+    shortTitle: "Compounding",
+    metaDescription:
+      "Section 138 is compoundable at any stage, and the earlier it is done the less it costs. The graded costs scale and how settlements are recorded. Call +91-9899686318.",
+    keywords: [
+      "cheque bounce compounding",
+      "Section 138 settlement",
+      "compounding of offence 147 NI Act",
+      "cheque bounce case settlement",
+      "quash 138 complaint settlement",
+    ],
+    intro:
+      "A Section 138 offence is compoundable under Section 147, and the Supreme Court has laid down a graded scale of costs that rises the longer the accused waits — which is a deliberate incentive to settle early. Most cheque bounce matters end this way rather than in conviction, and handling the settlement properly matters as much as defending it.",
+    whoFor: [
+      "Drawers who accept the liability and want the proceeding to end",
+      "Payees who would rather have the money than a conviction",
+      "Parties settling several cheques or several complaints together",
+      "Accused seeking quashing on the basis of a settlement already performed",
+    ],
+    whatWeDo: [
+      "Negotiate the amount, the instalments and the security for performance",
+      "Draft settlement terms that survive a default on the instalments",
+      "File the compounding application with the complainant's consent",
+      "Apply for quashing under Section 528 BNSS where the settlement is complete",
+      "Advise on the costs the court is likely to impose at the stage reached",
+    ],
+    process: [
+      {
+        title: "Fix the number, and the consequence of default",
+        detail:
+          "A settlement for less than the cheque amount is common and perfectly permissible. What matters is what happens if an instalment is missed — without a default clause reviving the complaint, the payee loses both the case and the money.",
+      },
+      {
+        title: "Record it where the court can see it",
+        detail:
+          "Terms filed before the court, or an award through mediation, are enforceable in a way that a private agreement is not. Payment should be traceable and referenced to the cheque and complaint numbers.",
+      },
+      {
+        title: "Compound, or quash",
+        detail:
+          "With the complainant's consent the offence is compounded and the accused acquitted. Where the settlement is performed and the complainant cooperates, quashing is the cleaner route.",
+      },
+    ],
+    statutes: [
+      "Negotiable Instruments Act, 1881 — Sections 138, 143, 147",
+      "Bharatiya Nagarik Suraksha Sanhita, 2023 — Sections 528, 359",
+      "Legal Services Authorities Act, 1987 — Section 21, for Lok Adalat awards",
+    ],
+    timeline:
+      "Compounding is available at any stage, including in appeal. The costs the court imposes rise with the stage, which is why settlement in the first few hearings is materially cheaper than settlement after evidence.",
+    faqs: [
+      {
+        question: "Can a cheque bounce case be settled at any stage?",
+        answer:
+          "Yes. Section 147 makes every offence under the Act compoundable, and the Supreme Court has held that compounding is permissible even at the appellate stage. What changes with time is cost: the court applies a graded scale under which the accused pays an increasing percentage of the cheque amount as costs the later the settlement comes, expressly to discourage dragging the matter out.",
+      },
+      {
+        question: "Can we settle for less than the cheque amount?",
+        answer:
+          "Yes. The parties are free to agree any figure, and settlements at a discount are routine where recovery is otherwise doubtful. The real risk is not the discount but the instalments — a settlement performed in part and then abandoned leaves the payee worse off than before, so the terms must revive the complaint on default and should be recorded before the court.",
+      },
+      {
+        question: "The accused has paid. Does the case end automatically?",
+        answer:
+          "No. Payment alone does not end a criminal proceeding. The complainant must consent to compounding and an application must be made, or the parties must move for quashing on the basis of the settlement. Until one of those happens the complaint remains on the file and the accused remains on bail conditions.",
+      },
+    ],
+    order: 40,
+  },
+  {
+    slug: "cheque-bounce-appeal-and-revision",
+    parentSlug: "cheque-bounce-section-138",
+    title: "Appeal and Revision in a Cheque Bounce Case",
+    seoTitle: "Cheque Bounce Appeal Lawyers",
+    h1: "Appeal and Revision against a Section 138 Conviction",
+    shortTitle: "Appeal",
+    metaDescription:
+      "Thirty days to appeal a Section 138 conviction, and the deposit the appellate court may require before suspending sentence. Call +91-9899686318.",
+    keywords: [
+      "cheque bounce appeal",
+      "Section 138 conviction appeal",
+      "appeal against cheque bounce order",
+      "Section 148 NI Act deposit",
+      "revision 138 acquittal",
+    ],
+    intro:
+      "An appeal against a Section 138 conviction must be filed within thirty days, and the appellate court may order the appellant to deposit a minimum of twenty per cent of the compensation awarded as a condition of suspending the sentence. That deposit requirement, introduced by Section 148, is usually the decisive practical consideration.",
+    whoFor: [
+      "Convicted drawers appealing sentence, compensation or both",
+      "Complainants appealing an acquittal",
+      "Parties seeking suspension of sentence pending appeal",
+      "Those who missed the appeal period and need condonation",
+    ],
+    whatWeDo: [
+      "File the appeal with the application for suspension of sentence and bail",
+      "Argue against, or minimise, the Section 148 deposit",
+      "Appeal or revise an acquittal, including the leave requirement where it applies",
+      "Seek condonation where the period has expired, on an explained delay",
+      "Advise realistically on whether an appeal is worth bringing at all",
+    ],
+    process: [
+      {
+        title: "File within thirty days",
+        detail:
+          "The period runs from the date of the order. Condonation is available on sufficient cause but is discretionary, and the explanation must cover every day of the delay rather than the period generally.",
+      },
+      {
+        title: "The twenty per cent",
+        detail:
+          "Section 148 permits the appellate court to direct a deposit of not less than twenty per cent of the compensation as a condition of suspending sentence. It is ordinarily directed rather than waived, and the money is released to the complainant.",
+      },
+      {
+        title: "Identify the ground honestly",
+        detail:
+          "The presumption under Section 139 operates against the drawer and is rebutted on a preponderance of probabilities. Appeals that simply re-argue the facts rarely succeed; those on the validity of the notice, service, or the identity of the liability do better.",
+      },
+    ],
+    statutes: [
+      "Negotiable Instruments Act, 1881 — Sections 138, 139, 148",
+      "Bharatiya Nagarik Suraksha Sanhita, 2023 — appeal and revision provisions",
+      "Limitation Act, 1963 — Section 5",
+    ],
+    timeline:
+      "Thirty days to appeal. Suspension of sentence is ordinarily decided at the first hearing, subject to the deposit. The appeal itself commonly takes one to three years.",
+    faqs: [
+      {
+        question: "How long do I have to appeal a cheque bounce conviction?",
+        answer:
+          "Thirty days from the date of the order. Delay can be condoned on sufficient cause under Section 5 of the Limitation Act, but the explanation has to account for the whole period, not merely assert that the appellant was unwell or was arranging funds. The safer course is to file within time and argue the merits afterwards.",
+      },
+      {
+        question: "Do I have to deposit money to appeal?",
+        answer:
+          "Not to file the appeal, but in practice yes to stay out of custody. Section 148 allows the appellate court to direct the appellant to deposit a minimum of twenty per cent of the compensation awarded, as a condition of suspending the sentence, and that direction is the norm rather than the exception. The amount can be released to the complainant during the appeal.",
+      },
+      {
+        question: "Can the complainant appeal an acquittal?",
+        answer:
+          "Yes. A complainant in a cheque bounce case may appeal against acquittal, subject to the leave requirement the procedural code imposes. Appellate courts are slower to reverse an acquittal than a conviction, so the appeal is usually worth bringing only where the acquittal turns on a point of law — the validity of the notice, or the construction of the presumption — rather than on appreciation of evidence.",
+      },
+    ],
+    order: 41,
+  },
+
+  {
+    slug: "employment-contract-drafting-review",
+    parentSlug: "labour-court-employment-disputes",
+    title: "Employment Contract Drafting and Review",
+    seoTitle: "Employment Contract Lawyers Delhi",
+    h1: "Drafting and Reviewing Employment Contracts",
+    shortTitle: "Contracts",
+    metaDescription:
+      "Notice periods, non-competes that are void under Section 27, garden leave and bonds. What holds up in an Indian court and what does not. Call +91-9899686318.",
+    keywords: [
+      "employment contract lawyer India",
+      "non compete clause India validity",
+      "employment bond enforceability",
+      "appointment letter drafting",
+      "Section 27 Indian Contract Act",
+    ],
+    intro:
+      "A great many Indian employment contracts contain clauses that are simply unenforceable, copied from jurisdictions where they work. A post-termination non-compete is void under Section 27 of the Contract Act however carefully it is drafted, and a training bond is enforceable only to the extent of a genuine pre-estimate of actual loss.",
+    whoFor: [
+      "Employers standardising appointment letters across a growing headcount",
+      "Companies whose templates were drafted abroad or inherited",
+      "Senior hires negotiating notice, severance and restrictive covenants",
+      "Employers enforcing, or employees resisting, a bond or a non-compete",
+    ],
+    whatWeDo: [
+      "Draft appointment letters, senior employment agreements and consultancy agreements",
+      "Review restrictive covenants for enforceability rather than copying them forward",
+      "Advise on notice, garden leave, severance and the recovery of training costs",
+      "Align contracts with the shops and establishments and labour legislation that applies",
+      "Act on enforcement and on defence where a covenant is invoked",
+    ],
+    process: [
+      {
+        title: "Separate what survives termination",
+        detail:
+          "Confidentiality and non-solicitation of customers survive and are enforceable within reason. A restraint on taking up competing employment does not, and including it weakens the clauses that would otherwise work.",
+      },
+      {
+        title: "Price the bond honestly",
+        detail:
+          "A bond recovering actual, demonstrable training cost over a reasonable period can be enforced as liquidated damages. A round figure bearing no relation to cost is a penalty and is not recoverable under Section 74.",
+      },
+      {
+        title: "Match the contract to the statute",
+        detail:
+          "Notice, leave, working hours and termination are governed by the applicable shops and establishments Act and, for workmen, by the Industrial Disputes Act. A contract cannot contract below the statutory floor.",
+      },
+    ],
+    statutes: [
+      "Indian Contract Act, 1872 — Sections 27, 73, 74",
+      "Industrial Disputes Act, 1947 — Sections 2(s), 25F",
+      "Industrial Employment (Standing Orders) Act, 1946",
+    ],
+    timeline:
+      "A template set is ordinarily drafted and settled in two to three weeks. Enforcement of a covenant is usually attempted by injunction, which is decided in weeks rather than months.",
+    faqs: [
+      {
+        question: "Is a non-compete clause enforceable in India?",
+        answer:
+          "During employment, yes. After it ends, no. Section 27 of the Indian Contract Act voids every agreement in restraint of trade, and Indian courts have consistently refused to enforce post-termination non-competes regardless of how narrowly they are drawn in time or geography. What does survive is confidentiality, and non-solicitation of customers and employees where it is reasonable.",
+      },
+      {
+        question: "Can we recover training costs through an employment bond?",
+        answer:
+          "To the extent the cost is real and can be shown. A bond framed as a genuine pre-estimate of the employer's actual expenditure — a named course, a documented fee, amortised over a reasonable service period — is treated as liquidated damages and is recoverable. A flat figure with no connection to expenditure is a penalty under Section 74 and courts award only proven loss.",
+      },
+      {
+        question: "Does the contract override the labour legislation?",
+        answer:
+          "No. Where the employee is a workman within Section 2(s) of the Industrial Disputes Act, the statutory protections on notice, retrenchment compensation and the manner of termination apply regardless of what the contract says, and a clause purporting to waive them is ineffective. Designation does not decide the question — the nature of the duties does.",
+      },
+    ],
+    order: 42,
+  },
+  {
+    slug: "retrenchment-layoff-compliance",
+    parentSlug: "labour-court-employment-disputes",
+    title: "Retrenchment and Layoff Compliance",
+    seoTitle: "Retrenchment Compliance Lawyers",
+    h1: "Retrenchment, Layoff and Closure Compliance",
+    shortTitle: "Retrenchment",
+    metaDescription:
+      "Section 25F notice, compensation and the last-in-first-out rule. Where government permission is required, and what happens without it. Call +91-9899686318.",
+    keywords: [
+      "retrenchment compliance India",
+      "Section 25F retrenchment compensation",
+      "layoff rules India",
+      "last in first out retrenchment",
+      "closure permission Section 25O",
+    ],
+    intro:
+      "Retrenchment of a workman is lawful only if three conditions are met before it takes effect: one month's notice or wages in lieu, compensation of fifteen days' average pay for every completed year, and notice to the appropriate government. A retrenchment carried out without them is void, and the remedy is ordinarily reinstatement with back wages.",
+    whoFor: [
+      "Employers reducing headcount, closing a unit or restructuring",
+      "Companies crossing the hundred-workman threshold where permission is required",
+      "Workmen retrenched without notice or compensation",
+      "Employers facing an industrial dispute over a completed retrenchment",
+    ],
+    whatWeDo: [
+      "Advise which employees are workmen and therefore within the protection",
+      "Compute compensation and continuous service under Section 25B",
+      "Prepare the Section 25F notice and the filings to the appropriate government",
+      "Apply for permission under Chapter VB where the establishment is covered",
+      "Represent either side in conciliation and before the labour court or tribunal",
+    ],
+    process: [
+      {
+        title: "Identify who is protected",
+        detail:
+          "Only a workman within Section 2(s) attracts these provisions, and the test is the nature of the duties rather than the job title. A manager in name who supervises nobody is frequently a workman in law.",
+      },
+      {
+        title: "Follow last in, first out",
+        detail:
+          "Section 25G requires the employer to retrench the most recently employed workman in the category first, and to record reasons for departing from it. Selecting by performance without recording reasons is the commonest ground on which a retrenchment is set aside.",
+      },
+      {
+        title: "Check whether permission is needed",
+        detail:
+          "Establishments above the statutory threshold require prior permission from the appropriate government under Chapter VB for retrenchment, layoff or closure. Proceeding without permission renders the action illegal irrespective of compensation paid.",
+      },
+    ],
+    statutes: [
+      "Industrial Disputes Act, 1947 — Sections 25B, 25F, 25G, 25N, 25O",
+      "Industrial Employment (Standing Orders) Act, 1946",
+      "Payment of Gratuity Act, 1972 — Section 4",
+    ],
+    timeline:
+      "Section 25F requires one month's notice. Chapter VB permission applications are decided within the statutory period, in practice several months. An industrial dispute over an unlawful retrenchment commonly takes years, which is why compliance is cheaper than litigation.",
+    faqs: [
+      {
+        question: "How much retrenchment compensation is payable?",
+        answer:
+          "Fifteen days' average pay for every completed year of continuous service, or any part of a year in excess of six months, under Section 25F. Continuous service is computed under Section 25B, and an employee who has worked 240 days in the preceding twelve months qualifies. This is separate from, and in addition to, gratuity and notice pay.",
+      },
+      {
+        question: "Is resignation under pressure a retrenchment?",
+        answer:
+          "It can be. Where a resignation is procured by coercion or the employee is given no genuine choice, labour courts have treated it as termination by the employer and applied the retrenchment provisions. The surrounding correspondence usually decides it, which is why a resignation accepted in circumstances of pressure is a weak foundation for a headcount reduction.",
+      },
+      {
+        question: "What happens if we retrench without following Section 25F?",
+        answer:
+          "The retrenchment is void, not merely irregular, and the usual consequence on an industrial dispute is an order of reinstatement with continuity of service and back wages. Paying the compensation afterwards does not cure it, because the section requires payment before the retrenchment takes effect. The cost of getting this wrong is ordinarily far higher than the compensation itself.",
+      },
+    ],
+    order: 43,
+  },
 ];
 
 export const getSubServices = (): SubService[] =>
