@@ -1119,6 +1119,546 @@ export const practiceSupport: PracticeSupport[] = [
     ],
     order: 12,
   },
+
+  // --------------------------------------------- W7-08: Month 4, 6 pages
+  //
+  // Two of these fill practice areas that had no supporting page at all
+  // (labour and employment, intellectual property). Two answer queries the
+  // search data shows arriving and landing nowhere useful — "section 17 of
+  // arbitration and conciliation act" at position 53 on 26 impressions, and
+  // "interim relief" at 26.7. One pairs with the STK-1 notice page built in
+  // W6-01, which tells a reader their company can be restored but had no page
+  // explaining how.
+  {
+    slug: "section-17-interim-relief-tribunal",
+    parentSlug: "arbitration-alternative-dispute-resolution",
+    title: "Interim Relief from the Tribunal under Section 17",
+    seoTitle: "Section 17 Interim Relief",
+    h1: "Interim Relief from the Arbitral Tribunal under Section 17",
+    shortTitle: "Section 17 relief",
+    metaDescription:
+      "Once the tribunal is constituted, Section 9 closes and Section 17 opens. The same powers as a court, and an order enforceable as a decree.",
+    keywords: [
+      "Section 17 arbitration interim relief",
+      "tribunal interim order enforcement",
+      "Section 9 vs Section 17",
+      "interim measures arbitral tribunal",
+    ],
+    provision: "Section 17, Arbitration and Conciliation Act, 1996",
+    intro:
+      "Section 17 gives the arbitral tribunal the same power to grant interim measures that a court has under Section 9, and since the 2015 amendment an order under it is enforceable in the same manner as an order of the court. The practical consequence is that once the tribunal exists, it — and not the court — is where an application for protection belongs.",
+    whenToAct:
+      "As soon as the tribunal is constituted, and before the asset or the status quo you are protecting has moved. Section 9(3) bars the court from entertaining an application once the tribunal is in place unless the Section 17 remedy would not be efficacious, so an application filed in the wrong forum simply loses time.",
+    whatWeDo: [
+      "Applications to the tribunal for security for the claim, injunction or preservation of property",
+      "Applications for interim payment and for appointment of a receiver",
+      "Enforcement of a Section 17 order as if it were an order of the court",
+      "Applications under Section 9 where the tribunal is not yet constituted, and the transition between the two",
+      "Opposing interim applications, including on the ground that the relief pre-judges the award",
+      "Appeals under Section 37(2)(b) against an order granting or refusing relief",
+    ],
+    weNeedFromYou: [
+      "The arbitration agreement and the notice invoking arbitration",
+      "The order constituting the tribunal, or the correspondence appointing it",
+      "Evidence of the asset, the threatened dealing with it, and the date you learned of it",
+      "Any Section 9 application already filed, and the order on it",
+      "The financial position of the other side, where security is the relief sought",
+    ],
+    process: [
+      {
+        title: "Confirm the tribunal is seized",
+        detail:
+          "Section 17 is available only once the tribunal is constituted and until the award is made. Before constitution the application is under Section 9; after the award, enforcement of the award itself is the remedy.",
+      },
+      {
+        title: "Ask for something the tribunal can give",
+        detail:
+          "The tribunal's powers mirror Section 9 but bind only the parties before it. An order affecting a third party — a bank, a purchaser, a registrar — is frequently better sought from the court, and that is one of the situations in which Section 9(3) still permits it.",
+      },
+      {
+        title: "Enforce it as a decree",
+        detail:
+          "Since 2015 an order under Section 17 is enforceable as an order of the court under the Code of Civil Procedure, and breach is dealt with as contempt. That is what converts the tribunal's order from a direction into a remedy.",
+      },
+    ],
+    forum: [
+      "The arbitral tribunal, once constituted",
+      "The court under Section 9 before constitution, or where Section 17 relief would not be efficacious",
+      "The High Court or the court of appeal under Section 37(2)(b)",
+    ],
+    timeline:
+      "Tribunals ordinarily hear interim applications within weeks and frequently at the first procedural hearing. Enforcement of the order follows the execution timeline of the court in which it is enforced.",
+    costDrivers: [
+      "Whether the tribunal is already constituted or a Section 11 application is needed first",
+      "The number of assets and jurisdictions involved",
+      "Whether third parties must be bound, which may require a parallel court application",
+      "Whether the order is complied with or has to be enforced",
+    ],
+    faqs: [
+      {
+        question: "What is the difference between Section 9 and Section 17?",
+        answer:
+          "They grant the same interim powers; the difference is who exercises them and when. Section 9 is an application to the court, available before the arbitration begins, during it, and after the award but before enforcement. Section 17 is an application to the tribunal and is available only between constitution and the award. Section 9(3) bars the court from entertaining an application once the tribunal is constituted unless it finds that the Section 17 remedy would not be efficacious — so after constitution, the tribunal is the default forum.",
+      },
+      {
+        question: "Can a Section 17 order actually be enforced?",
+        answer:
+          "Yes. Before the 2015 amendment it could not be directly enforced, which was the main criticism of the provision. Section 17(2) now makes an order of the tribunal enforceable in the same manner as an order of the court under the Code of Civil Procedure, and non-compliance is dealt with as contempt. That change is why the provision is now used rather than bypassed.",
+      },
+      {
+        question: "We need an order against the other side's bank. Can the tribunal give it?",
+        answer:
+          "Not directly. The tribunal's jurisdiction comes from the arbitration agreement and binds only the parties to it, so an order operating against a bank, a sub-registrar or a purchaser is beyond it. That is one of the clearer cases in which Section 17 relief would not be efficacious, and a Section 9 application to the court remains available notwithstanding that the tribunal is constituted.",
+      },
+    ],
+    readAlso: [
+      { label: "Section 9 interim relief", href: "/practice-areas/arbitration-alternative-dispute-resolution/section-9-interim-relief" },
+      { label: "Section 9 interim relief guide", href: "/guides/section-9-interim-relief-guide" },
+    ],
+    order: 13,
+  },
+  {
+    slug: "section-37-appeals-arbitration",
+    parentSlug: "arbitration-alternative-dispute-resolution",
+    title: "Appeals under Section 37",
+    seoTitle: "Section 37 Arbitration Appeals",
+    h1: "Appeals under Section 37 of the Arbitration Act",
+    shortTitle: "Section 37 appeal",
+    metaDescription:
+      "Only the orders Section 37 lists are appealable, and nothing else is. Which orders qualify, the period, and the limits on interference.",
+    keywords: [
+      "Section 37 arbitration appeal",
+      "appeal against Section 34 order",
+      "appealable orders arbitration",
+      "arbitration appeal limitation",
+    ],
+    provision: "Section 37, Arbitration and Conciliation Act, 1996",
+    intro:
+      "Section 37 is exhaustive. An appeal lies only from the orders it lists — refusing to refer parties to arbitration, granting or refusing interim measures, and setting aside or refusing to set aside an award — and from nothing else. A great deal of time is lost appealing orders that are not appealable at all.",
+    whenToAct:
+      "Immediately on the order. The Arbitration Act prescribes no period, so the Limitation Act applies and the period is ordinarily ninety days for an appeal to the High Court, but the Supreme Court has repeatedly held that condonation in arbitration appeals is to be approached strictly given the Act's object of speed.",
+    whatWeDo: [
+      "Advise whether the order is appealable under Section 37 at all",
+      "Appeals against orders setting aside, or refusing to set aside, an award under Section 34",
+      "Appeals against the grant or refusal of interim measures under Sections 9 and 17",
+      "Appeals against refusal to refer the parties to arbitration under Section 8",
+      "Applications for stay of the award pending appeal, and for the deposit that usually accompanies it",
+      "Resisting appeals, including on maintainability",
+    ],
+    weNeedFromYou: [
+      "The impugned order and the date it was pronounced and received",
+      "The award and the Section 34 petition, where the appeal arises from a challenge",
+      "The arbitration agreement and the record before the court below",
+      "Any stay already operating, and its terms",
+      "Whether any part of the award has been satisfied",
+    ],
+    process: [
+      {
+        title: "Test maintainability first",
+        detail:
+          "Orders on procedure, on the tribunal's jurisdiction under Section 16(2), and refusing to condone delay in a Section 34 petition have all been held non-appealable at various points. An appeal against a non-appealable order is dismissed without reaching the merits.",
+      },
+      {
+        title: "Frame it as a question of law",
+        detail:
+          "The appellate court does not re-appreciate evidence. Interference is confined to whether the court below applied the correct standard under Section 34 — patent illegality, conflict with public policy — and not to whether the award was right.",
+      },
+      {
+        title: "Deal with the stay separately",
+        detail:
+          "An appeal does not stay the award. Where enforcement is proceeding, a separate application is needed and the court will ordinarily require a deposit proportionate to the award as a condition.",
+      },
+    ],
+    forum: [
+      "The court authorised by law to hear appeals from the court that passed the order",
+      "The High Court, where the Section 34 petition was decided by a single judge of that court",
+      "The Supreme Court under Article 136, by special leave only",
+    ],
+    timeline:
+      "Ninety days is the ordinary period for an appeal to the High Court. Hearing commonly takes one to three years, which is why the stay application decided at admission is frequently the commercially significant part.",
+    costDrivers: [
+      "Whether maintainability is contested",
+      "The size of the award, which drives the deposit required for a stay",
+      "Whether the record below is voluminous",
+      "Whether the matter proceeds further by special leave",
+    ],
+    faqs: [
+      {
+        question: "Which orders can be appealed under Section 37?",
+        answer:
+          "Only those the section lists: an order refusing to refer parties to arbitration under Section 8, an order granting or refusing interim measures under Section 9, an order of the tribunal granting or refusing interim measures under Section 17, an order setting aside or refusing to set aside an award under Section 34, and an order accepting a plea that the tribunal has no jurisdiction under Section 16(2) or (3). The list is exhaustive — no second appeal lies, though recourse to the Supreme Court by special leave is preserved.",
+      },
+      {
+        question: "How long do I have to file a Section 37 appeal?",
+        answer:
+          "The Act is silent, so the Limitation Act supplies the period — ordinarily ninety days for an appeal to a High Court and thirty days to a district court, depending on the forum. Condonation is available in principle but the Supreme Court has said it must be approached strictly in arbitration matters, because a liberal approach defeats the Act's purpose of expedition. Filing in time is considerably safer than relying on condonation.",
+      },
+      {
+        question: "Will the appellate court look at the merits of the award again?",
+        answer:
+          "No. The appellate jurisdiction under Section 37 is narrower even than the jurisdiction under Section 34, which is itself not an appeal on merits. The question is whether the court below correctly applied the limited grounds in Section 34 — patent illegality on the face of the award, conflict with the public policy of India, a party unable to present its case. Re-appreciation of evidence is outside the scope, and an appeal framed that way does not succeed.",
+      },
+    ],
+    readAlso: [
+      { label: "Setting aside an award under Section 34", href: "/practice-areas/arbitration-alternative-dispute-resolution/section-34-setting-aside-award" },
+      { label: "Enforcing an arbitral award", href: "/guides/enforcing-arbitral-award-india" },
+    ],
+    order: 14,
+  },
+  {
+    slug: "financial-creditor-petition-section-7",
+    parentSlug: "insolvency-bankruptcy",
+    title: "Financial Creditor Petitions under Section 7",
+    seoTitle: "Section 7 Financial Creditor",
+    h1: "Financial Creditor Petitions under Section 7",
+    shortTitle: "Section 7 petition",
+    metaDescription:
+      "A financial creditor needs only default, not a dispute-free debt. Why Section 7 is admitted where Section 9 is not, and what defeats it.",
+    keywords: [
+      "Section 7 IBC petition",
+      "financial creditor insolvency",
+      "default NCLT admission",
+      "financial debt definition IBC",
+    ],
+    provision: "Sections 5(7), 5(8) and 7, Insolvency and Bankruptcy Code, 2016",
+    intro:
+      "A financial creditor is in a materially stronger position than an operational creditor. Section 7 requires proof of a financial debt and of default, and that is all — there is no demand notice, no ten-day wait, and no defence of pre-existing dispute. That asymmetry is deliberate, and it is why the great majority of admitted petitions are brought under Section 7.",
+    whenToAct:
+      "Once default has occurred and the threshold is crossed. Limitation runs from the date of default under Article 137, and an acknowledgement of debt in a balance sheet or a one-time settlement proposal restarts it — a point that decides a large number of these petitions.",
+    whatWeDo: [
+      "Advise whether the debt is a financial debt within Section 5(8), which excludes a great many commercial advances",
+      "File and argue the Section 7 petition, with the record of default from an information utility or other evidence",
+      "Defend corporate debtors, principally on limitation, on the character of the debt and on the fact of default",
+      "Represent financial creditors on the committee of creditors once the process begins",
+      "Advise on homebuyer petitions and the threshold that applies to allottees",
+      "Settlement and withdrawal under Section 12A",
+    ],
+    weNeedFromYou: [
+      "The loan or facility agreement, and the security documents",
+      "The statement of account showing disbursement and default",
+      "Any acknowledgement of the debt — balance sheet entry, settlement proposal, confirmation of accounts",
+      "The record of default, where an information utility has been used",
+      "Details of any parallel SARFAESI or DRT proceeding",
+    ],
+    process: [
+      {
+        title: "Establish that the debt is financial",
+        detail:
+          "Section 5(8) requires a disbursement against the consideration for the time value of money. A trade advance, a security deposit or an inter-corporate transfer without interest frequently fails that test, and the petition is then not maintainable under Section 7 at all.",
+      },
+      {
+        title: "Prove default, not dispute",
+        detail:
+          "The Adjudicating Authority asks only whether a default has occurred and whether the application is complete. The corporate debtor's grievances about the underlying transaction are, unlike in a Section 9 petition, largely irrelevant.",
+      },
+      {
+        title: "Meet limitation head on",
+        detail:
+          "Article 137 gives three years from default. Because most of these debts are old, the petition usually stands or falls on whether an acknowledgement within the period restarted it — and a balance sheet entry is capable of doing so.",
+      },
+    ],
+    forum: [
+      "National Company Law Tribunal, bench having jurisdiction over the registered office",
+      "National Company Law Appellate Tribunal on appeal",
+      "The Supreme Court under Section 62, on a question of law",
+    ],
+    timeline:
+      "Admission commonly takes a few months. The resolution process runs to a statutory outer limit of three hundred and thirty days including litigation, though in practice it frequently exceeds it.",
+    costDrivers: [
+      "Whether the character of the debt is contested",
+      "Whether limitation is in issue and how much documentary history must be assembled",
+      "Whether the creditor will sit on, or chair, the committee of creditors",
+      "Whether the matter proceeds to the Appellate Tribunal",
+    ],
+    faqs: [
+      {
+        question: "Why is a Section 7 petition easier to get admitted than a Section 9 petition?",
+        answer:
+          "Because the defence of pre-existing dispute is not available. An operational creditor's petition under Section 9 fails if the corporate debtor shows a plausible dispute raised before the demand notice. A financial creditor under Section 7 need prove only a financial debt and a default — the Supreme Court has held that once those are established the Authority has little discretion to refuse admission. There is also no demand notice requirement and no ten-day waiting period.",
+      },
+      {
+        question: "Is every loan a financial debt?",
+        answer:
+          "No, and this is the commonest reason a Section 7 petition fails. Section 5(8) requires a disbursement against the consideration for the time value of money — in substance, lending for a return. Interest-free inter-corporate deposits, trade advances, security deposits and amounts paid under a commercial contract have all been held not to qualify in various circumstances. Where the debt is not financial, the creditor must proceed under Section 9 instead and take on the dispute defence.",
+      },
+      {
+        question: "Our loan defaulted in 2019. Is it time-barred?",
+        answer:
+          "Possibly not. Limitation runs three years from default under Article 137, but Section 18 of the Limitation Act applies, and the Supreme Court has held that an entry in the corporate debtor's audited balance sheet acknowledging the liability restarts the period. A one-time settlement proposal, a confirmation of accounts or part payment can do the same. The documentary history is therefore usually more important to the petition than the default date itself.",
+      },
+    ],
+    readAlso: [
+      { label: "Operational creditor petition", href: "/practice-areas/insolvency-bankruptcy/operational-creditor-petition" },
+      { label: "The CIRP process", href: "/practice-areas/insolvency-bankruptcy/cirp-process-representation" },
+    ],
+    order: 15,
+  },
+  {
+    slug: "posh-inquiry-and-representation",
+    parentSlug: "labour-employment",
+    title: "POSH Inquiries and Representation",
+    seoTitle: "POSH Inquiry Representation",
+    h1: "POSH Complaints, Inquiries and Representation",
+    shortTitle: "POSH inquiry",
+    metaDescription:
+      "Ninety days to complete the inquiry, ten to submit the report. Constituting an ICC, conducting an inquiry, and appearing for either party.",
+    keywords: [
+      "POSH inquiry lawyer",
+      "internal complaints committee inquiry",
+      "POSH Act 2013 compliance",
+      "sexual harassment inquiry India",
+    ],
+    provision:
+      "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+    intro:
+      "A POSH inquiry is a quasi-judicial proceeding with statutory timelines, and most of the orders setting one aside do so on procedure rather than on findings — an improperly constituted committee, no external member, no opportunity to cross-examine, or a report that does not address the evidence. Getting the process right is what makes the outcome defensible.",
+    whenToAct:
+      "On receipt of the complaint. The inquiry must be completed within ninety days and the report submitted within ten days of completion, and the employer must act on the recommendation within sixty days. These are statutory periods, not targets.",
+    whatWeDo: [
+      "Constituting the Internal Committee, including the mandatory external member",
+      "Advising the committee on procedure, evidence and the drafting of the report",
+      "Representing the complainant or the respondent through the inquiry",
+      "Conducting external inquiries where the committee cannot act impartially",
+      "Advising on interim relief during the inquiry under Section 12",
+      "Appeals under Section 18, and writ proceedings where the inquiry was vitiated",
+    ],
+    weNeedFromYou: [
+      "The complaint and any documents filed with it",
+      "The constitution of the Internal Committee and the members' particulars",
+      "The employment records of both parties and the reporting structure",
+      "Any prior complaint, warning or inquiry involving either party",
+      "The organisation's POSH policy and evidence that it was published",
+    ],
+    process: [
+      {
+        title: "Check the committee before the complaint",
+        detail:
+          "The Internal Committee must be headed by a senior woman, must include at least half women, and must include one external member from an NGO or a person familiar with the issues. A committee without the external member is not validly constituted, and its report is liable to be set aside on that ground alone.",
+      },
+      {
+        title: "Run a real inquiry",
+        detail:
+          "Both parties must receive the material against them and have the opportunity to respond and to put questions. Legal practitioners may not represent parties before the committee, but advising behind the scenes on the submissions and the evidence is permitted and is where most of the value lies.",
+      },
+      {
+        title: "Write a report that can survive review",
+        detail:
+          "The report must set out the findings on each allegation and the reasons. A conclusory report is the second most common ground on which an inquiry is quashed, after defective constitution.",
+      },
+    ],
+    forum: [
+      "The Internal Committee constituted by the employer",
+      "The Local Committee, where the employer has fewer than ten workers or the complaint is against the employer",
+      "The appellate forum under Section 18, and the High Court on writ",
+    ],
+    timeline:
+      "Ninety days to complete the inquiry, ten days to submit the report, sixty days for the employer to act. An appeal under Section 18 lies within ninety days of the recommendation.",
+    costDrivers: [
+      "Whether the inquiry is conducted internally with advice, or externally",
+      "The number of witnesses and the volume of electronic evidence",
+      "Whether the committee's constitution is challenged",
+      "Whether the matter proceeds to appeal or writ",
+    ],
+    faqs: [
+      {
+        question: "Can a lawyer represent a party in a POSH inquiry?",
+        answer:
+          "Not before the committee. Rule 7(6) of the POSH Rules expressly bars legal practitioners from representing any party in the proceedings. What is permitted, and what is usually more useful, is advising outside the room — on the written submissions, on what evidence to produce, on the questions to put, and on whether the committee's procedure is itself open to challenge.",
+      },
+      {
+        question: "What happens if the Internal Committee was not properly constituted?",
+        answer:
+          "The inquiry is liable to be set aside. The Act requires a presiding officer who is a senior woman employee, not less than half the members to be women, and at least one member from an NGO or otherwise familiar with the issues. The external member is the requirement most often overlooked, and courts have quashed reports on that basis without examining the findings at all — which means the complaint has to be inquired into again from the beginning.",
+      },
+      {
+        question: "The respondent has resigned. Does the inquiry stop?",
+        answer:
+          "No. The committee may complete the inquiry and make its recommendation, and the employer remains obliged to act on it to the extent it can. Resignation also does not prevent the complainant from pursuing criminal proceedings, which run independently of the POSH process. Closing the file on a resignation is a common error and leaves the employer exposed if the complainant later challenges it.",
+      },
+    ],
+    readAlso: [
+      { label: "POSH complaints and industrial disputes", href: "/services/labour-court-employment-disputes/posh-complaints-industrial-disputes" },
+      { label: "Employment contract drafting and review", href: "/services/labour-court-employment-disputes/employment-contract-drafting-review" },
+    ],
+    order: 16,
+  },
+  {
+    slug: "trademark-opposition-and-rectification",
+    parentSlug: "intellectual-property-rights",
+    title: "Trademark Opposition and Rectification",
+    seoTitle: "Trademark Opposition Lawyers",
+    h1: "Trademark Opposition and Rectification",
+    shortTitle: "TM opposition",
+    metaDescription:
+      "Four months to oppose after advertisement, and the period is not extendable. Opposition, counter-statement, evidence and rectification.",
+    keywords: [
+      "trademark opposition India",
+      "TM rectification petition",
+      "notice of opposition Form TM-O",
+      "trademark objection reply",
+    ],
+    provision: "Sections 21, 47 and 57, Trade Marks Act, 1999",
+    intro:
+      "Opposition is the cheapest point at which a conflicting mark can be stopped, and the window is short and absolute. Four months from the date the mark is advertised in the Trade Marks Journal, with no extension available — after that the only route is rectification, which is slower and harder.",
+    whenToAct:
+      "Within four months of advertisement. Watch services matter here: by the time a business notices a competing mark in the market, the opposition window has usually closed and the remedy has become rectification or a passing-off action instead.",
+    whatWeDo: [
+      "Notice of opposition in Form TM-O, and counter-statements where you are the applicant",
+      "Evidence in support of opposition and in support of the application, by affidavit",
+      "Rectification and cancellation petitions under Sections 47 and 57",
+      "Replies to examination reports and objections under Sections 9 and 11",
+      "Passing-off and infringement proceedings where a mark is already in use",
+      "Hearings before the Registrar and appeals to the High Court",
+    ],
+    weNeedFromYou: [
+      "Evidence of first use — invoices, advertising, packaging, dated and continuous",
+      "Your registration or application particulars and the class",
+      "The Journal citation of the mark opposed, and its application details",
+      "Any cease and desist correspondence already exchanged",
+      "Turnover and advertising spend attributable to the mark",
+    ],
+    process: [
+      {
+        title: "Diarise the advertisement date",
+        detail:
+          "The four months run from advertisement in the Journal, not from when you learned of the mark. The period is not extendable, and an opposition filed late is not taken on file at all.",
+      },
+      {
+        title: "Serve the counter-statement in time",
+        detail:
+          "An applicant who fails to file the counter-statement within two months of receiving the opposition is deemed to have abandoned the application. A very large number of applications are lost this way rather than on merits.",
+      },
+      {
+        title: "Prove use, not intention",
+        detail:
+          "Opposition and rectification both turn on evidence of actual, continuous use. Dated invoices and advertising matter more than declarations, and a gap of five years without use exposes a registration to removal under Section 47.",
+      },
+    ],
+    forum: [
+      "The Registrar of Trade Marks, at the appropriate office",
+      "The High Court, on appeal, following the abolition of the Appellate Board",
+      "The commercial court, for infringement and passing-off",
+    ],
+    timeline:
+      "Four months to oppose. Two months for the counter-statement. Evidence stages run a further several months each, and a contested opposition commonly takes two to four years to a hearing.",
+    costDrivers: [
+      "Whether the matter is contested through all evidence stages or settles",
+      "The volume of use evidence to be compiled and affirmed",
+      "Whether parallel infringement or passing-off proceedings are brought",
+      "Whether the decision is appealed to the High Court",
+    ],
+    faqs: [
+      {
+        question: "How long do I have to oppose a trademark?",
+        answer:
+          "Four months from the date the mark is advertised in the Trade Marks Journal. The period is fixed by Section 21 and is not extendable — unlike most timelines in Indian trade mark practice, this one admits of no condonation. Once it passes, the mark proceeds to registration and the only routes left are rectification under Sections 47 or 57, or an action for passing off if you have prior use.",
+      },
+      {
+        question: "What is the difference between opposition and rectification?",
+        answer:
+          "Opposition happens before registration and stops the mark proceeding. Rectification happens after registration and asks for an existing entry to be removed or varied — either because the registration was wrongly made, or because the mark has not been used for a continuous period of five years and three months. Opposition is faster, cheaper and does not require you to displace a registered proprietor, which is why the four-month window is worth monitoring for.",
+      },
+      {
+        question: "The applicant has not filed a counter-statement. What happens?",
+        answer:
+          "The application is deemed abandoned. Section 21(2) requires the applicant to send a counter-statement within two months of receiving the notice of opposition, and failure to do so results in abandonment without any consideration of the merits. From the opponent's side this is the cleanest possible outcome, and from the applicant's it is an entirely avoidable loss — the deadline is the single most important date in the proceeding.",
+      },
+    ],
+    readAlso: [
+      { label: "Intellectual property rights", href: "/practice-areas/intellectual-property-rights" },
+      { label: "Legal notice for breach of contract", href: "/services/legal-notice-drafting-reply/legal-notice-breach-of-contract" },
+    ],
+    order: 17,
+  },
+  {
+    slug: "restoration-of-struck-off-company",
+    parentSlug: "corporate-commercial",
+    title: "Restoration of a Struck Off Company",
+    seoTitle: "Restore Struck Off Company NCLT",
+    h1: "Restoring a Struck Off Company under Section 252",
+    shortTitle: "Restoration",
+    metaDescription:
+      "Three years to appeal a strike off to the NCLT, and the directors stay liable meanwhile. What the Tribunal requires, and what it costs.",
+    keywords: [
+      "restoration of struck off company",
+      "Section 252 NCLT appeal",
+      "revival of company name",
+      "STK-7 strike off restoration",
+    ],
+    provision: "Section 252, Companies Act, 2013",
+    intro:
+      "A company struck off under Section 248 is dissolved, its bank accounts become inoperable and its directors face disqualification — but the name can be restored by the National Company Law Tribunal within three years. The application succeeds where the company can show it was in fact carrying on business, or that restoration is otherwise just.",
+    whenToAct:
+      "Within three years of the order of strike off. Where the Registrar itself seeks restoration the period is twenty years, but for the company, a member or a creditor it is three, and the period runs from publication of the notice in the Official Gazette.",
+    whatWeDo: [
+      "Appeals to the NCLT under Section 252(1) and applications under Section 252(3)",
+      "Assembling the evidence of actual operation that the Tribunal requires",
+      "Bringing the pending AOC-4 and MGT-7 filings up to date as the order will direct",
+      "Advising directors on disqualification under Section 164(2) and its removal",
+      "Replying to an STK-1 notice before strike off, which avoids all of this",
+      "Restoration where the objective is to realise or transfer an asset held by the company",
+    ],
+    weNeedFromYou: [
+      "The STK-7 order and the Gazette notification",
+      "Audited financial statements for the years of the alleged non-operation",
+      "Bank statements showing operational transactions through the period",
+      "GST and income tax returns filed, and the assessment history",
+      "The company's master data and the list of pending filings",
+      "Board resolution authorising the appeal",
+    ],
+    process: [
+      {
+        title: "Establish that the company was operating",
+        detail:
+          "The Tribunal is looking for evidence of real activity during the period the Registrar treated as dormant — bank transactions, GST returns, invoices, employees. A company that genuinely was not trading must instead show that restoration is just, which is a harder case usually resting on an asset or a pending proceeding.",
+      },
+      {
+        title: "Expect to be put on terms",
+        detail:
+          "Restoration is almost always conditional on filing all outstanding returns with late fees, and frequently on costs payable to the Registrar. Budget for the filings, not only the petition.",
+      },
+      {
+        title: "Deal with the disqualification separately",
+        detail:
+          "Restoration of the company does not automatically undo a director's disqualification under Section 164(2), which bars them from every other board for five years. That ordinarily requires its own relief, and it is frequently the more commercially significant problem.",
+      },
+    ],
+    forum: [
+      "National Company Law Tribunal, bench having jurisdiction over the registered office",
+      "National Company Law Appellate Tribunal on appeal",
+      "The Registrar of Companies, as respondent",
+    ],
+    timeline:
+      "Three years to apply. A restoration petition commonly takes six to eighteen months, after which the outstanding filings must be completed before the name is effectively restored on the register.",
+    costDrivers: [
+      "The number of years of pending filings and the late fees that attach to them",
+      "Whether the Registrar opposes the petition",
+      "Whether director disqualification must be separately addressed",
+      "Whether an asset or a limitation period makes the restoration urgent",
+    ],
+    faqs: [
+      {
+        question: "How long do I have to restore a struck off company?",
+        answer:
+          "Three years from the date of the order of strike off, under Section 252(1), where the appeal is by the company, a member, a creditor or a workman. The Registrar itself may apply for up to twenty years under Section 252(3). The three-year period runs from publication, so the Gazette date matters rather than the date the company noticed.",
+      },
+      {
+        question: "Does restoration remove the directors' disqualification?",
+        answer:
+          "Not automatically. Disqualification under Section 164(2) attaches to a director of a company that failed to file financial statements or annual returns for three continuous financial years, and it bars them from every other board for five years. Restoring the company addresses the company; the disqualification ordinarily requires its own application and is frequently the larger problem, because it affects the director's other businesses.",
+      },
+      {
+        question: "The company really had stopped trading. Can we still restore it?",
+        answer:
+          "Sometimes, but on a different basis. Where the company was genuinely not carrying on business, the argument is not that the Registrar was wrong but that restoration is otherwise just — typically because the company holds an asset that cannot otherwise be dealt with, or because proceedings are pending by or against it. Tribunals have allowed restoration on that footing, but the case must be made on the specific purpose rather than on a general wish to revive the name.",
+      },
+    ],
+    readAlso: [
+      { label: "Form STK-1 strike off notice", href: "/services/company-registration-roc-compliance/stk-1-strike-off-notice" },
+      { label: "Company registration and ROC compliance", href: "/services/company-registration-roc-compliance" },
+    ],
+    order: 18,
+  },
 ];
 
 export const getPracticeSupport = (): PracticeSupport[] =>

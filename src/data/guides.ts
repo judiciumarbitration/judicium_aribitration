@@ -2152,6 +2152,589 @@ export const guides: Guide[] = [
     ],
     relatedSubServices: [],
   },
+
+  // ------------------------------------------------ W7-09: Month 4, 6 guides
+  //
+  // Each is tied to a commercial page built this week rather than written
+  // free-standing, so the guide layer reinforces the pages that can convert
+  // instead of floating beside them. relatedSubServices, relatedFormats and
+  // relatedNotices are populated on every one for the same reason.
+  {
+    slug: "rera-complaint-filing-guide",
+    title: "Filing a RERA Complaint for Delayed Possession",
+    seoTitle: "RERA Complaint Filing Guide",
+    h1: "Filing a RERA Complaint for Delayed Possession",
+    shortTitle: "RERA complaint",
+    metaDescription:
+      "The Section 18 election between refund with interest and continuing with delay interest, how a complaint is filed, and what the Authority awards.",
+    keywords: [
+      "RERA complaint filing",
+      "delayed possession refund RERA",
+      "Section 18 RERA interest",
+      "builder delay complaint India",
+      "RERA complaint procedure",
+    ],
+    icon: "🏗️",
+    practiceSlug: "real-estate-urban-development",
+    standfirst:
+      "The choice between taking your money back and taking the flat is made once, and it decides everything that follows.",
+    intro: [
+      "Section 18 of the Real Estate (Regulation and Development) Act gives an allottee whose possession is late a choice, and it is a genuine either-or. Withdraw from the project and recover the entire amount paid with interest, or stay in it and claim interest for every month of delay until possession actually arrives.",
+      "Most complaints that go wrong go wrong here. A complaint that asks for both, or that asks for refund and then accepts possession, hands the promoter an argument about election that can take a year to unpick.",
+      "This guide sets out how the election works, what the Authority actually awards, how a complaint is filed and what it costs, and the points on which promoters most often succeed.",
+    ],
+    whoThisIsFor: [
+      "Allottees whose agreed possession date has passed",
+      "Buyers offered possession without an occupation certificate",
+      "Allottees deciding between refund and interest for delay",
+      "Promoters facing a complaint and assessing exposure",
+    ],
+    steps: [
+      {
+        title: "Fix the agreed date from the agreement, not the brochure",
+        detail:
+          "The date that matters is the one in the registered agreement for sale, together with any grace period it provides. Marketing material and verbal assurances are not the obligation, and a complaint built on them is weaker than it feels.",
+      },
+      {
+        title: "Decide the relief, and commit to it",
+        detail:
+          "Refund with interest under Section 18(1), or interest for delay under the proviso. Take advice before electing: refund ends the allotment and returns the money, while interest preserves an asset that may have appreciated well beyond the interest foregone.",
+      },
+      {
+        title: "Send the notice first",
+        detail:
+          "A notice under Sections 18 and 19 is not mandatory but it records the election, fixes the date from which the promoter was on notice, and settles a material proportion of matters before any filing.",
+      },
+      {
+        title: "File before the Authority, not the Tribunal",
+        detail:
+          "A complaint for refund, interest and compensation is filed before the Real Estate Regulatory Authority of the state in which the project is registered, under Section 31. The Appellate Tribunal hears appeals, not complaints.",
+      },
+      {
+        title: "Prove payment, precisely",
+        detail:
+          "Every instalment, with date, mode and bank reference, reconciled against the agreement's payment plan. Interest runs from the respective dates of payment, so an imprecise schedule reduces the award even where liability is admitted.",
+      },
+      {
+        title: "Deal with the occupation certificate point",
+        detail:
+          "An offer of possession without an occupation certificate is not a valid offer, and the delay continues to run. Promoters routinely rely on such an offer to stop the interest clock; the complaint should meet it directly.",
+      },
+    ],
+    mistakes: [
+      "Claiming refund and possession in the alternative without electing, which invites a preliminary objection",
+      "Relying on the brochure date rather than the registered agreement",
+      "Accepting possession and continuing to claim refund",
+      "Filing before the Appellate Tribunal instead of the Authority",
+      "Omitting the payment schedule, which is what interest is computed on",
+      "Treating a possession offer without an occupation certificate as ending the delay",
+    ],
+    statutes: [
+      "Real Estate (Regulation and Development) Act, 2016 — Sections 18, 19, 31, 71",
+      "The state Real Estate (Regulation and Development) Rules, for the rate of interest",
+      "Consumer Protection Act, 2019 — where the allottee elects that forum instead",
+    ],
+    faqs: [
+      {
+        question: "Can I claim both refund and possession?",
+        answer:
+          "No. Section 18(1) presents them as alternatives, and the election is yours but it is a single election. You either withdraw from the project and take the money back with interest, or you stay in it and take interest for the delay until possession. A complaint pleading both is met with an objection on election that delays the matter considerably, so the choice should be made before filing rather than left to the Authority.",
+      },
+      {
+        question: "What rate of interest does RERA award?",
+        answer:
+          "The rate is prescribed by the rules of the state concerned, and most states fix it by reference to the State Bank of India's highest marginal cost of lending rate plus a margin — commonly two per cent. The same rate applies both ways, so a defaulting allottee pays the promoter at that rate too. The current state rule should be checked rather than assumed, because the benchmark has been revised.",
+      },
+      {
+        question: "Is RERA better than the consumer forum for a delayed flat?",
+        answer:
+          "Usually, for delay. RERA is the specialist forum, the Section 18 entitlement to interest is statutory rather than discretionary, and the Authority is obliged to decide within sixty days. The consumer commissions remain open and are sometimes preferable where the claim is substantially for compensation rather than interest, or where the project is unregistered. You cannot pursue both for the same relief.",
+      },
+    ],
+    relatedSubServices: [],
+    relatedFormats: ["legal-notice-builder-delayed-possession-format"],
+    relatedNotices: [],
+  },
+  {
+    slug: "defamation-and-online-takedown-guide",
+    title: "Defamation and Online Takedown in India",
+    seoTitle: "Defamation and Takedown Guide",
+    h1: "Defamation and Online Takedown in India",
+    shortTitle: "Defamation",
+    metaDescription:
+      "Truth is a complete defence, which shapes every step. Preserving evidence, notice, intermediary takedown and when a suit is worth bringing.",
+    keywords: [
+      "online defamation India",
+      "content takedown notice",
+      "defamation suit India",
+      "intermediary takedown IT Rules",
+      "fake review removal India",
+    ],
+    icon: "🗣️",
+    serviceSlug: "legal-notice-drafting-reply",
+    standfirst:
+      "The first question is not how damaging the statement is. It is whether it is true.",
+    intro: [
+      "A defamation claim is read by the other side looking for one thing, and that thing is proof. Truth published for the public good is a complete defence under the exceptions to Section 356 of the Bharatiya Nyaya Sanhita, so a notice sent over a statement that is substantially accurate tends to make matters worse by putting the proof on the record.",
+      "The second question is whether the statement is fact or opinion. An allegation of fact can be defamatory; an expression of opinion, however hostile, generally cannot. A great many complaints about reviews and social posts founder on this distinction alone.",
+      "This guide covers preserving the evidence before anything is sent, the notice, the intermediary route where the publisher is anonymous, and the circumstances in which a suit is actually worth bringing.",
+    ],
+    whoThisIsFor: [
+      "Businesses facing false factual claims in reviews or competitor messaging",
+      "Professionals whose reputation is the practice",
+      "Individuals targeted in circulated messages or posts",
+      "Publishers and platforms that have received a notice",
+    ],
+    steps: [
+      {
+        title: "Capture the evidence before you act",
+        detail:
+          "Screenshots showing the URL and timestamp, archive captures, and the account details. Material disappears the day after a notice arrives, and a claim about a deleted post is markedly harder to prove than one about a live one.",
+      },
+      {
+        title: "Test it against the defences",
+        detail:
+          "Truth for the public good, fair comment on a matter of public interest, and qualified privilege. If the statement survives all three, there is a claim. If it does not, the honest advice is to address the underlying facts instead.",
+      },
+      {
+        title: "Separate fact from opinion",
+        detail:
+          "\"They are thieves\" asserts a fact. \"Terrible service, would not recommend\" is an opinion and is not actionable however unfair it feels commercially.",
+      },
+      {
+        title: "Send a notice that asks for what is useful",
+        detail:
+          "Takedown and a retraction of equal prominence, within a stated period. A large damages figure in a pre-litigation notice is easily characterised as an attempt to silence criticism and frequently makes a publisher dig in.",
+      },
+      {
+        title: "Use the intermediary route where the author is anonymous",
+        detail:
+          "Where there is nobody to serve, a grievance to the platform under the Intermediary Guidelines is faster and often more effective than litigation. The Rules impose timelines on acknowledgement and disposal.",
+      },
+      {
+        title: "Consider the injunction, and its limits",
+        detail:
+          "Courts grant interim injunctions restraining continued publication, but are cautious about prior restraint. An order is more readily obtained where publication is ongoing and the falsity is demonstrable on documents.",
+      },
+    ],
+    mistakes: [
+      "Sending a notice over a statement that is substantially true",
+      "Complaining about an opinion rather than an assertion of fact",
+      "Failing to preserve the post before the notice goes out",
+      "Claiming a headline damages figure that becomes the story",
+      "Serving the platform instead of the author, or the author instead of the platform, without considering which is effective",
+      "Bringing criminal proceedings where a takedown was the actual objective",
+    ],
+    statutes: [
+      "Bharatiya Nyaya Sanhita, 2023 — Section 356 and the exceptions",
+      "Information Technology Act, 2000 — Section 79 and the Intermediary Guidelines",
+      "Code of Civil Procedure, 1908 — Order XXXIX Rules 1 and 2",
+    ],
+    faqs: [
+      {
+        question: "Can I get a Google review removed?",
+        answer:
+          "Only if it asserts something false as a fact. Platforms remove content that breaches their policies or that a court has ordered removed, and a review expressing dissatisfaction breaches neither. Where the review alleges a specific untrue fact — theft, a health violation, a qualification the business does not hold — a report to the platform, followed if necessary by a notice or court order, is the route. A notice to an anonymous reviewer achieves nothing because there is nobody to serve.",
+      },
+      {
+        question: "Is criminal defamation worth pursuing?",
+        answer:
+          "Rarely, if the objective is removal. A criminal complaint is slow, the standard of proof is high, and the exceptions are wide. It also tends to attract more attention to the statement than the statement itself attracted. Where the objective is to stop publication and correct the record, a civil injunction and a platform takedown achieve it faster. Criminal proceedings make sense mainly where the conduct is persistent and targeted.",
+      },
+      {
+        question: "How quickly must a platform act on a takedown request?",
+        answer:
+          "The Intermediary Guidelines require a grievance officer to acknowledge a complaint within a short fixed period and dispose of it within a further period, and impose a shorter timeline for certain categories of content. Platforms comply variably. Where the content is clearly unlawful the mechanism works; where the question is contested, the platform will generally await a court order rather than adjudicate between the parties.",
+      },
+    ],
+    relatedSubServices: ["legal-notice-defamation"],
+    relatedFormats: [],
+    relatedNotices: [],
+  },
+  {
+    slug: "partnership-dissolution-and-accounts-guide",
+    title: "Dissolving a Partnership and Taking Accounts",
+    seoTitle: "Partnership Dissolution Guide",
+    h1: "Dissolving a Partnership and Taking Accounts",
+    shortTitle: "Partnership dissolution",
+    metaDescription:
+      "Section 69 bars an unregistered firm from suing on the contract but preserves dissolution and accounts. How that shapes what you claim.",
+    keywords: [
+      "partnership dissolution India",
+      "suit for accounts partnership",
+      "Section 69 unregistered firm",
+      "partner excluded from business",
+      "dissolution notice partnership at will",
+    ],
+    icon: "🤝",
+    serviceSlug: "legal-notice-drafting-reply",
+    standfirst:
+      "Whether the firm is registered decides what you are allowed to ask for. Check that before anything else.",
+    intro: [
+      "Partnership disputes turn on one procedural point more often than on any question of fact. Section 69 of the Indian Partnership Act bars an unregistered firm, and a partner suing on its behalf, from enforcing a right arising from the partnership contract — which disposes of a great many claims before the merits are reached.",
+      "What Section 69(3) expressly preserves is the suit for dissolution of the firm, and for accounts of a dissolved firm. That exception is the reason a well-framed claim by a partner in an unregistered firm asks for dissolution and accounts rather than for damages for breach of the deed.",
+      "This guide covers the registration question, how a partnership at will is dissolved, what taking accounts actually involves, and how to protect the firm's assets while it happens.",
+    ],
+    whoThisIsFor: [
+      "Partners excluded from the business, the premises or the books",
+      "Partners wishing to exit a partnership at will",
+      "Retiring partners whose capital has not been settled",
+      "LLP partners in dispute over contribution or management",
+    ],
+    steps: [
+      {
+        title: "Establish the registration position",
+        detail:
+          "Registration with the Registrar of Firms, and whether your name appears in the register as a partner. Both matter: Section 69(1) bars a suit by a person suing as a partner unless they are shown as such in the register.",
+      },
+      {
+        title: "Read the deed for the exit mechanism",
+        detail:
+          "Whether the partnership is at will or for a fixed term, what the deed says about retirement and notice, and how the retiring partner's share is to be valued. A deed that converts a partnership at will into one for a term removes the unilateral right to dissolve.",
+      },
+      {
+        title: "Secure the books and the bank first",
+        detail:
+          "A partner pushed out of the business is pushed out of the records at the same time. An injunction restraining unilateral operation of the firm's accounts and disposal of its property is usually more urgent than the dissolution itself.",
+      },
+      {
+        title: "Serve notice of dissolution where the firm is at will",
+        detail:
+          "Written notice to all other partners under Section 43 dissolves the firm from the date stated, or from the date of communication. No ground need be shown and no order is required.",
+      },
+      {
+        title: "Frame the claim as dissolution and accounts",
+        detail:
+          "Particularly where registration is doubtful. A claim so framed falls within the Section 69(3) exception, where a claim framed as breach of the deed may be barred outright.",
+      },
+      {
+        title: "Take accounts on the statutory order",
+        detail:
+          "Section 48 fixes the order in which assets are applied — losses first from profits, then capital, then by the partners; assets first to outside debts, then to partners' advances, then capital, then the residue. Accounts taken in a different order are reopened.",
+      },
+    ],
+    mistakes: [
+      "Suing for breach of the partnership deed when the firm is unregistered",
+      "Dissolving a fixed-term partnership by notice, which does not work",
+      "Leaving the bank account in the other partner's sole operation while the suit proceeds",
+      "Failing to check whether your own name appears in the register of firms",
+      "Treating the LLP the same as a partnership — the governing Act and the forum both differ",
+      "Taking accounts without regard to the Section 48 order of application",
+    ],
+    statutes: [
+      "Indian Partnership Act, 1932 — Sections 43, 48, 69",
+      "Limited Liability Partnership Act, 2008 — Sections 23, 43, 63",
+      "Specific Relief Act, 1963 — Sections 37, 38",
+    ],
+    faqs: [
+      {
+        question: "Our partnership is not registered. What can I actually claim?",
+        answer:
+          "Dissolution of the firm, accounts of the dissolved firm, and realisation of the property of a dissolved firm. Section 69(3) preserves those expressly. What you cannot do is sue to enforce a right arising from the partnership contract — so a claim framed as breach of the deed, or for a sum due under it, is barred. In practice the same money is recovered, but through the accounts rather than as damages.",
+      },
+      {
+        question: "How do I dissolve a partnership at will?",
+        answer:
+          "By written notice to all the other partners stating the intention to dissolve, under Section 43. The firm dissolves from the date mentioned in the notice, or from the date the notice is communicated if no date is stated. No reason is required and no court is involved. The right is absolute, which is exactly why so many deeds are drafted to make the partnership one for a fixed term instead.",
+      },
+      {
+        question: "My partner is running the business and paying himself. What do I do first?",
+        answer:
+          "Apply for an injunction, before the dissolution notice if necessary. A notice demanding accounts is the right step but it is slow, and the firm's bank balance can be gone inside a week. An application restraining unilateral operation of the account and disposal of firm property, supported by the bank mandate and the deed, is what preserves something to take accounts of later.",
+      },
+    ],
+    relatedSubServices: ["legal-notice-partnership-dispute"],
+    relatedFormats: [],
+    relatedNotices: [],
+  },
+  {
+    slug: "retrenchment-and-layoff-compliance-guide",
+    title: "Retrenchment and Layoff: Getting the Process Right",
+    seoTitle: "Retrenchment Compliance Guide",
+    h1: "Retrenchment and Layoff: Getting the Process Right",
+    shortTitle: "Retrenchment",
+    metaDescription:
+      "Notice, compensation and government notice must all precede the retrenchment. Done afterwards they do not cure it — the termination is void.",
+    keywords: [
+      "retrenchment process India",
+      "Section 25F compliance",
+      "layoff compensation India",
+      "last in first out rule",
+      "Chapter VB permission retrenchment",
+    ],
+    icon: "📉",
+    serviceSlug: "labour-court-employment-disputes",
+    standfirst:
+      "Three things must happen before the retrenchment takes effect. Doing them afterwards does not fix it.",
+    intro: [
+      "Retrenchment of a workman is lawful only if one month's notice or wages in lieu, compensation of fifteen days' average pay for each completed year, and notice to the appropriate government all precede it. Section 25F is a condition precedent, not a payment obligation, and a retrenchment carried out without satisfying it is void rather than irregular.",
+      "The usual consequence on an industrial dispute is reinstatement with continuity of service and back wages — an outcome several times more expensive than the compensation that would have been payable.",
+      "This guide covers who counts as a workman, how continuous service is computed, the last-in-first-out rule and when it can be departed from, and the threshold above which prior government permission is required.",
+    ],
+    whoThisIsFor: [
+      "Employers reducing headcount, closing a unit or restructuring",
+      "HR teams at establishments approaching the Chapter VB threshold",
+      "Workmen retrenched without notice or compensation",
+      "Employers facing a dispute over a completed retrenchment",
+    ],
+    steps: [
+      {
+        title: "Identify who is a workman",
+        detail:
+          "Section 2(s) turns on the nature of the duties, not the designation. A person called a manager who supervises nobody and exercises no independent discretion is frequently a workman, and the protections then apply in full.",
+      },
+      {
+        title: "Compute continuous service under Section 25B",
+        detail:
+          "An employee who has worked 240 days in the preceding twelve months has one year of continuous service. Breaks, leave and layoff periods are treated in specific ways, and the computation decides both eligibility and quantum.",
+      },
+      {
+        title: "Apply last in, first out",
+        detail:
+          "Section 25G requires the most recently employed workman in the category to go first, and requires reasons to be recorded for any departure. Selecting on performance without recording reasons is the single most common ground on which a retrenchment is set aside.",
+      },
+      {
+        title: "Check whether permission is required",
+        detail:
+          "Establishments above the statutory threshold need prior permission from the appropriate government under Chapter VB for retrenchment, layoff or closure. Proceeding without it is unlawful irrespective of what is paid.",
+      },
+      {
+        title: "Pay and notify before, not after",
+        detail:
+          "Notice or wages in lieu, compensation, and notice to the appropriate government must all be complete before the retrenchment takes effect. Tendering compensation after the event does not cure the defect.",
+      },
+      {
+        title: "Observe the re-employment preference",
+        detail:
+          "Section 25H gives retrenched workmen a preference if the employer later recruits for the same category. Ignoring it generates a fresh dispute some months after the first one has settled.",
+      },
+    ],
+    mistakes: [
+      "Treating designation as determinative of workman status",
+      "Paying compensation after the termination rather than before",
+      "Departing from last-in-first-out without recording reasons",
+      "Missing the Chapter VB permission requirement entirely",
+      "Procuring resignations under pressure and treating them as voluntary",
+      "Recruiting for the same category without offering the retrenched workmen first refusal",
+    ],
+    statutes: [
+      "Industrial Disputes Act, 1947 — Sections 2(s), 25B, 25F, 25G, 25H, 25N, 25O",
+      "Industrial Employment (Standing Orders) Act, 1946",
+      "Payment of Gratuity Act, 1972 — Section 4",
+    ],
+    faqs: [
+      {
+        question: "How much is retrenchment compensation?",
+        answer:
+          "Fifteen days' average pay for every completed year of continuous service, and for any part of a year in excess of six months, under Section 25F(b). This is in addition to one month's notice or wages in lieu, and separate from gratuity, which is computed independently under the Payment of Gratuity Act. Continuous service is computed under Section 25B, where 240 days of work in the preceding twelve months constitutes a year.",
+      },
+      {
+        question: "Can we select who goes on performance rather than seniority?",
+        answer:
+          "Yes, but only if the reasons are recorded. Section 25G sets last-in-first-out as the default for workmen in a particular category and permits departure for reasons to be recorded in writing. Employers routinely select on performance and record nothing, and the retrenchment is then set aside on that ground without the labour court examining whether the performance assessment was fair. The record is what makes the decision defensible.",
+      },
+      {
+        question: "Is a negotiated exit safer than a retrenchment?",
+        answer:
+          "Often, but only if it is genuinely negotiated. A resignation or a mutual separation agreed on proper consideration, with the employee advised and unpressured, is considerably safer than a defective retrenchment. A resignation procured by pressure is treated by labour courts as termination by the employer, and the retrenchment provisions then apply to it — with the added difficulty that the employer has already characterised it as voluntary.",
+      },
+    ],
+    relatedSubServices: ["retrenchment-layoff-compliance"],
+    relatedFormats: ["legal-notice-employer-unpaid-dues-format"],
+    relatedNotices: ["termination-show-cause-reply"],
+  },
+  {
+    slug: "trademark-registration-and-opposition-guide",
+    title: "Trademark Registration, Objection and Opposition",
+    seoTitle: "Trademark Opposition Guide",
+    h1: "Trademark Registration, Objection and Opposition",
+    shortTitle: "Trademarks",
+    metaDescription:
+      "From filing to registration, the objections that arise under Sections 9 and 11, and the four-month opposition window that cannot be extended.",
+    keywords: [
+      "trademark registration India",
+      "trademark objection reply",
+      "trademark opposition procedure",
+      "Section 11 trademark refusal",
+      "TM application process",
+    ],
+    icon: "®️",
+    practiceSlug: "intellectual-property-rights",
+    standfirst:
+      "Two deadlines decide most trademark disputes, and neither can be extended.",
+    intro: [
+      "Trademark practice in India is forgiving about many things and unforgiving about two. An opposition must be filed within four months of the mark's advertisement in the Journal, and an applicant served with an opposition must file a counter-statement within two months or the application is deemed abandoned. Neither period admits of extension.",
+      "Everything else — examination objections under Sections 9 and 11, evidence, hearings — is negotiable on timelines to some degree. Those two are not, and a very large number of marks are lost to them rather than to any question of similarity.",
+      "This guide takes the application from filing through examination, publication, opposition and registration, and sets out what evidence of use actually needs to look like.",
+    ],
+    whoThisIsFor: [
+      "Businesses filing a first trademark application",
+      "Applicants who have received an examination report",
+      "Proprietors who have found a conflicting mark advertised",
+      "Applicants served with a notice of opposition",
+    ],
+    steps: [
+      {
+        title: "Search before you file",
+        detail:
+          "The public search on the Registry covers identical and similar marks by class. Filing into a conflict costs the fee, the examination cycle and usually a year before the objection arrives.",
+      },
+      {
+        title: "Answer the examination report on the right ground",
+        detail:
+          "An objection under Section 9 says the mark is descriptive or non-distinctive and is met with evidence of acquired distinctiveness. One under Section 11 says it conflicts with an earlier mark and is met on dissimilarity, consent or honest concurrent use. The two require different material.",
+      },
+      {
+        title: "Watch the Journal",
+        detail:
+          "Once the mark is advertised the four-month clock runs whether or not you know about it. A watch service on your class is the practical answer, because businesses typically notice a competing mark only once it is in the market.",
+      },
+      {
+        title: "Oppose within four months",
+        detail:
+          "Notice of opposition in Form TM-O, setting out the grounds. Late oppositions are not taken on file, and the remedy then becomes rectification, which is slower and requires displacing a registered proprietor.",
+      },
+      {
+        title: "File the counter-statement within two months",
+        detail:
+          "If you are the applicant, this is the deadline that matters more than any argument. Failure means deemed abandonment under Section 21(2), with no consideration of the merits.",
+      },
+      {
+        title: "Prove use with documents, not declarations",
+        detail:
+          "Dated invoices, packaging, advertising with spend figures, and continuity across the period claimed. A declaration of use unsupported by documents carries very little weight at the hearing.",
+      },
+    ],
+    mistakes: [
+      "Filing without a search and discovering the conflict at examination",
+      "Meeting a Section 11 objection with evidence addressed to Section 9",
+      "Missing the four-month opposition window because nobody monitors the Journal",
+      "Letting the two-month counter-statement deadline pass",
+      "Claiming use from a date the invoices do not support",
+      "Allowing a registration to lapse into five years of non-use, which exposes it to removal",
+    ],
+    statutes: [
+      "Trade Marks Act, 1999 — Sections 9, 11, 21, 47, 57",
+      "Trade Marks Rules, 2017",
+      "Commercial Courts Act, 2015 — for infringement and passing-off suits",
+    ],
+    faqs: [
+      {
+        question: "How long does trademark registration take in India?",
+        answer:
+          "Where nothing goes wrong, roughly twelve to eighteen months from filing to registration. An examination objection adds several months, and a contested opposition commonly adds two to four years. The application number and the right to use the TM symbol arise on filing, so the mark can be used and enforced on a passing-off basis while the application is pending.",
+      },
+      {
+        question: "I received an examination report. Is my application refused?",
+        answer:
+          "No. An examination report raises objections and invites a reply, ordinarily within a month, and most objections are answerable. Whether the answer succeeds depends on matching it to the ground: a Section 9 objection on descriptiveness is met with evidence that the mark has acquired distinctiveness through use, while a Section 11 objection on an earlier similar mark is met on dissimilarity, on consent from the earlier proprietor, or on honest concurrent use.",
+      },
+      {
+        question: "Someone has registered a mark similar to ours. Is it too late?",
+        answer:
+          "Not necessarily, but the route has changed. Opposition is gone once registration is granted; what remains is rectification under Sections 47 or 57 — removal for non-use over five years and three months, or because the entry was wrongly made. If you have prior use, an action for passing off is also available regardless of the other party's registration, and is frequently the stronger claim where your use predates theirs.",
+      },
+    ],
+    relatedSubServices: [],
+    relatedFormats: [],
+    relatedNotices: [],
+  },
+  {
+    slug: "restoring-a-struck-off-company-guide",
+    title: "Restoring a Struck Off Company",
+    seoTitle: "Restore Struck Off Company Guide",
+    h1: "Restoring a Struck Off Company",
+    shortTitle: "Restoration",
+    metaDescription:
+      "Three years to appeal to the NCLT, the evidence of operation the Tribunal looks for, and why director disqualification needs separate relief.",
+    keywords: [
+      "restore struck off company",
+      "Section 252 NCLT appeal",
+      "company name restoration India",
+      "director disqualification removal",
+      "STK-7 revival",
+    ],
+    icon: "🏛️",
+    serviceSlug: "company-registration-roc-compliance",
+    standfirst:
+      "Restoring the company and clearing the directors are two different problems. The second is usually the expensive one.",
+    intro: [
+      "A company struck off under Section 248 is dissolved. Its bank accounts become inoperable, assets held in its name cannot be dealt with, and the directors of a company struck off for non-filing are disqualified under Section 164(2) for five years — across every other board they sit on.",
+      "The name can be restored by the National Company Law Tribunal under Section 252 within three years, and the application succeeds where the company shows it was in fact carrying on business, or that restoration is otherwise just. What restoration does not do by itself is lift the directors' disqualification.",
+      "This guide covers the evidence the Tribunal looks for, the filings that will be ordered as a condition, the separate problem of disqualification, and the far cheaper alternative of answering the STK-1 notice before any of this becomes necessary.",
+    ],
+    whoThisIsFor: [
+      "Companies struck off for non-filing that were in fact trading",
+      "Directors disqualified as a consequence of a strike off",
+      "Creditors and members needing the company restored to pursue a claim",
+      "Companies holding an asset that cannot be dealt with while dissolved",
+    ],
+    steps: [
+      {
+        title: "Find the order and the Gazette date",
+        detail:
+          "The three years run from publication of the strike off, not from when the company found out. The STK-7 order and the Gazette notification fix the period and must be filed with the appeal.",
+      },
+      {
+        title: "Assemble proof that the company operated",
+        detail:
+          "Bank statements showing transactions, GST and income tax returns filed, invoices, employee records and audited accounts for the relevant years. This is the heart of the petition and no amount of submissions substitutes for it.",
+      },
+      {
+        title: "Where it genuinely was not trading, change the argument",
+        detail:
+          "The case then rests on restoration being otherwise just — typically because the company holds an asset that cannot be realised, or because proceedings are pending by or against it. That case must be made on the specific purpose, not on a general wish to revive the name.",
+      },
+      {
+        title: "Budget for the filings, not just the petition",
+        detail:
+          "Restoration is almost always conditional on bringing every outstanding AOC-4 and MGT-7 up to date with late fees, and frequently on costs to the Registrar. On several years of defaults the filing cost can exceed the legal cost.",
+      },
+      {
+        title: "Deal with disqualification separately",
+        detail:
+          "Section 164(2) disqualification follows the director to every other company and is not lifted by the company's restoration. It ordinarily needs its own relief, and for a director sitting on several boards it is the more pressing issue.",
+      },
+      {
+        title: "Better: answer the STK-1",
+        detail:
+          "Thirty days from the notice, a representation with the evidence of operation, and the pending returns filed. That is a fraction of the cost and time of restoration, and it is the step most companies miss because the notice goes to a registered office nobody checks.",
+      },
+    ],
+    mistakes: [
+      "Missing the three years because the Gazette date was never checked",
+      "Filing the petition without documentary proof of operation",
+      "Assuming restoration clears the directors' disqualification",
+      "Under-budgeting the outstanding filings and late fees",
+      "Treating strike off as a way to close a company with liabilities, which Section 250 prevents",
+      "Ignoring the STK-1 notice, which is the cheap moment to fix all of it",
+    ],
+    statutes: [
+      "Companies Act, 2013 — Sections 164(2), 248, 250, 252, 455",
+      "Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016",
+      "National Company Law Tribunal Rules, 2016",
+    ],
+    faqs: [
+      {
+        question: "How long do I have to restore a struck off company?",
+        answer:
+          "Three years from the date of the strike off order, where the appeal is brought by the company, a member, a creditor or a workman under Section 252(1). The Registrar itself can apply for up to twenty years. The period runs from publication, so the date in the Official Gazette governs rather than the date the company became aware — which is frequently much later, because STK-1 and STK-7 both go to the registered office.",
+      },
+      {
+        question: "Does striking off wipe out the company's debts?",
+        answer:
+          "No, and this is a widely held misunderstanding. Section 250 expressly preserves the liability of every director, officer and member, and it continues as if the company had not been dissolved. Creditors can still proceed against those persons. Strike off is therefore not a way to close a company with liabilities in it, and attempting to use it that way leaves the directors personally exposed with no company left to defend the claim.",
+      },
+      {
+        question: "Can we avoid all this if the notice has just arrived?",
+        answer:
+          "Yes, and far more cheaply. An STK-1 notice gives thirty days to send a representation with supporting documents. Filing the pending AOC-4 and MGT-7 and putting the evidence of operation on record at that stage ordinarily ends the matter, at a small fraction of the cost of a restoration petition and without any disqualification arising. The thirty days run from the date on the notice, not from when you read it.",
+      },
+    ],
+    relatedSubServices: [],
+    relatedFormats: [],
+    relatedNotices: ["stk-1-strike-off-notice"],
+  },
 ];
 
 // ───────────────────────────────────────────────────────── helpers
