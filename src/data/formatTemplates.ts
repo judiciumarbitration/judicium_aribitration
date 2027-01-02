@@ -54,6 +54,29 @@ export interface FormatTemplate {
   /** Statutory hook, where there is one. */
   provision: string;
   /**
+   * The actual draft, ready to adapt and send — W7-04.
+   *
+   * Search Console for the three months to 31 December 2026 shows format and
+   * template queries are the only shape on this site that earns clicks at all
+   * (1.0% against 0.0% for definitional queries and 0.2% for commercial ones),
+   * and the reason is mechanical: Google can answer "what is CIRP" on the
+   * results page but it cannot hand someone a notice they can send.
+   *
+   * These pages were not taking that demand, because they described how a
+   * document should be written without ever showing one. `structure` lists
+   * what each part must contain; `mandatory` and `mistakes` say what to
+   * include and avoid. A reader who searched "cheque bounce legal notice
+   * format" wanted the text.
+   *
+   * Placeholders are written in [SQUARE BRACKETS] so that anything left
+   * unfilled is conspicuous rather than quietly wrong — a notice sent with a
+   * stray placeholder is recoverable; one sent with the wrong amount is not.
+   *
+   * Optional: a few of these documents have no single canonical shape, and
+   * inventing one would be worse than the omission.
+   */
+  draft?: string;
+  /**
    * Acts this format engages, for the page's `citation`.
    *
    * W6-05: optional, because not every format is made under a statute — a
@@ -793,6 +816,65 @@ export const formatTemplates: FormatTemplate[] = [
     ],
     documentType: "Reply you send",
     provision: "Industrial Disputes Act, 1947; applicable Standing Orders",
+    draft: `Date: [DATE OF THIS REPLY]
+
+To,
+[NAME AND DESIGNATION OF THE ADDRESSEE — the officer who signed the notice]
+[NAME OF THE EMPLOYER]
+[ADDRESS]
+
+Through: [REPORTING MANAGER / HR, WHERE THE NOTICE SO REQUIRES]
+
+Subject: Reply to the show cause notice dated [DATE OF THE NOTICE], received
+by me on [DATE OF RECEIPT]
+
+Sir / Madam,
+
+I, [FULL NAME], [DESIGNATION], employee code [CODE], have received the show
+cause notice under reference and submit my reply below. I deny each of the
+allegations contained in the notice save where expressly admitted.
+
+1. That I have been in the employment of the company since [DATE OF JOINING],
+   and my service record until the present notice has been [unblemished /
+   as reflected in my appraisals for [YEARS]].
+
+2. That the allegation at paragraph [NO], that [STATE THE ALLEGATION IN THE
+   NOTICE'S OWN WORDS], is denied. The correct position is that [SET OUT WHAT
+   ACTUALLY HAPPENED, WITH DATES, TIMES, AND THE NAMES OF THOSE PRESENT].
+
+3. That [WHERE APPLICABLE — the incident alleged on [DATE] did not occur /
+   I was not present at the workplace on that date, as the attendance record
+   will show / the instruction I am said to have disobeyed was never
+   communicated to me in writing or otherwise].
+
+4. That the notice does not furnish [the documents relied upon / the statement
+   of the complainant / the specific clause of the standing orders or service
+   rules said to have been breached]. Without these I am unable to make a
+   complete representation, and I request that they be supplied and that I be
+   granted a further [SEVEN] days to respond once they are.
+
+5. That no opportunity of hearing has been afforded to me before the issuance
+   of this notice, and I request that I be heard in person before any decision
+   is taken, with permission to be accompanied by [a co-worker / a
+   representative of my choice].
+
+6. That I have at all times discharged my duties faithfully, and any
+   shortcoming, if at all established, was [unintentional / occasioned by
+   [STATE THE CIRCUMSTANCE]] and caused no loss to the company.
+
+7. I therefore request that the show cause notice be withdrawn and the
+   proceedings dropped. I remain willing to cooperate with any fair inquiry.
+
+Yours faithfully,
+
+[SIGNATURE]
+[FULL NAME]
+[DESIGNATION] · Employee code [CODE]
+[CONTACT NUMBER AND EMAIL]
+
+Encl: [ATTENDANCE RECORD / EMAIL CORRESPONDENCE DATED [DATES] / APPRAISAL
+LETTERS, WHERE RELIED UPON]
+`,
     whatItIs:
       "This reply becomes the foundation of any later claim before the Labour Court. What is denied, what is admitted and which procedural failures are recorded at this stage largely determine what can be argued afterwards.",
     whoSends: "The employee",
@@ -1100,6 +1182,72 @@ export const formatTemplates: FormatTemplate[] = [
     ],
     documentType: "Notice you send",
     provision: "Section 138(b), Negotiable Instruments Act, 1881",
+    draft: `[ON THE LETTERHEAD OF THE ADVOCATE, OR OF THE PAYEE]
+
+By Registered Post A.D. and by Email
+
+Date: [DATE OF THIS NOTICE]
+
+To,
+[FULL NAME OF THE DRAWER]
+[ADDRESS AS IT APPEARS ON THE CHEQUE]
+[EVERY OTHER KNOWN ADDRESS, LISTED SEPARATELY]
+
+Subject: Notice under Section 138(b) of the Negotiable Instruments Act, 1881
+demanding payment of Rs. [AMOUNT IN FIGURES] (Rupees [AMOUNT IN WORDS] only)
+
+Sir / Madam,
+
+Under instructions from and on behalf of my client, [FULL NAME AND ADDRESS OF
+THE PAYEE], I serve upon you the following notice:
+
+1. That you issued to my client cheque bearing number [CHEQUE NUMBER] dated
+   [DATE ON THE CHEQUE] for Rs. [AMOUNT IN FIGURES] (Rupees [AMOUNT IN WORDS]
+   only), drawn on [BANK NAME], [BRANCH], in discharge of your legally
+   enforceable liability towards my client.
+
+2. That the said liability arose from [STATE THE UNDERLYING TRANSACTION —
+   goods supplied under invoice no. [NO] dated [DATE] / services rendered /
+   a loan advanced on [DATE] / the agreement dated [DATE]].
+
+3. That the said cheque was presented for encashment through my client's
+   bankers, [PAYEE'S BANK NAME], [BRANCH], and was returned unpaid vide
+   return memo dated [DATE OF RETURN MEMO], with the reason
+   "[REASON EXACTLY AS PRINTED ON THE MEMO]".
+
+4. That the said return memo was received by my client on
+   [DATE OF RECEIPT OF THE MEMO].
+
+5. That the dishonour of the said cheque has occurred either because of
+   insufficiency of funds in your account or because the amount exceeds the
+   arrangement made with your bank, and you are therefore liable under
+   Section 138 of the Negotiable Instruments Act, 1881.
+
+6. You are hereby called upon to pay to my client the sum of
+   Rs. [AMOUNT IN FIGURES] (Rupees [AMOUNT IN WORDS] only), being the amount
+   of the said cheque, within fifteen days of the receipt of this notice.
+
+7. Take notice that should you fail to pay the said amount within the said
+   period of fifteen days, my client shall be constrained to initiate
+   proceedings against you under Section 138 of the Negotiable Instruments
+   Act, 1881, which is punishable with imprisonment which may extend to two
+   years, or with fine which may extend to twice the amount of the cheque, or
+   with both, entirely at your risk as to costs and consequences.
+
+A copy of this notice is retained in my office for record.
+
+Yours faithfully,
+
+[SIGNATURE]
+[NAME OF THE ADVOCATE]
+Advocate
+Enrolment No. [BAR COUNCIL ENROLMENT NUMBER]
+[OFFICE ADDRESS]
+
+Encl:
+1. Copy of the dishonoured cheque
+2. Copy of the bank return memo dated [DATE]
+`,
     whatItIs:
       "The statutory demand that converts a dishonoured cheque into a prosecutable offence. Without a valid notice served within 30 days of the bank's return memo there is no Section 138 case at all, however clear the debt.",
     whoSends: "The payee or holder in due course, through an advocate",
@@ -1211,6 +1359,72 @@ export const formatTemplates: FormatTemplate[] = [
     ],
     documentType: "Reply you send",
     provision: "Section 138, Negotiable Instruments Act, 1881",
+    draft: `[ON THE LETTERHEAD OF THE ADVOCATE, OR OF THE DRAWER]
+
+By Registered Post A.D. and by Email
+
+Date: [DATE OF THIS REPLY]
+
+To,
+[NAME OF THE ADVOCATE WHO ISSUED THE NOTICE]
+[OFFICE ADDRESS]
+
+Subject: Reply to your notice dated [DATE OF THE NOTICE], received on
+[DATE OF RECEIPT], issued on behalf of [NAME OF THE PAYEE]
+
+Sir / Madam,
+
+Under instructions from and on behalf of my client, [FULL NAME AND ADDRESS OF
+THE DRAWER], I reply to your notice under reference as follows. Each
+allegation in your notice is denied save where expressly admitted here, and
+nothing in this reply is to be read as an admission of any liability.
+
+1. That the contents of paragraph [NO] are denied. [SET OUT THE SPECIFIC
+   DENIAL — the liability asserted does not exist / has already been
+   discharged by payment of Rs. [AMOUNT] on [DATE] vide [MODE AND REFERENCE] /
+   the goods supplied were defective and were rejected by my client's
+   communication dated [DATE].]
+
+2. [WHERE APPLICABLE — SECURITY CHEQUE:] That the cheque in question was
+   handed over to your client on [DATE] by way of security in respect of
+   [STATE THE ARRANGEMENT], and not in discharge of any then-existing debt or
+   other liability. Your client was aware of this and presented the cheque in
+   breach of the express understanding between the parties.
+
+3. [WHERE APPLICABLE — NOTICE OUT OF TIME:] That the return memo is dated
+   [DATE] and your notice is dated [DATE], which is beyond the period of
+   thirty days prescribed by the proviso to Section 138 of the Negotiable
+   Instruments Act, 1881. The notice is therefore not a valid statutory
+   notice and no cause of action arises upon it.
+
+4. [WHERE APPLICABLE — DEMAND EXCEEDS THE CHEQUE:] That your notice demands
+   Rs. [AMOUNT DEMANDED] whereas the cheque is for Rs. [CHEQUE AMOUNT]. A
+   demand for a sum in excess of the cheque amount, inclusive of interest,
+   costs or other charges, is not a demand contemplated by Section 138(b).
+
+5. [WHERE APPLICABLE — ALTERATION OR MISUSE:] That the particulars on the
+   cheque have been [altered / completed] by a hand other than my client's,
+   and my client reserves the right to have the instrument examined.
+
+6. That in the premises, no offence under Section 138 of the Negotiable
+   Instruments Act, 1881 is made out, and your client is not entitled to the
+   amount claimed or to any part of it.
+
+7. That my client reserves the right to initiate appropriate proceedings
+   against your client in respect of [the false and vexatious allegations
+   contained in your notice / the wrongful presentation of the said cheque],
+   and to rely upon this reply in any such proceedings.
+
+Yours faithfully,
+
+[SIGNATURE]
+[NAME OF THE ADVOCATE]
+Advocate
+Enrolment No. [BAR COUNCIL ENROLMENT NUMBER]
+[OFFICE ADDRESS]
+
+Copy to: my client, for record.
+`,
     whatItIs:
       "The drawer's answer to a statutory demand. The presumptions under Sections 118 and 139 operate against the drawer, so the reply is the first opportunity to put a defence on record — and anything conceded in it is very difficult to withdraw.",
     whoSends: "The drawer of the cheque",
@@ -1310,6 +1524,75 @@ export const formatTemplates: FormatTemplate[] = [
     ],
     documentType: "Notice you send",
     provision: "Indian Contract Act, 1872; Limitation Act, 1963",
+    draft: `[ON THE LETTERHEAD OF THE ADVOCATE, OR OF THE CREDITOR]
+
+By Registered Post A.D. and by Email
+
+Date: [DATE OF THIS NOTICE]
+
+To,
+[FULL NAME OF THE DEBTOR / DEBTOR COMPANY]
+[REGISTERED OFFICE OR RESIDENTIAL ADDRESS]
+[Kind attention: [NAME AND DESIGNATION], where the addressee is a company]
+
+Subject: Notice demanding payment of Rs. [AMOUNT IN FIGURES] (Rupees [AMOUNT
+IN WORDS] only) together with interest
+
+Sir / Madam,
+
+Under instructions from and on behalf of my client, [FULL NAME AND ADDRESS OF
+THE CREDITOR], I serve upon you the following notice:
+
+1. That my client [supplied goods / rendered services / advanced a loan] to
+   you pursuant to [THE AGREEMENT DATED [DATE] / PURCHASE ORDER NO. [NO]
+   DATED [DATE] / THE ORAL ARRANGEMENT ARRIVED AT ON [DATE]].
+
+2. That my client raised the following invoices, each of which you received
+   without demur or objection:
+
+   Invoice No. [NO]   dated [DATE]   Rs. [AMOUNT]   due on [DUE DATE]
+   Invoice No. [NO]   dated [DATE]   Rs. [AMOUNT]   due on [DUE DATE]
+   [ADD FURTHER ROWS AS REQUIRED]
+
+   Total outstanding: Rs. [TOTAL IN FIGURES] (Rupees [TOTAL IN WORDS] only)
+
+3. That the goods were delivered and accepted, and no complaint as to
+   quantity or quality was raised at any time. [WHERE APPLICABLE: the delivery
+   challans bearing your acknowledgement are annexed.]
+
+4. That despite repeated oral requests and the reminders dated [DATES], the
+   said amount has not been paid. [WHERE APPLICABLE: you have acknowledged the
+   liability by your [EMAIL / LETTER / PART PAYMENT] dated [DATE].]
+
+5. That you are liable to pay interest at [RATE]% per annum from the
+   respective due dates, in terms of [THE AGREEMENT / THE INVOICE CONDITIONS /
+   Section 16 of the Micro, Small and Medium Enterprises Development Act,
+   2006, my client being a registered micro or small enterprise].
+
+6. You are hereby called upon to pay to my client the sum of
+   Rs. [TOTAL IN FIGURES] together with interest as aforesaid, within
+   [FIFTEEN / THIRTY] days of the receipt of this notice.
+
+7. Take notice that on your failure to comply, my client shall be constrained
+   to initiate such proceedings as are available in law, including
+   [a summary suit under Order XXXVII of the Code of Civil Procedure, 1908 /
+   a reference under Section 18 of the MSMED Act, 2006 / arbitration in terms
+   of clause [NO] of the agreement dated [DATE]], entirely at your risk as to
+   costs and consequences.
+
+Yours faithfully,
+
+[SIGNATURE]
+[NAME OF THE ADVOCATE]
+Advocate
+Enrolment No. [BAR COUNCIL ENROLMENT NUMBER]
+[OFFICE ADDRESS]
+
+Encl:
+1. Copies of the invoices listed above
+2. Copies of the reminders dated [DATES]
+3. [Statement of account / delivery challans, where relied upon]
+`,
     whatItIs:
       "A pre-litigation demand for an unpaid sum. Beyond prompting payment, it fixes the claim on the record and can constitute the demand that later proceedings are built on.",
     whoSends: "The creditor, usually through an advocate",
@@ -1423,6 +1706,71 @@ export const formatTemplates: FormatTemplate[] = [
     ],
     documentType: "Reply you send",
     provision: "Pre-litigation correspondence",
+    draft: `[ON THE LETTERHEAD OF THE ADVOCATE, OR OF THE NOTICEE]
+
+By Registered Post A.D. and by Email
+
+Date: [DATE OF THIS REPLY]
+
+To,
+[NAME OF THE ADVOCATE WHO ISSUED THE NOTICE]
+[OFFICE ADDRESS]
+
+Subject: Reply to your notice dated [DATE OF THE NOTICE], received on
+[DATE OF RECEIPT], issued on behalf of [NAME OF THE SENDER]
+
+Sir / Madam,
+
+Under instructions from and on behalf of my client, [FULL NAME AND ADDRESS OF
+THE NOTICEE], I reply to your notice under reference as follows.
+
+At the outset, each and every allegation, averment and contention in your
+notice is denied save where expressly admitted in this reply. Nothing stated
+or omitted here is to be construed as an admission of any liability, nor as an
+acknowledgement of any debt for the purposes of Section 18 of the Limitation
+Act, 1963.
+
+1. That the contents of paragraph [NO] of your notice are denied as false.
+   The correct position is that [STATE THE FACTS RELIED ON, WITH DATES AND
+   DOCUMENT REFERENCES].
+
+2. That the contents of paragraph [NO] are admitted only to the extent that
+   [STATE PRECISELY WHAT IS ADMITTED], and are denied in all other respects.
+
+3. That your notice is silent on [STATE THE MATERIAL FACT SUPPRESSED — the
+   payment of Rs. [AMOUNT] made on [DATE] / the communication dated [DATE] by
+   which your client accepted the position now disputed / the clause of the
+   agreement that governs the matter], which your client has deliberately
+   withheld.
+
+4. [WHERE APPLICABLE — LIMITATION:] That the claim set out in your notice is
+   barred by limitation, the cause of action, if any, having arisen on
+   [DATE].
+
+5. [WHERE APPLICABLE — FORUM:] That the agreement dated [DATE] between the
+   parties contains an arbitration clause at clause [NO], and the disputes
+   raised in your notice are required to be referred to arbitration. Any
+   proceeding instituted in disregard of that clause will be met with an
+   application under Section 8 of the Arbitration and Conciliation Act, 1996.
+
+6. That in the premises your client's claim is untenable and is denied in
+   its entirety. My client calls upon your client to withdraw the notice
+   within [FIFTEEN] days.
+
+7. That my client reserves all rights and contentions, including the right to
+   recover the costs of this reply and to proceed against your client for the
+   losses occasioned by the said notice.
+
+Yours faithfully,
+
+[SIGNATURE]
+[NAME OF THE ADVOCATE]
+Advocate
+Enrolment No. [BAR COUNCIL ENROLMENT NUMBER]
+[OFFICE ADDRESS]
+
+Copy to: my client, for record.
+`,
     whatItIs:
       "Your answer to a claim made before proceedings begin. It fixes your position on the record and will be read back to you if the matter reaches a court or tribunal, so what it concedes matters as much as what it denies.",
     whoSends: "The recipient of the notice, usually through an advocate",

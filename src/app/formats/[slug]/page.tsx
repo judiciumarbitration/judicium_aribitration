@@ -6,6 +6,7 @@ import { notFound } from "next/navigation";
 import Section from "@/components/Section";
 import Button from "@/components/Button";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import DraftBlock from "@/components/DraftBlock";
 import {
   getFormatBySlug,
   getAllFormatSlugs,
@@ -274,6 +275,35 @@ export default async function FormatPage({ params }: PageProps) {
           </div>
         </div>
       </section>
+
+      {/* W7-04: the draft itself, above the explanation of it.
+
+          A reader who searched "cheque bounce legal notice format" wants the
+          document. Putting the anatomy first and the text somewhere below
+          answers a question they did not ask before the one they did. Where
+          no draft exists for a format the section simply does not render. */}
+      {f.draft && (
+        <Section>
+          <div className="max-w-4xl mx-auto">
+            <Heading eyebrow="The draft">
+              {f.shortTitle} — the document
+            </Heading>
+            <div className="mt-6">
+              <DraftBlock draft={f.draft} documentType={f.documentType} />
+            </div>
+            <p className="mt-5 text-sm text-foreground/60 leading-relaxed">
+              This is a template, not advice on your matter. It is drafted to
+              be usable as it stands for a straightforward case — there is no
+              requirement in Indian law that a notice of this kind be signed by
+              an advocate, and one sent by a party in its own name is perfectly
+              valid. Where the other side has alleged something, or where the
+              sum at stake is material, the part that decides the outcome is
+              the engagement with the specific facts, which no template can
+              supply.
+            </p>
+          </div>
+        </Section>
+      )}
 
       {/* The structure */}
       <Section>
