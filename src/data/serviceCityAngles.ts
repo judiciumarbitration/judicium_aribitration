@@ -1,5 +1,5 @@
 /**
- * The local angle for each service x city combination — 48 entries.
+ * The local angle for each service x city combination — 64 entries.
  *
  * These exist so the city layer is not 48 variations of the same sentence with
  * the place name swapped. Each angle is grounded in something true about that
@@ -119,6 +119,42 @@ export const serviceCityAngles: Record<string, string> = {
     "Haryana companies file with the Registrar of Companies, Delhi, while insolvency and company petitions go to the NCLT Chandigarh Bench — two different cities, neither of them Panipat.",
   "panipat:trade-licence-business-registration":
     "Licensing is through the Municipal Corporation, Panipat, with consent from the Haryana State Pollution Control Board. Dyeing and processing units fall in the higher pollution categories and face the fuller consent process.",
+
+  // --------------------------------------------------------- Prayagraj
+  "prayagraj:gst-notice-reply":
+    "A Prayagraj taxpayer is assessed by the Uttar Pradesh State Tax Department or the CGST Prayagraj Commissionerate, and the writ remedy runs to the principal seat of the Allahabad High Court — which is in the city, and which has decided much of the state's GST law on retrospective cancellation and blocked credit.",
+  "prayagraj:income-tax-notice-reply":
+    "Reassessment and scrutiny matters from across eastern Uttar Pradesh are heard on the writ side at Prayagraj, and appeals go to the Income Tax Appellate Tribunal bench here — so a threshold objection on limitation or jurisdiction is argued in the same city the notice is answered from.",
+  "prayagraj:cheque-bounce-section-138":
+    "A Section 138 complaint in Prayagraj is filed before the Judicial Magistrate at the District Court, and jurisdiction follows the branch of the payee's bank that returned the cheque — which, for a payee banking in Prayagraj, keeps the complaint here even where the drawer is elsewhere in the state.",
+  "prayagraj:money-recovery-msme-samadhaan":
+    "A registered micro or small enterprise in Prayagraj refers delayed payment to the Uttar Pradesh MSE Facilitation Council, and a buyer challenging the award must first deposit seventy-five per cent of it — which is usually why this route recovers where a civil suit in the District Court does not.",
+  "prayagraj:legal-notice-drafting-reply":
+    "Contracts performed in eastern Uttar Pradesh frequently name Allahabad or Prayagraj courts, and a notice threatening proceedings in the wrong forum is the first thing a reply will seize on — particularly where an arbitration clause has been overlooked.",
+  "prayagraj:labour-court-employment-disputes":
+    "An industrial dispute in Prayagraj is conciliated before the Uttar Pradesh Labour Department and adjudicated by the Labour Court here, with the award open to challenge on the writ side of the Allahabad High Court in the same city.",
+  "prayagraj:company-registration-roc-compliance":
+    "A Prayagraj company files with the Registrar of Companies for Uttar Pradesh at Kanpur, and company petitions and insolvency go to the NCLT Allahabad Bench — so the filing office and the tribunal sit in different cities, which affects how a strike-off notice is answered.",
+  "prayagraj:trade-licence-business-registration":
+    "Trade licensing in Prayagraj sits with the Nagar Nigam, food businesses with the Designated Officer under the Food Safety and Standards Act, and effluent and emission consents with the Uttar Pradesh Pollution Control Board — three separate authorities that inspect independently of one another.",
+
+  // ----------------------------------------------------------- Lucknow
+  "lucknow:gst-notice-reply":
+    "Lucknow taxpayers are assessed by the Uttar Pradesh State Tax Department or the CGST Lucknow Zone, and the writ remedy is to the Lucknow Bench of the Allahabad High Court rather than to the principal seat — a distinction that decides where a petition is filed.",
+  "lucknow:income-tax-notice-reply":
+    "Assessment is faceless, so the officer's location has stopped mattering, but an appeal to the Income Tax Appellate Tribunal is heard at the Lucknow bench and a writ goes to the Lucknow Bench of the High Court — which is where the forum question actually arises.",
+  "lucknow:cheque-bounce-section-138":
+    "A Section 138 complaint in Lucknow is filed before the Judicial Magistrate at the District Court, and the complaint follows the branch of the payee's bank that returned the cheque under Section 142(2) — not the drawer's address, which is where most mistaken filings originate.",
+  "lucknow:money-recovery-msme-samadhaan":
+    "Lucknow's supplier base deals heavily with state government departments and public sector undertakings, where payment delay is routine and the MSMED Act is the strongest available remedy — the Uttar Pradesh Facilitation Council sits here and the seventy-five per cent deposit requirement applies to a state buyer as it does to any other.",
+  "lucknow:legal-notice-drafting-reply":
+    "A great many Lucknow contracts are with state authorities, and a notice to a public authority raises questions a commercial notice does not — including whether the claim is one that must be pursued by writ rather than by suit.",
+  "lucknow:labour-court-employment-disputes":
+    "Disputes are conciliated before the Uttar Pradesh Labour Department and adjudicated in the Labour Court at Lucknow, and because the state government is itself a major employer here, a significant share of matters involve public employment and the procedural protections that attach to it.",
+  "lucknow:company-registration-roc-compliance":
+    "A Lucknow company files with the Registrar of Companies for Uttar Pradesh at Kanpur while its company petitions go to the NCLT Allahabad Bench, so neither the filing office nor the tribunal is in the city — which is worth knowing before a strike-off or adjudication notice arrives.",
+  "lucknow:trade-licence-business-registration":
+    "Trade licences in Lucknow are issued by the Nagar Nigam, and because UP-RERA is headquartered in the city, businesses in construction and brokerage face registration obligations under both the municipal regime and the real estate regulator.",
 };
 
 export const getServiceCityAngle = (

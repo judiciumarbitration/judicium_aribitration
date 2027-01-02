@@ -159,6 +159,44 @@ export const cityAuthorities: CityAuthorities[] = [
     economicNote:
       "Panipat is a textile and handloom manufacturing centre built on small and medium enterprises, which makes delayed payment, supplier recovery and MSME Samadhaan references the characteristic dispute here.",
   },
+  {
+    citySlug: "prayagraj",
+    city: "Prayagraj",
+    state: "Uttar Pradesh",
+    highCourt: "Allahabad High Court, principal seat at Prayagraj",
+    districtCourt: "District Court, Prayagraj",
+    nclt: "NCLT, Allahabad Bench",
+    roc: "Registrar of Companies, Uttar Pradesh at Kanpur",
+    gstAuthority:
+      "State Tax Department, Uttar Pradesh, and the CGST Prayagraj Commissionerate",
+    rera: "Uttar Pradesh RERA",
+    msmeCouncil: "Uttar Pradesh MSE Facilitation Council",
+    labourForum:
+      "Labour Department, Uttar Pradesh, and the Labour Court at Prayagraj",
+    municipal: "Prayagraj Nagar Nigam",
+    pollutionBoard: "Uttar Pradesh Pollution Control Board",
+    economicNote:
+      "Prayagraj is the principal seat of the Allahabad High Court, which supervises every district in Uttar Pradesh other than those assigned to the Lucknow Bench. Much of the work here is appellate and writ work arriving from elsewhere in the state rather than disputes generated in the city itself.",
+  },
+  {
+    citySlug: "lucknow",
+    city: "Lucknow",
+    state: "Uttar Pradesh",
+    highCourt: "Allahabad High Court, Lucknow Bench",
+    districtCourt: "District Court, Lucknow",
+    nclt: "NCLT, Allahabad Bench",
+    roc: "Registrar of Companies, Uttar Pradesh at Kanpur",
+    gstAuthority:
+      "State Tax Department, Uttar Pradesh, and the CGST Lucknow Zone",
+    rera: "Uttar Pradesh RERA, headquartered at Lucknow",
+    msmeCouncil: "Uttar Pradesh MSE Facilitation Council",
+    labourForum:
+      "Labour Department, Uttar Pradesh, and the Labour Court at Lucknow",
+    municipal: "Lucknow Nagar Nigam",
+    pollutionBoard: "Uttar Pradesh Pollution Control Board",
+    economicNote:
+      "Lucknow is the seat of the state government, of UP-RERA, and of the High Court's Lucknow Bench, so the dispute mix is weighted towards state contracts, public authorities and the real estate regulator rather than towards manufacturing.",
+  },
 ];
 
 export const getCityAuthorities = (
